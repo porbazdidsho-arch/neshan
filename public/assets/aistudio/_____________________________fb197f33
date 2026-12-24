@@ -1,0 +1,376 @@
+﻿تحلیل فنی سند سامانه ملی نشان، تکمیل نواقص و مجموعه پرامپت‌های مهندسی‌شده برای ساخت در Google AI Studio
+سند جامع «سامانه ملی نشان» متعلق به اداره نشان‌گذاری و استعدادسنجی قوه قضاییه، یک طرح مفهومی منسجم در ۲۰ فصل، ۱۱ منوی اصلی، ۱۲ نقش کاربری، ۲۹ سنجه ارزیابی و ۹ مرحله چرخه‌عمر رشد استعداد را ترسیم کرده است1. بااین‌حال، تحلیل مهندسی و روان‌سنجی این سند نشان می‌دهد که برای تبدیل آن به یک سامانه عملیاتی و قابل پیاده‌سازی در محیط Google AI Studio Build Mode، دو چالش کلیدی پیش رو قرار دارد: نخست، وجود ۱۰ نقص و ابهام ساختاری در سند (از جمله فقدان فرمول هم‌ترازی نمرات برنامه‌ها، نبود آستانه اختلاف معنادار بین ارزیابان، نبود فرمول عادلانه برای مقایسه نشانگرهای حقیقی و حقوقی، نبود حدنصاب عددی در محورهای اخلاق و اصالت، فقدان الگوریتم صحت‌سنجی کد ملی و نبود گیت اجرایی رضایت ولی قانونی برای دانش‌آموزان زیر ۱۸ سال)؛ و دوم، محدودیت‌های عملی تولید کد یک‌مرحله‌ای در ابزارهای هوش مصنوعی که ارسال یک پرامپت بسیار بلند و بدون فازبندی را به تولید کدهای ناقص یا بروز خطای سقف توکن در پروژه‌های Build Mode منجر می‌کند1.
+در این گزارش، ابتدا معماری موجود در سند به‌صورت دقیق تحلیل و سپس هر ۱۰ نقص آن با مدل‌های ریاضی آزموده‌شده، الگوریتم‌های اعتبارسنجی و قواعد فنی بومی‌سازی فارسی (RTL و تقویم شمسی) تکمیل شده است1. در بخش اصلی، به جای یک دستور کلی و شکننده، یک بسته مهندسی پرامپت ۴ مرحله‌ای (یک گام طراحی معماری پیش از کدنویسی و سه فاز پیاده‌سازی متوالی) متناسب با محیط اجرایی Full-Stack پلتفرم Google AI Studio (استک React، TypeScript، Tailwind CSS، سرور Node.js و SDK رسمی @google/genai) آماده شده است تا بتوانید بدون نوشتن خطی کد، نسخه کامل و تعاملی هر ۱۱ ماژول سامانه را مرحله‌به‌مرحله بسازید و آزمایش کنید4.
+هشدار حیاتی امنیتی پیش از شروع: در نسخه رایگان (Free Tier) محیط Google AI Studio، داده‌ها و پرامپت‌ها ممکن است برای بهبود محصولات گوگل بازبینی شوند و زیرساخت ابری آن خارج از شبکه داخلی قرار دارد10. بنابراین، هنگام ساخت و آزمایش سامانه در این محیط اکیداً و منحصراً از داده‌های مصنوعی (Synthetic Data) استفاده کنید و هرگز مشخصات هویتی واقعی دانش‌آموزان، دانشجویان، اساتید یا پرونده‌های قوه قضاییه را وارد ننمایید8. پس از تکمیل و تأیید نمونه اولیه در AI Studio، باید سورس‌کد کامل را از طریق دانلود ZIP یا همگام‌سازی GitHub دریافت کرده و برای استقرار عملیاتی به سرورهای امن داخلی قوه قضاییه منتقل کنید8.
+تحلیل ساختاری و مهندسی سند سامانه ملی نشان
+معماری کلان سامانه ملی نشان بر چهار مأموریت راهبردی شبکه‌سازی (مدیریت معرفان)، استعدادشناسی (تشکیل پرونده)، استعدادسنجی (ارزیابی مستند و رتبه‌بندی) و استعدادپروری (آموزش و هدایت تخصصی) استوار است1. نقطه قوت اصلی سند، طراحی دو رکن مجزا اما به‌هم‌پیوسته یعنی «نشانگرها» (در سه سطح عام، خاص و ویژه) و «نشان‌دارها» (در دو جامعه کاملاً مستقل دانش‌آموزی و دانشجویی) است که از طریق زیرسامانه‌های مشترک ارزیابی، آموزش، برنامه‌ها، بانک استعدادها، مخزن هویت و گزارش‌گیری مدیریت می‌شوند1. جداسازی جامعه دانش‌آموزی و دانشجویی در رتبه‌بندی و بانک داده، هم‌زمان با حفظ یک «شناسه دائمی یکتا» برای پیگیری مسیر رشد فرد از مدرسه تا دانشگاه، یک تصمیم معماری استاندارد و آینده‌نگرانه به شمار می‌رود1.
+جدول زیر نگاشت کامل ابعاد معماری استخراج‌شده از سند را برای تبدیل مستقیم به موجودیت‌ها و ماژول‌های نرم‌افزاری نشان می‌دهد1:
+
+
+بُعد معماری سامانه
+	مؤلفه‌ها و اجزای تصریح‌شده در سند
+	الزام کلیدی پیاده‌سازی در نرم‌افزار
+	گروه‌های کاربری اصلی
+	نشانگرها (عام MA، خاص MK، ویژه MV) و نشان‌دارها (دانش‌آموزی SD، دانشجویی SJ)
+	تولید خودکار کد یکتای تغییرناپذیر و استقلال کامل جدول رتبه‌بندی دانش‌آموزی و دانشجویی1
+	ساختار منوهای سامانه
+	۱۱ سرفصل اصلی (داشبورد، نشانگرها، نشان‌دارها، نظام ارزیابی، برنامه‌ها، آموزش، بانک حوزه‌های تخصصی، گزارش‌ها، شناسه‌ها و هویت، کاربران و دسترسی‌ها، تنظیمات)
+	پیاده‌سازی ناوبری کناری راست‌به‌چپ (RTL Sidebar) با فیلتر خودکار منوها بر اساس نقش کاربری1
+	نظام ارزیابی ۵ محوری
+	علمی (۲۵٪)، مهارتی (۲۵٪)، اخلاقی (۲۰٪)، اصالت (۱۵٪)، اجتماعی (۱۵٪) شامل ۲۹ سنجه جزئی
+	تجمیع سه‌سطحی (سنجه در برنامه ← نمره محور ← امتیاز کل) همراه با ثبت مستندات و داوری کور1
+	برنامه‌ها و رویدادها
+	۸ دسته برنامه، ۹ برنامه اختصاصی دانش‌آموزی و ۱۰ برنامه اختصاصی دانشجویی (موت‌کورت، طرح دعوا، لایحه‌نویسی و...)
+	فرم‌ساز پویا برای تعریف سنجه‌های هر برنامه و انتقال خودکار نمرات تأییدشده به کارنامه1
+	چرخه‌عمر رشد استعداد
+	۹ مرحله متوالی از «معرفی اولیه» تا «هدایت و پرورش تخصصی»
+	ثبت مسئول مرحله، زمان شروع و پایان، وضعیت، مستندات و دلیل توقف یا بازگشت پرونده1
+	بانک حوزه‌های تخصصی
+	۱۰ حوزه (تحلیل حقوقی، قضاوت، نگارش و پژوهش، دفاع و وکالت، مذاکره، بین‌الملل، عمومی، کیفری، خصوصی، تعامل اجتماعی)
+	امکان انتساب چند حوزه تخصصی به هر نشان‌دار همراه با شواهد احراز و مسیر رشد پیشنهادی1
+	سطوح دسترسی (RBAC)
+	۱۲ نقش از «مدیر کل سامانه» تا «ارزیاب تخصصی»، «نشانگر»، «نشان‌دار» و «ناظر»
+	محدودسازی دسترسی به هویت واقعی (کدنگاری ارزیابی) و ثبت کامل سوابق فعالیت (Audit Trail)1
+	مدل داده‌ای (۱۲ موجودیت)
+	نشانگر، نشان‌دار، اطلاعات هویتی، سوابق تحصیلی، ارزیابی، برنامه، آموزش، کارنامه، استعداد، ارزیاب، کاربران، سوابق فعالیت
+	جداسازی منطقی و امن جدول «اطلاعات هویتی» از جداول ارزیابی برای تحقق ارزیابی کور1
+	هسته تحلیلی سند بر دو مدل وزنی مجزا استوار است: مدل پنج‌محوری برای سنجش نشان‌دارها و مدل شش‌شاخصی برای سنجش عملکرد نشانگرها1. ساختار دقیق این دو نظام امتیازدهی در کنار اثر «حدنصاب‌های انصرافی» (که برای تکمیل سند طراحی شده است) در نمودار تعاملی زیر ارائه شده است.
+  
+
+همان گونه که از ساختار وزن‌دهی مشخص است، طراحان سند به‌درستی تلاش کرده‌اند از تبدیل شدن سامانه به یک نظام صرفاً نمره‌محور یا کمیت‌زده جلوگیری کنند؛ به‌طوری‌که ۵۵٪ امتیاز نشانگرها بر کیفیت معرفی‌ها و رتبه واقعی افراد معرفی‌شده متمرکز شده و تنها ۱۰٪ به حجم معرفی‌های اولیه اختصاص دارد1. بااین‌حال، پیاده‌سازی صرفاً خطی این وزن‌ها در کد نرم‌افزار، بدون تعریف قواعد جبرانی و انصرافی، دو آسیب عملی به همراه دارد: نخست آنکه یک داوطلب با نمره علمی و مهارتی ۹۵ اما ضعف شدید اخلاقی (۵۵) همچنان امتیاز کل ۸۵.۵ کسب می‌کند و در صدر جدول قرار می‌گیرد؛ و دوم آنکه در غیاب استانداردسازی آماری، یک نشانگر دانشگاهی با ۸۰ معرفی و یک نشانگر حقیقی با ۵ معرفی در یک ترازو سنجیده می‌شوند1. بخش بعدی دقیقاً همین شکاف‌ها را شناسایی و به‌صورت مهندسی تکمیل می‌کند.
+شناسایی و تکمیل ۱۰ نقص کلیدی سند پیش از پیاده‌سازی
+بررسی دقیق متن ۲۰ فصل سند نشان می‌دهد که ۱۰ ناحیه مهم به‌صورت کیفی یا کلی بیان شده و فاقد مشخصات فنی، فرمول ریاضی یا چرخه‌کار دقیق برای تبدیل به کد هستند1. اگر این موارد پیش از نوشتن پرامپت تکمیل نشوند، مدل کدنویسی در Google AI Studio یا آن‌ها را حذف می‌کند یا منطق‌های دلخواه و ناسازگار می‌سازد. جدول زیر فهرست کامل این ۱۰ نقص و راه‌حل‌های مهندسی تکمیل‌شده را نشان می‌دهد:
+
+
+ردیف
+	نقص یا ابهام موجود در سند
+	پیامد در صورت عدم تکمیل پیش از ساخت
+	راه‌حل مهندسی و ریاضی اعمال‌شده در پرامپت
+	۱
+	الزام به «هم‌ترازی نمرات برنامه‌ها و مقاطع مختلف» بدون ارائه فرمول (بند ۶-۹ و ۱۶-۱)
+	نابرابری شدید بین برنامه‌های سخت‌گیر و آسان‌گیر؛ ناپایداری نمرات در برنامه‌های کم‌جمعیت
+	اعمال مدل هم‌ترازی بیزین تجربی (Empirical Bayes Shrinkage Z-to-T) با میانگین هدف ۷۵ و انحراف معیار ۱۲5
+	۲
+	الزام به شناسایی «اختلاف معنادار بین چند ارزیاب» بدون تعیین آستانه و مکانیزم حل اختلاف (بند ۶-۸)
+	قفل شدن تأیید نمرات یا میانگین‌گیری ناعادلانه از نمره یک داور پرت (Outlier)
+	تعریف آستانه اختلاف بیش از ۱۵ امتیاز ← ارجاع خودکار به ارزیاب سوم (Adjudicator) و میانگین دو نمره نزدیک‌تر5
+	۳
+	نبود فرمول نرمال‌سازی برای جلوگیری از امتیازگیری صرفاً کمی و مقایسه عادلانه نشانگر حقیقی و حقوقی (بند ۴-۳)
+	برتری همیشگی دانشگاه‌ها بر افراد حقیقی یا صعود کاذب نشانگر با ۱ معرفی تصادفی
+	تعریف سقف اشباع لگاریتمی مجزا برای هر سطح (عام: ۱۵، ویژه: ۳۰، خاص: ۱۰۰) + هموارسازی بیزین نرخ قبولی و میانگین امتیاز5
+	۴
+	تفکیک مفهومی امتیاز، رتبه و سطح و اشاره به «حدنصاب محورهای حساس» بدون جدول عددی (بند ۶-۹ و ۱۶-۱)
+	قرار گرفتن فرد دارای خدشه اصالت یا ضعف اخلاقی در سطح ممتاز به دلیل نمره علمی بالا
+	تعریف ۵ سطح رسمی استعداد (نشان زرین تا نیازمند بازنگری) + قواعد وتو برای اصالت زیر ۷۰، اخلاق زیر ۶۵ و تکمیل زیر ۶۰٪5
+	۵
+	الزام به «جلوگیری از ثبت تکراری افراد» بدون الگوریتم صحت‌سنجی کد ملی ایرانی (بند ۹-۲)
+	ورود کدهای ملی جعلی، تکراری یا اشتباه تایپی و آلوده شدن مخزن هویت
+	پیاده‌سازی الگوریتم رسمی پیمانه ۱۱ (Modulo-11) برای کد ملی ۱۰ رقمی حقیقی5 و تفکیک آن از شناسه ملی اشخاص حقوقی16
+	۶
+	تأکید بر حفاظت ویژه از دانش‌آموزان زیر ۱۸ سال و اخذ رضایت‌نامه، بدون جایگاه در فیلدها و فرایند (بند ۱۷ در برابر ۵-۱ و ۱۰)
+	عدم رعایت الزام حقوقی حفاظت از افراد زیر ۱۸ سال در تشکیل پرونده دانش‌آموزی
+	افزودن فیلدهای مشخصات ولی/قیم قانونی و گیت اجباری تأیید رضایت‌نامه بین مرحله ۲ (غربالگری) و مرحله ۳ (پذیرش) برای افراد زیر ۱۸ سال
+	۷
+	ذکر «امکان اعتراض و بازبینی» و «نسخه‌بندی آیین‌نامه‌ها» بدون موجودیت داده‌ای و چرخه‌کار (بند ۱۴ و ۱۶-۱)
+	از دست رفتن تاریخچه منطق رتبه‌بندی پس از تغییر وزن‌ها و نبود مسیر شفاف رسیدگی به اعتراض
+	افزودن دو موجودیت RuleVersion (قفل نسخه آیین‌نامه در هر کارنامه) و AppealTicket (ثبت، ارجاع، تصمیم و ثبت دلیل تغییر نمره)
+	۸
+	نبود تفکیک ساختار فرم «نشانگر حقیقی» و «نشانگر حقوقی» در قرارداد و حسابرسی (بند ۴-۲)
+	تداخل فیلدهای فردی (کد ملی، تحصیلات) با فیلدهای سازمانی (شناسه ملی، نماینده رابط، تفاهم‌نامه)
+	طراحی فرم هوشمند دوحالته (حقیقی/حقوقی) با اعتبارسنجی متناسب در ماژول مدیریت نشانگرها
+	۹
+	فقدان مشخصات فنی بومی‌سازی فارسی در محیط وب مدرن (RTL، تقویم شمسی و نمودارها)
+	به‌هم‌ریختگی چیدمان، نمایش تاریخ میلادی و خطای شناخته‌شده موقعیت Tooltip نمودارهای Recharts در RTL
+	اجبار به dir="rtl" با فونت Vazirmatn، ابزارهای منطقی Tailwind (ms-/me-)، تبدیل شمسی با Intl.DateTimeFormat('fa-IR') و کپسوله‌سازی LTR نمودارها7
+	۱۰
+	کلی‌گویی در فاز سوم «هوشمندسازی و پیشنهاد مسیر رشد» بدون اتصال به موتور هوش مصنوعی (بند ۱۹)
+	باقی ماندن فاز سوم در حد متن ثابت و بی‌اثر در نمونه ساخته‌شده
+	اتصال واقعی و امن سرور Node.js به مدل Gemini از طریق SDK رسمی @google/genai برای تولید برنامه توسعه فردی (IDP) و تحلیل نقاط قوت/ضعف8
+	تشریح فرمول‌های ریاضی تکمیل‌شده برای درج در موتور نرم‌افزار
+برای آنکه پرامپت ساخت سامانه هیچ ابهامی برای موتور کدنویسی Google AI Studio باقی نگذارد، چهار الگوریتم کلیدی زیر به‌طور دقیق فرمول‌بندی و شبیه‌سازی شده‌اند5:
+۱. فرمول هم‌ترازی نمرات برنامه‌ها (Empirical Bayes Score Equating): در سامانه ملی نشان ممکن است برنامه «موت‌کورت تخصصی» با میانگین نمره ۶۲ (سخت‌گیرانه) و برنامه «مسابقه نگارش» با میانگین ۸۵ (آسان‌گیرانه) برگزار شود، یا یک مصاحبه استانی تنها ۴ شرکت‌کننده (n = 4) داشته باشد1. استفاده از نمره خام ناعادلانه است و استفاده از Z-score خالص در جمعیت‌های کوچک باعث پرش‌های شدید آماری می‌شود5. بنابراین در موتور ارزیابی، ابتدا میانگین و انحراف معیار هر برنامه با وزن انقباض بیزین w = n / (n + k) (با پارامتر پیشین k = 10، میانگین هدف μ₀ = 75 و انحراف معیار هدف σ₀ = 12) تعدیل شده و سپس نمره هم‌ترازشده در بازه ۰ تا ۱۰۰ محاسبه می‌شود5:
+  
+
+  
+
+۲. قاعده تجمیع چند ارزیاب و داوری سوم (Inter-Rater Adjudication): برای جلوگیری از خطای فردی و سوگیری، هر ارزیابی رسمی با ۲ ارزیاب کور (AR) ثبت می‌شود1. اگر قدر مطلق اختلاف دو نمره حداکثر ۱۵ امتیاز باشد (|r₁ - r₂| ≤ 15)، میانگین آن‌ها به عنوان نمره نهایی ثبت می‌گردد. اما اگر اختلاف بیش از ۱۵ امتیاز باشد، وضعیت ارزیابی به‌طور خودکار به «نیازمند داوری سوم» تغییر می‌کند و سیستم یک ارزیاب سوم مستقل اختصاص می‌دهد؛ پس از ثبت نمره سوم، مطابق استانداردهای آزمون‌های عملکردی، میانگین دو نمره نزدیک‌تر (جهت خنثی‌سازی داور پرت) به عنوان نمره قطعی برگزیده می‌شود5.
+۳. فرمول عادلانه امتیازدهی نشانگرها (حقیقی در برابر حقوقی): برای تحقق دقیق بند ۴-۳ سند با وزن‌های ۱۰٪ حجم، ۳۰٪ کیفیت غربالگری، ۱۵٪ خروجی پذیرفته‌شده، ۲۵٪ میانگین امتیاز نشان‌دارها، ۱۰٪ استمرار و ۱۰٪ همکاری، هر دو شاخص حجمی با تابع اشباع لگاریتمی نسبت به سقف تیپ نشانگر (ref_cap: عام ۱۵، ویژه ۳۰، خاص ۱۰۰؛ acc_cap: عام ۸، ویژه ۱۵، خاص ۴۰) نرمال می‌شوند تا دانشگاه‌ها افراد حقیقی را حذف نکنند1. هم‌زمان، نرخ عبور از غربالگری و میانگین امتیاز نشان‌دارها با هموارسازی بیزین تعدیل می‌شوند تا یک نشانگر تازه‌وارد با ۱ معرفی موفق از ۱ نفر نتواند امتیاز ۱۰۰ بگیرد5:
+  
+
+در این روابط، N کل معرفی‌ها، P تعداد عبورکرده از غربالگری، A تعداد نشان‌دارهای پذیرفته‌شده، و (αᵣ, αₛ) ضرایب هموارسازی متناسب با سطح نشانگر (عام: 4 و 3، ویژه: 5 و 3، خاص: 10 و 5) هستند5.
+۴. امتیاز کل نشان‌دار، حدنصاب‌های انصرافی و ۵ سطح استعداد: امتیاز کل ترکیبی دقیقاً مطابق فرمول سند محاسبه می‌شود1:
+  
+
+از آنجا که امتیاز، رتبه و سطح در سند سه مفهوم جداگانه تعریف شده‌اند1، تعیین سطح نهایی بر اساس جدول قواعد انصرافی و ۵ سطح پیشنهادی زیر در موتور نرم‌افزار اعمال می‌گردد5:
+اولویت بررسی
+	شرط عددی یا کنترلی
+	سطح یا وضعیت نهایی تخصیص‌یافته
+	گیت وتو ۱ (اصالت)
+	پرچم تخلف/جعل فعال یا O < 70
+	تعلیق اصالت (نیازمند بررسی انضباطی)
+	گیت وتو ۲ (کفایت داده)
+	درصد تکمیل محورهای ارزیابی کمتر از ۶۰٪ (کمتر از ۳ محور)
+	ارزیابی ناقص (بدون رتبه قطعی)
+	گیت وتو ۳ (اخلاق)
+	E < 65
+	نیازمند مداخله تربیتی (عدم احراز حدنصاب اخلاقی)
+	سطح ۱
+	S ≥ 88 و A, M, E ≥ 80 و O ≥ 85
+	نشان زرین (استعداد سرآمد / ظرفیت ویژه)
+	سطح ۲
+	S ≥ 78 و E ≥ 75 و O ≥ 80
+	نشان سیمین (استعداد ممتاز)
+	سطح ۳
+	S ≥ 68 و E ≥ 70
+	نشان برنزی (مستعد در حال رشد)
+	سطح ۴
+	S ≥ 55
+	مستعد پایه (نیازمند توانمندسازی)
+	سطح ۵
+	S < 55
+	نیازمند بازنگری / خروج از چرخه
+	نتایج شبیه‌سازی عددی این سه الگوریتم تکمیلی در نمودار ترکیبی زیر نشان می‌دهد که چگونه خطاهای ناعادلانه مدل‌های ساده به‌طور مؤثری مهار می‌شوند.
+  
+
+تحلیل خروجی‌های فوق یک نکته کلیدی برای مدیران پروژه روشن می‌کند: در پنل الف، داوطلبی که در یک موت‌کورت دشوار با میانگین ۶۲ نمره ۷۲ گرفته، در واقع یک انحراف معیار بالاتر از جمع ظاهر شده و پس از هم‌ترازی نمره ۸۲.۷۱ را دریافت می‌کند؛ در مقابل، نمره ۸۵ در برنامه‌ای که میانگین آن ۸۵ است دقیقاً عملکردی متوسط به شمار می‌رود و به ۷۹.۴۴ تعدیل می‌شود5. همچنین در پنل ب، نشانگر عامی که ۴۰ پرونده بی‌کیفیت ارسال کرده و تنها ۴ مورد آن پذیرفته شده، با وجود گرفتن نمره کامل حجم (۱۰۰)، به دلیل سقوط شاخص کیفیت به ۱۳.۶، نهایتاً امتیاز کل ۵۰.۸۴ می‌گیرد و از صدر جدول حذف می‌شود5. این تضمین‌های ریاضی به‌طور مستقیم درون پرامپت‌های ساخت سامانه گنجانده شده‌اند.
+استراتژی و نقشه راه ساخت سامانه در Google AI Studio
+طبق مستندات رسمی پلتفرم، حالت Build Mode در Google AI Studio یک محیط توسعه Full-Stack فراهم می‌کند که به‌صورت پیش‌فرض رابط کاربری وب را با React (و معمولاً در کنار TypeScript و Tailwind CSS) و سمت سرور را با محیط اجرایی Node.js تولید می‌کند8. این محیط از نصب خودکار پکیج‌های npm، نگهداری امن کلیدهای API در سمت سرور (GEMINI_API_KEY)، اتصال خودکار به Firebase Firestore و Authentication، اتصال به دیتابیس‌های شبکه‌ای، همگام‌سازی دوسویه با GitHub و دانلود کد به صورت فایل ZIP پشتیبانی می‌کند8. همچنین راهنماهای تخصصی توسعه‌دهندگان در سال ۲۰۲۶ توصیه می‌کنند برای پروژه‌های سازمانی بزرگ، ابتدا طراحی معماری را از کدنویسی تفکیک کنید (در نسخه‌هایی که گزینه‌های Plan Mode و Max Mode در دسترس است از آن‌ها بهره ببرید و در رابط استاندارد Build Mode نیز با دستور صریح تولید implementation_plan.md همین انضباط معماری را اعمال نمایید)4.
+بر اساس راهنماهای فنی ۲۰۲۶، گرچه مدل‌های جدید جمنای در AI Studio از پنجره متنی وسیع (تا حدود ۱,۰۴۸,۵۷۶ توکن ورودی و سقف خروجی ۸,۱۹۲ تا ۶۵,۵۳۶ توکن بسته به مدل) برخوردارند، گزارش‌های کاربران در انجمن رسمی توسعه‌دهندگان گوگل نشان می‌دهد که پروژه‌های بزرگ در Build Mode در صورت طولانی شدن رشته گفت‌وگو یا انباشت فایل‌های حجیم ممکن است با خطای سقف توکن پروژه مواجه شوند2. افزون بر این، درخواست کل یک سامانه ۱۱ ماژولی در یک پرامپت واحد، ریسک کوتاه‌کردن کدها با کامنت‌های ناقص (مانند // ... rest of code) را به‌شدت افزایش می‌دهد9.
+راه‌حل مطمئن و مهندسی برای ساخت بدون نقص سامانه ملی نشان، اجرای یک معماری پرامپت ۴ مرحله‌ای منظم است: ابتدا قفل کردن طرح معماری (پرامپت ۰)، و سپس پیاده‌سازی گام‌به‌گام سه لایه عملکردی (پرامپت‌های ۱، ۲ و ۳). نقشه تعاملی زیر نگاشت دقیق تمام ۱۱ منوی سند و ۱۹ فصل اجرایی را بر این ۴ گام نمایش می‌دهد.
+  
+
+نکته فنی مهم درباره انتخاب لایه داده در Google AI Studio آن است که اگرچه امکان اتصال خودکار به Firebase Firestore وجود دارد، برای ساخت سریع یک نمونه کاملاً عملیاتی بدون درگیر شدن با تنظیمات پروژه کلود یا محدودیت‌های دسترسی، درخواست یک الگوی مخزن داده (Repository Pattern) که به‌طور پیش‌فرض با API سرور Node.js و پایداری در فایل JSON یا localStorage همراه با داده‌های مصنوعی معتبر کار کند، هم اجرای فوری را تضمین می‌کند و هم کد را برای اتصال بعدی به پایگاه داده رابطه‌ای داخلی (مانند PostgreSQL) آماده نگه می‌دارد8. این الگو در پرامپت‌های زیر به‌صورت دقیق پیاده‌سازی شده است.
+پرامپت‌های آماده و جامع برای کپی در Google AI Studio
+برای دستیابی به بالاترین کیفیت کد در Google AI Studio Build Mode، ساختار پرامپت‌های زیر به‌صورت مهندسی دوزبانه طراحی شده است: دستورالعمل‌های معماری، الگوریتم‌های ریاضی، قواعد TypeScript و رفع اشکالات RTL به انگلیسی فنی دقیق نوشته شده‌اند (تا مدل جمنای با کمترین خطا کدنویسی کند)، در حالی که تمام عناوین منوها، نقش‌ها، محورها، ۲۹ سنجه، ۱۰ حوزه تخصصی، قالب کدها، وضعیت‌ها و داده‌های نمونه دقیقاً به فارسی مطابق متن سند درج شده‌اند1.
+پرامپت ۰ — گام طراحی معماری و قفل کردن نقشه پروژه (Plan Mode)
+وارد aistudio.google.com شوید، به بخش Build بروید، گزینه Web App (و در صورت نمایش، حالت Plan Mode) را انتخاب کنید4 و متن زیر را دقیقاً کپی و اجرا نمایید. پس از تولید فایل implementation_plan.md، آن را مرور و تأیید کنید.
+Act as a Principal Full-Stack Software Architect and Psychometric Systems Engineer. We are going to build the complete enterprise web application for "سامانه ملی نشان" (National Neshan System — Legal & Judicial Talent Identification, Evaluation, Ranking, and Development Platform for the Judiciary).
+DO NOT write application code yet. We are in PLANNING PHASE. Produce a thorough, structured implementation_plan.md covering architecture, folder structure, TypeScript data models, RBAC matrix, psychometric math modules, and a 3-phase build roadmap that we will execute sequentially.
+1. Core Technical Stack & Non-Negotiable Standards
+* Frontend: React + TypeScript + Tailwind CSS (strictly RTL Persian UI: <html lang="fa" dir="rtl">, Google Font Vazirmatn, using Tailwind logical properties ms-*, me-*, ps-*, pe-*, start-*, end-*, text-start instead of ml-*/mr-*).
+* Backend: Node.js server-side runtime (Express/API routes) with clean Repository abstraction. Use persistent local JSON file / LocalStorage-synced store pre-populated with realistic synthetic Persian seed data so the app works immediately with zero external setup, while keeping clean interfaces ready for future PostgreSQL/Firestore migration.
+* Charts & Icons: lucide-react for icons and recharts for charts. CRITICAL RTL FIX: Every Recharts container must be wrapped in <div dir="ltr"> with <YAxis orientation="right" /> and custom RTL HTML tooltips so tooltips and axes never break in Persian RTL mode.
+* Persian (Jalali/Shamsi) Dates: Implement a zero-dependency utility src/utils/jalali.ts using Intl.DateTimeFormat('fa-IR', ...) and Persian digit formatting helper toPersianDigits().
+* AI Integration: Use the official @google/genai SDK ONLY on the Node.js server side (NEVER expose GEMINI_API_KEY to client code, NEVER use deprecated google-generativeai).
+* Code Quality Rule: Complete, runnable, strictly typed TypeScript code across modular files. NEVER omit logic with // ... rest of code or TODO placeholders.
+2. Architectural Pillars & Complete 11-Menu Hierarchy (Exact Persian Labels)
+1. داشبورد مدیریتی (آمار کلان، نمودارها، اعلان‌ها و پیگیری‌ها)
+2. مدیریت نشانگرها (نشانگرهای عام MA، خاص MK، ویژه MV، پرونده، معرفی‌ها، رتبه‌بندی و عملکرد)
+3. مدیریت نشان‌دارها (جامعه مستقل دانش‌آموزی SD، جامعه مستقل دانشجویی SJ، پرونده اختصاصی، کارنامه، رتبه‌بندی، انتقال دانش‌آموز به دانشجو)
+4. نظام ارزیابی و استعدادسنجی (۵ محور، ۲۹ سنجه، فرم‌های ارزیابی، ثبت نمرات کور، مدیریت ارزیابان، داوری سوم، تأیید و بازبینی و اعتراضات)
+5. برنامه‌ها و رویدادها (برنامه‌های دانش‌آموزی، دانشجویی، مشترک، فرم‌ساز سنجه برنامه، شرکت‌کنندگان، انتقال خودکار نتایج به کارنامه)
+6. آموزش و توانمندسازی (سه مسیر تفکیک‌شده: آموزش نشانگرها، دانش‌آموزی، دانشجویی؛ کتابخانه، فیلم، آزمون آنلاین، تکلیف، کلاس مجازی، گواهی و اتصال نمره دوره به سنجه‌های کارنامه)
+7. بانک حوزه‌های تخصصی (۱۰ حوزه استعداد حقوقی و قضایی، پروفایل چندحوزه‌ای، نیازهای آموزشی، مسیر رشد فردی)
+8. گزارش‌ها و تحلیل‌ها (۱۲ گزارش مدیریتی با فیلتر چندبعدی و خروجی Excel UTF-8 BOM و چاپ PDF)
+9. مدیریت شناسه‌ها و هویت (تولید کد خودکار، مخزن ایزوله تطبیق کد و هویت PII Vault، جست‌وجوی کد، لاگ افشای هویت)
+10. مدیریت کاربران و دسترسی‌ها (۱۲ نقش کاربری، ماتریس مجوزها، گزارش فعالیت و تغییرات Audit Log)
+11. تنظیمات سامانه (وزن‌ها، حدنصاب‌ها، نسخه‌بندی آیین‌نامه ارزیابی RuleVersion، قالب کدها، اطلاعات پایه استان/شهرستان، پشتیبان‌گیری JSON)
+3. Critical Domain & Mathematical Rules to Include in the Plan
+* Strict Separation of PII & Evaluation: Store real personal identity (IdentityVaultRecord: full name, validated Iranian National ID via Modulo-11, phone, guardian info for minors <18) separately from TalentProfile (which uses immutable permanent code SD-1405-XXXXX or SJ-1405-XXXXX). Evaluators (ارزیاب تخصصی) MUST ONLY see codes, never real names.
+* Independent Cohorts & Transition: School (SD) and University (SJ) rankings are strictly independent. Transition from School to University keeps the permanent personUid, preserves school history read-only, issues/activates university cohort status, and starts fresh university ranking.
+* 9-Stage Talent Lifecycle: 1. معرفی اولیه → 2. غربالگری اولیه → [Mandatory Under-18 Parental Consent Gate for SD] → 3. پذیرش و تشکیل پرونده → 4. ارزیابی پایه → 5. تعیین مسیر آموزشی → 6. آموزش و توانمندسازی → 7. ارزیابی تکمیلی → 8. رتبه‌بندی و تعیین سطح → 9. هدایت و پرورش تخصصی. Track owner, timestamps, status, documents, and return/pause reason at every stage.
+* Psychometric Math Engine (src/engine/scoring.ts):
+   1. 5-Axis Formula: S = 0.25*A + 0.25*M + 0.20*E + 0.15*O + 0.15*C (علمی، مهارتی، اخلاقی، اصالت، اجتماعی).
+   2. Empirical Bayes Program Score Equating (w = n/(n+10), prior mean 75, prior SD 12, SD floor 5).
+   3. Inter-Rater Adjudication: discrepancy > 15 between 2 raters triggers 3rd Adjudicator; final score = mean of 2 closest scores.
+   4. Conjunctive Cutoffs & 5 Tiers: Fraud/O < 70 → تعلیق اصالت; Completeness < 60% → ارزیابی ناقص (بدون رتبه قطعی); E < 65 → نیازمند مداخله تربیتی (عدم احراز حدنصاب اخلاقی); Tiers: نشان زرین, نشان سیمین, نشان برنزی, مستعد پایه, نیازمند بازنگری.
+   5. Fair Referrer Scoring: Type-specific log caps (عام: 15/8, ویژه: 30/15, خاص: 100/40) + Bayesian-smoothed screening pass rate (p0=0.50) and mean talent score (m0=65).
+* 12 Roles RBAC Matrix: مدیر کل سامانه، مدیر نشانگرها، مدیر نشان‌دارها، مدیر دانش‌آموزی، مدیر دانشجویی، مدیر ارزیابی، ارزیاب تخصصی، مدیر آموزش، مدیر برنامه‌ها، نشانگر، نشان‌دار، ناظر. Include a quick demo Role Switcher in the top header to test every role immediately.
+Output the complete implementation_plan.md now and ask for my approval before proceeding to Phase 1 implementation.
+پرامپت ۱ — فاز اول: هسته سامانه، داشبورد، مدیریت نشانگرها و نشان‌دارها
+پس از تأیید طرح معماری، به حالت کدنویسی (Max Mode یا اجرای استاندارد Build Mode) بروید4 و پرامپت زیر را برای ساخت هسته کامل، داده‌های مصنوعی معتبر و سه ماژول نخست ارسال کنید:
+The architecture plan is approved. Switch to full implementation mode and build Phase 1 (Core Platform, Dashboard, Referrers, Talents & 9-Stage Lifecycle) completely and cleanly with zero placeholder comments (// ...) and zero TypeScript errors.
+1. Visual Design System & Persian RTL Shell
+* Set <html lang="fa" dir="rtl"> and load Vazirmatn from Google Fonts as the default font.
+* Use an authoritative, institutional Judicial/Executive light theme: crisp white surfaces (#FFFFFF), soft slate canvas (#F8FAFC), deep judicial navy primary (#0F2942), refined gold accent (#B48A3E), semantic badges (emerald, amber, rose, blue).
+* Persistent RTL Layout:
+   * Right-hand collapsible sidebar with all 11 main menus (menus from Phase 2 & 3 should appear in the sidebar with a clean "در حال آماده‌سازی در فاز بعدی" badge until built in Phases 2–3, while Menus 1, 2, 3 are 100% functional now).
+   * Top header with: Current Jalali date (Intl.DateTimeFormat('fa-IR')), Global Code/Search bar, Notification bell with unread badge, and an interactive Demo Role Switcher Dropdown covering all 12 roles (مدیر کل سامانه, مدیر نشانگرها, مدیر نشان‌دارها, مدیر دانش‌آموزی, مدیر دانشجویی, مدیر ارزیابی, ارزیاب تخصصی, مدیر آموزش, مدیر برنامه‌ها, نشانگر, نشان‌دار, ناظر). Switching roles MUST dynamically filter sidebar items, action buttons, and hide real PII whenever ارزیاب تخصصی is selected!
+2. Core Utilities & Validated Synthetic Seed Data (src/data/seed.ts & src/utils/)
+* src/utils/validators.ts: Implement the official Iranian National ID (کد ملی) Modulo-11 check-digit validator for natural persons (10 digits, reject identical digits like 1111111111, weights 10..2, rem < 2 ? check === rem : check === 11 - rem), a separate Legal Entity National ID (شناسه ملی اشخاص حقوقی) numeric format validator for institutional referrers, and duplicate prevention check.
+* src/utils/codeGenerator.ts: Auto-generate immutable unique codes strictly matching document templates:
+   * نشانگر عام: MA-000125 | نشانگر خاص: MK-000214 | نشانگر ویژه: MV-000031
+   * نشان‌دار دانش‌آموزی: SD-1405-00821 | نشان‌دار دانشجویی: SJ-1405-00321
+   * ارزیاب: AR-000052 | برنامه: PR-1405-0018
+* Rich Synthetic Seed Data (100% synthetic names, realistic Iranian provinces like تهران، اصفهان، خراسان رضوی، فارس، آذربایجان شرقی، قم):
+   * At least 8 Referrers across all 3 levels (Individual عام, Institutional خاص e.g. دبیرستان نمونه / دانشکده حقوق, and ویژه), including edge cases (a high-quality individual, a high-volume university, a low-quality spammer, and a 1/1 newcomer) so the fair scoring engine visibly demonstrates fairness.
+   * At least 12 Talents (6 School SD-1405-* across grades 10–12 + 6 University SJ-1405-* across کارشناسی/ارشد/دکتری حقوق و فقه و حقوق) using these exact mathematically valid synthetic National IDs: 0024518239, 0025839144, 1283947511, 2294810236, 0942817362, 0018293743, 1372948120, 2593817240, 4591827364, 0382918479, 0013520849, 0084575948.
+   * Pre-populate realistic 5-axis scores, lifecycle stages (1 to 9), referrals, notifications, and 4 Evaluators (AR-000051 to AR-000054).
+   * Persist all user mutations via backend Node.js API + localStorage fallback with a "بازنشانی داده‌های نمونه" button in header/settings.
+3. Complete Implementation of Menus 1, 2, and 3
+* Menu 1 — داشبورد مدیریتی:
+   * 6 KPI Hero Cards: کل نشانگرها (با تفکیک عام/خاص/ویژه)، کل نشان‌دارها (با تفکیک دانش‌آموزی/دانشجویی)، معرفی‌ها (تأیید/در انتظار/رد)، در حال ارزیابی و دارای رتبه نهایی، برنامه‌ها و دوره‌ها، ظرفیت ویژه و نیازمند پیگیری.
+   * 4 RTL-safe Recharts visualizations (wrapped in dir="ltr" with RTL custom tooltips): (a) روند ماهانه معرفی‌ها (Area/LineChart), (b) میانگین ۵ محور ارزیابی به تفکیک دانش‌آموزی و دانشجویی (Grouped BarChart — NO radar chart!), (c) پراکندگی استانی نشان‌دارها و نشانگرها (Horizontal BarChart), (d) توزیع مراحل ۹گانه چرخه‌عمر استعداد.
+   * Actionable "اعلان‌ها و پیگیری‌ها" panel (معرفی‌های جدید، پرونده‌های ناقص، رضایت‌نامه‌های ولی در انتظار، ارزیابی‌های دارای اختلاف، مهلت‌های اقدام).
+* Menu 2 — مدیریت نشانگرها:
+   * Tabs: همه، نشانگرهای عام (MA)، خاص (MK)، ویژه (MV)، و رتبه‌بندی عملکرد.
+   * Full Referrer Registration Modal supporting both حقیقی (کد ملی با اعتبارسنجی پیمانه ۱۱) and حقوقی (شناسه ملی حقوقی، نام مرکز، مسئول ارتباط، شماره تفاهم‌نامه همکاری).
+   * Dedicated Referrer Dossier view showing identity, location, membership/approval status, referral history, list of referred talents, promotion/demotion level controls with audit reason, and Fair Referrer Scoring Breakdown using our exact formula:
+      * Weights: 10% log-capped volume + 30% Bayesian screening pass rate (p0=0.50) + 15% log-capped accepted output + 25% Bayesian mean talent score (m0=65) + 10% consistency + 10% training/evaluation cooperation.
+      * Type benchmarks: عام (refCap=15, accCap=8, αr=4, αs=3), ویژه (30, 15, 5, 3), خاص (100, 40, 10, 5).
+   * Interactive "ثبت معرفی جدید" modal allowing a referrer to submit a new candidate (auto-checking National ID validity & duplicates!).
+* Menu 3 — مدیریت نشان‌دارها (Core Dossier, Independent Cohorts & 9-Stage Workflow):
+   * Strictly separated sub-tabs: نشان‌دارهای دانش‌آموزی (SD) and نشان‌دارهای دانشجویی (SJ) with cohort-specific columns (مدرسه، منطقه آموزش‌وپرورش، پایه و رشته vs. دانشگاه، دانشکده، مقطع، ترم، مقالات).
+   * Dedicated Talent Dossier (/talents/:code):
+      * Displays permanent code, cohort badge, referrer(s), academic records, 5-axis summary, strengths/weaknesses, and an interactive 9-Stage Talent Lifecycle Stepper (معرفی اولیه → غربالگری اولیه → پذیرش و تشکیل پرونده → ارزیابی پایه → تعیین مسیر آموزشی → آموزش و توانمندسازی → ارزیابی تکمیلی → رتبه‌بندی و تعیین سطح → هدایت و پرورش تخصصی) where authorized managers can advance, pause, or return a stage with mandatory reason and timestamp logging.
+      * Mandatory Under-18 Parental Consent Gate: For any SD talent under age 18, advancing from Stage 2 (غربالگری اولیه) to Stage 3 (پذیرش و تشکیل پرونده) MUST be blocked until guardian details (نام ولی/قیم, نسبت, شماره تماس) and وضعیت رضایت‌نامه کتبی: تأییدشده are recorded!
+      * Independent cohort leaderboards for School and University showing Score, Rank, and Conjunctive Tier (نشان زرین تا نیازمند بازنگری).
+Build Phase 1 completely now, verify TypeScript compilation and runtime rendering with zero errors, and confirm all seed data displays cleanly in Persian RTL.
+پرامپت ۲ — فاز دوم: موتور ارزیابی ۵ محوری، هم‌ترازی، داوری سوم، برنامه‌ها، آموزش و کارنامه
+پس از بررسی پیش‌نمایش فاز ۱ و اطمینان از صحت عملکرد آن، پرامپت زیر را در همان پروژه ارسال کنید (در صورت مشاهده هشدار شلوغی تاریخچه چت، ابتدا روی دکمه + Start new chat در پنل چپ Build Mode کلیک کنید تا بدون حذف فایل‌های پروژه، حافظه گفت‌وگو آزاد شود2 و سپس این پرامپت را بفرستید):
+Continue building the "سامانه ملی نشان" application on top of our existing Phase 1 codebase. Now implement Phase 2: The Complete 5-Axis Evaluation Engine, Program & Event Management, 3-Track LMS (Education & Empowerment), and Full Electronic Report Card with zero placeholder code and zero TypeScript errors.
+1. Menu 4 — نظام ارزیابی و استعدادسنجی (Full Psychometric & Blind Evaluation Engine)
+* All 5 Axes & 29 Official Indicators (Exact Persian Titles):
+   * علمی (۲۵٪): دانش حقوقی و قضایی، قدرت تحلیل و استدلال، درک مفاهیم و مسائل حقوقی، قدرت استنباط و تشخیص، توانایی نگارش و پژوهش، قدرت حل مسائل علمی.
+   * مهارتی (۲۵٪): فن بیان و سخنوری، قدرت دفاع و استدلال شفاهی، مذاکره و اقناع، حل مسئله و تفکر انتقادی، تصمیم‌گیری و مدیریت موقعیت، کار گروهی.
+   * اخلاقی (۲۰٪): صداقت و امانت‌داری، مسئولیت‌پذیری، رعایت حقوق دیگران، عدالت‌خواهی، نظم و انضباط، پایبندی به تعهدات.
+   * اصالت (۱۵٪): صحت مدارک تحصیلی، اصالت آثار علمی و پژوهشی، اعتبار دستاوردها، صحت سوابق و اطلاعات ثبت‌شده، احراز مالکیت و انتساب آثار (include both a Verification Status toggle احرازشده / در انتظار / ردشده AND a 0–100 score + fraud flag toggle).
+   * اجتماعی (۱۵٪): مهارت ارتباطی، مشارکت اجتماعی، همکاری گروهی، مسئولیت اجتماعی، تعامل با محیط، مشارکت در فعالیت‌های جمعی.
+* Blind Evaluation Workspace (ثبت نمرات کور):
+   * Evaluators select a program/assessment and a talent strictly by code (SD-1405-XXXXX or SJ-1405-XXXXX) — NEVER displaying real names or National IDs in the evaluation UI!
+   * Score entry (0–100) per indicator + mandatory evidence/notes field + attachment reference.
+   * Prevent duplicate counting of the same indicator in the same assessment cycle.
+* Multi-Rater Aggregation & 3rd-Rater Adjudication (تأیید و بازبینی نتایج):
+   * Support multiple evaluators (AR-*) scoring the same talent/program item.
+   * Automatically compute inter-rater discrepancy:
+      * If 2 raters have |r1 - r2| <= 15: status = توافق ارزیابان (final = mean).
+      * If 2 raters have |r1 - r2| > 15: flag prominently in red as اختلاف معنادار — نیازمند ارزیاب سوم, block final approval, and allow مدیر ارزیابی to assign a 3rd Adjudicator (AR-*).
+      * When 3rd rater submits: auto-compute final score as the mean of the two closest scores (neutralizing the outlier) and set status = تعیین تکلیف شده با داور سوم.
+   * Post-Approval Immutability & Appeal Workflow (اعتراض و بازبینی): Once a score is finalized, editing requires an explicit "درخواست بازبینی / تغییر با مجوز" modal capturing mandatory reason, reviewer approval, and logging old vs. new value in Audit Logs. Include an Appeals tab where نشان‌دار or managers can file and resolve grade appeals (AppealTicket).
+* Empirical Bayes Equating Engine (src/engine/scoring.ts):
+   * Implement equateScore(raw, progMean, progSd, n, mu0=75, sd0=12, k=10) with w = n/(n+k), adjMean = w*progMean + (1-w)*mu0, adjSd = Math.max(w*progSd + (1-w)*sd0, 5.0), equated = clamp(mu0 + ((raw - adjMean)/adjSd)*sd0, 0, 100).
+   * Display BOTH Raw Score (نمره خام) and Equated Score (نمره هم‌ترازشده) side-by-side in program results and report cards so managers see transparent equating math.
+   * Recalculate talent composite score S = 0.25A + 0.25M + 0.20E + 0.15O + 0.15C (respecting active RuleVersion weights) and apply Conjunctive Cutoffs (O < 70 or fraud → تعلیق اصالت; completeness < 60% → ارزیابی ناقص بدون رتبه قطعی; E < 65 → عدم احراز حدنصاب اخلاقی; else 5 Tiers).
+2. Menu 5 — برنامه‌ها و رویدادها
+* Support all 8 program categories (شناسایی استعداد، ارزیابی علمی، ارزیابی مهارتی، تربیتی، پژوهشی، آموزشی، رقابتی، تخصصی) and target cohorts (دانش‌آموزی، دانشجویی، مشترک).
+* Seed realistic programs from the document:
+   * School (SD): رقابت طرح دعوا، موت‌کورت دانش‌آموزی، آزمون استدلال، مصاحبه استعدادسنجی.
+   * University (SJ): موت‌کورت تخصصی، آزمون تحلیل پرونده، نگارش دادخواست و لایحه، مقاله و پژوهش حقوقی، کارگاه مذاکره.
+* Dynamic Program Rubric Builder (تعریف برنامه و فرم ارزیابی): Program manager defines title, code (PR-1405-XXXX), target cohort, participating evaluators, selected axes & specific indicators with custom weights (summing to 100%), registers participants, records/imports scores, views program mean/SD statistics, and clicks "تأیید و انتقال خودکار به کارنامه نشان‌دارها" to push equated scores directly into each talent's official report card!
+3. Menu 6 — آموزش و توانمندسازی (3-Track LMS Linked to Evaluation)
+* Three separate tabs matching the document:
+   1. آموزش نشانگرها (روش شناسایی استعداد حقوقی، معیارهای معرفی، اصول محرمانگی و حفاظت اطلاعات).
+   2. آموزش دانش‌آموزی (مبانی حقوق و نظام قضایی، تفکر انتقادی، فن بیان و سخنوری، مهارت نگارش).
+   3. آموزش دانشجویی (تحلیل پرونده حقوقی و کیفری، نگارش دادخواست و لایحه، فنون دفاع، روش تحقیق حقوقی، اخلاق حرفه‌ای).
+* Features inside each course: Content Library (جزوه/ویدئو/اسناد), Interactive Online Quiz (آزمون چهارگزینه‌ای با تصحیح خودکار + سؤال تشریحی با نمره‌دهی مدرس), Assignment Submission (بارگذاری تکلیف/مقاله), Virtual Class/Webinar schedule, Q&A thread with mentor, Printable Course Certificate (گواهی پایان دوره), and Indicator Linkage: every course maps to 1–2 evaluation indicators so upon completion & evaluator approval, the course score updates the talent's report card!
+4. Full Electronic Report Card (کارنامه الکترونیکی inside Menu 3 & Talent Dossier)
+* Dedicated, print-ready Persian RTL Report Card for each talent showing:
+   * Permanent Code, Cohort, Active Rule Version (آیین‌نامه نسخه ۱.۰), Composite Score S, Official Tier Badge, Completeness %, and Multi-level Ranks (رتبه کل جامعه، رتبه استانی، رتبه مقطعی، رتبه رشته‌ای و رتبه مستقل در هر یک از ۵ محور).
+   * Clean 5-Axis Horizontal Progress Breakdown + Indicator-level scores + Program History (Raw vs. Equated) + Educational Progress + Growth Trend LineChart (RTL-safe Recharts) + Strengths/Weaknesses/IDP box + Evaluator codes (visible only to authorized roles).
+Verify clean TypeScript compilation, zero runtime errors, and test live score-to-report-card updates end-to-end.
+پرامپت ۳ — فاز سوم: مخزن هویت، انتقال دانش‌آموز به دانشجو، ۱۰ حوزه تخصصی، ۱۲ گزارش، تنظیمات و مشاور هوشمند Gemini
+پس از تأیید عملکرد فاز ۲، برای تکمیل کامل تمام ۱۱ منو، قابلیت‌های امنیتی، گزارش‌گیری خروجی‌دار و فاز هوشمندسازی (با اتصال امن به Gemini در سمت سرور)، پرامپت نهایی زیر را اجرا کنید:
+Continue building the "سامانه ملی نشان" application on top of our Phase 1 & 2 codebase. Now implement Phase 3 (Identity Vault, School-to-University Transition, 10 Specialized Legal Domains Bank, 12 Managerial Reports with Excel/PDF Export, RBAC & Audit Logs, Versioned Settings, and Server-Side Gemini AI Growth Advisor) so all 11 menus in the sidebar are 100% functional, complete, and error-free.
+1. Menu 7 — بانک حوزه‌های تخصصی
+* Implement all 10 specialized legal & judicial domains from the document:
+   1. استعداد تحلیل و استدلال حقوقی
+   2. استعداد قضاوت و تشخیص موضوع
+   3. استعداد نگارش و پژوهش حقوقی
+   4. استعداد دفاع و وکالت
+   5. استعداد مذاکره و حل اختلاف
+   6. استعداد حقوق بین‌الملل
+   7. استعداد حقوق عمومی و حکمرانی
+   8. استعداد حقوق کیفری
+   9. استعداد حقوق خصوصی
+   10. استعداد ارتباطات و تعامل اجتماعی
+* Support multi-domain assignment per talent: proficiency level, verification evidence, domain score, successful related programs, training gaps, and recommended growth path. Provide a Domain Matrix & Talent Discovery view (filter top talents by specialized legal domain + cohort + province).
+2. School-to-University Transition Wizard (انتقال دانش‌آموز به دانشجو inside Menu 3)
+* Build a dedicated multi-step transition workflow for eligible SD (grade 12 / graduate) talents:
+   * Preserves permanent personUid, archives the complete SD school dossier & historical scores as read-only (سوابق دوره دانش‌آموزی).
+   * Collects university enrollment details (نام دانشگاه، دانشکده، رشته، مقطع، ترم، استاد معرف) and issues/activates the SJ-1405-XXXXX university profile linked to the same permanent person record.
+   * Transfers past educational/assessment history for longitudinal growth tracking while initiating an independent university rank calculated strictly on university criteria.
+   * Logs the transition event for the Transition Report (گزارش انتقال).
+3. Menu 9 — مدیریت شناسه‌ها و هویت (Isolated PII Vault & Blind Audit)
+* Strictly restrict full access to مدیر کل سامانه (and masked/restricted access for authorized managers; completely blocked for ارزیاب تخصصی and نشانگر outside their own referrals).
+* Code Generator & Prefix Manager: Preview and validate unique code pools (MA, MK, MV, SD, SJ, AR, PR).
+* Isolated Identity Matching Vault (بانک تطبیق کد و هویت):
+   * Search by Code OR by Name/National ID (only if permitted).
+   * By default, mask sensitive PII (e.g., م*** ر*** and 0024***239).
+   * Provide an explicit "مشاهده هویت واقعی (ثبت در لاگ حسابرسی)" button that requires selecting a justification reason (بررسی انضباطی, صدور گواهی, پیگیری ولی قانونی, تطبیق مدرک) and immediately writes an immutable entry to AuditLog (who, when in Jalali date/time, target code, reason).
+4. Menu 8 — گزارش‌ها و تحلیل‌ها (All 12 Managerial Reports + Excel & PDF Export)
+* Build a unified interactive Reporting Center covering all 12 reports from the document:
+   1. گزارش نشانگرها (تعداد، سطح، امتیاز، رتبه)
+   2. گزارش معرفی‌ها (تعداد معرفی و درصد پذیرش)
+   3. گزارش دانش‌آموزی (تعداد، مقطع، استان، مدرسه، رتبه)
+   4. گزارش دانشجویی (تعداد، دانشگاه، رشته، مقطع، رتبه)
+   5. گزارش پنج‌محوری (میانگین و وضعیت هر محور)
+   6. گزارش ارزیابان (تعداد ارزیابی، نرخ توافق و اختلاف معنادار)
+   7. گزارش برنامه‌ها (شرکت‌کنندگان، میانگین خام و هم‌ترازشده)
+   8. گزارش آموزش (دوره‌ها، نرخ تکمیل، پیشرفت)
+   9. گزارش رشد (روند تغییر امتیاز افراد در طول زمان)
+   10. گزارش استعدادهای برتر (افراد سطح نشان زرین و ظرفیت ویژه)
+   11. گزارش جغرافیایی (پراکندگی استانی و شهرستانی)
+   12. گزارش انتقال (وضعیت انتقال از دانش‌آموزی به دانشجویی)
+* Multi-Dimensional Filter Bar: Time range, Province (استان), City (شهرستان), School/University, Major, Grade/Degree, Referrer Type, Talent Tier, and Evaluation Axis.
+* Working Exports:
+   * Excel-compatible CSV Export: MUST prepend UTF-8 BOM (\uFEFF) so Persian characters open cleanly in Microsoft Excel without garbling.
+   * PDF Export: Clean print-optimized RTL report view (window.print() with @media print CSS hiding navigation/buttons and adding official Persian header/date/watermark).
+5. Menu 10 (مدیریت کاربران و دسترسی‌ها) & Menu 11 (تنظیمات سامانه)
+* Menu 10: User directory across all 12 roles, interactive RBAC Permission Matrix editor (allowing custom role creation, PII visibility toggles, user suspend/revoke, and two-step approval flags for sensitive actions like final grade edits), plus a searchable Audit Log Viewer (سوابق فعالیت و تغییرات) recording logins, role switches, score modifications (old → new + reason), and PII vault reveals.
+* Menu 11:
+   * Versioned Evaluation Rules (نسخه‌بندی آیین‌نامه): Allow editing 5-axis weights (enforcing sum = 100%), conjunctive cutoffs (O, E, completeness %), and discrepancy threshold (default 15). Saving changes creates a NEW version (e.g. v1.1 — آیین‌نامه پاییز ۱۴۰۵) while preserving v1.0 so historical report cards explicitly show which rule version governed them!
+   * Code format settings, Province/City & Degree base tables, Notification templates, and full JSON Backup & Restore (پشتیبان‌گیری و بازیابی اطلاعات).
+6. Phase 3 Intelligence: Server-Side Gemini AI Talent & Growth Advisor
+* Create a secure Node.js backend endpoint POST /api/ai/talent-advisor using the official @google/genai SDK (process.env.GEMINI_API_KEY on server only — NEVER on client).
+* When clicked on a Talent Dossier or Specialized Domain page (تحلیل هوشمند استعداد و پیشنهاد مسیر رشد), send ONLY anonymized non-PII data (permanent code, cohort, 5-axis scores, indicator strengths/weaknesses, completed programs/courses, and 10-domain profile — strictly NO real name or National ID!) to Gemini and request a structured Persian JSON response containing:
+   1. summary: تحلیل جامع نیمرخ استعداد
+   2. recommendedDomains: ۳ حوزه تخصصی حقوقی و قضایی پیشنهادی با دلیل
+   3. growthPlan: برنامه توسعه فردی ۹۰ روزه گام‌به‌گام
+   4. suggestedCoursesAndPrograms: دوره‌ها و برنامه‌های پیشنهادی متناسب با نقاط ضعف
+   5. riskAlerts: هشدارهای پرورشی (مثلاً افت اخلاقی یا ناهمترازی علمی و مهارتی)
+* Gracefully handle missing API key in offline/local environments with a clear Persian fallback message and deterministic rule-based recommendations so the UI never crashes.
+Complete Phase 3 cleanly, remove any temporary "phase placeholder" badges from all 11 sidebar menus, run full TypeScript & build verification, and confirm zero errors across all routes and roles.
+پرامپت‌های جراحی و رفع خطای سریع در حین ساخت
+در پروژه‌های چندماژولی درون Google AI Studio، گاهی پس از تولید ده‌ها فایل ممکن است خطای کامپایل، مشکل اشتراک‌گذاری (مانند خطای 403 ناشی از خطای بیلد) یا ناهماهنگی جزئی در راست‌چین شدن نمودارها رخ دهد8. جدول زیر پرامپت‌های کوتاه و دقیق رفع هر سناریو را آماده کرده است:
+
+
+سناریوی خطا یا نیاز اصلاحی
+	اقدام و پرامپت دقیق برای ارسال در Build Mode
+	خطای کامپایل، صفحه سفید یا خطای 403 هنگام اشتراک‌گذاری8
+	Fix all TypeScript compilation, import path, and runtime build issues in the current codebase. Do not delete or simplify any existing features or menus. Verify a clean zero-error build.
+	به‌هم‌ریختگی راست‌چین (RTL)، تاریخ میلادی یا جابه‌جایی Tooltip نمودارها7
+	Audit every React component for Persian RTL issues: replace any remaining ml-*/mr-*/pl-*/pr-*/left-*/right-* Tailwind classes with logical equivalents (ms-*/me-*/ps-*/pe-*/start-*/end-*), ensure every Recharts chart is wrapped in dir="ltr" with RTL tooltips, and confirm all dates use Jalali Intl.DateTimeFormat('fa-IR').
+	هشدار سقف توکن پروژه بین فازها2
+	ابتدا در پنل چپ Build Mode روی + Start new chat کلیک کنید (بدون کلیک روی Restore چک‌پوینت قدیمی تا فایل‌ها حفظ شوند)، سپس پیش از پرامپت فاز بعدی این جمله را اضافه کنید: Inspect the existing workspace files first, preserve all completed modules, and continue seamlessly with the following phase:
+	راهنمای عملی اجرا، حریم خصوصی و مسیر استقرار امن در قوه قضاییه
+برای آنکه خروجی ساخته‌شده در Google AI Studio هم در مرحله نمونه‌سازی بی‌نقص باشد و هم مسیر انتقال آن به محیط عملیاتی قوه قضاییه شفاف و امن باقی بماند، اجرای ۴ گام زیر توصیه می‌شود:
+1. شروع ساختاریافته در Build Mode: وارد aistudio.google.com شوید، از منوی کناری بخش Build و پلتفرم Web را انتخاب کنید و با پرامپت ۰ (تولید نقشه معماری) کار را آغاز نمایید4. تنها پس از مرور و تأیید ساختار فایل‌ها، پرامپت‌های ۱، ۲ و ۳ را به‌ترتیب و پس از بررسی پیش‌نمایش زنده هر مرحله اجرا کنید.
+2. آزمایش دسترسی‌ها و اصلاح بصری با Annotation Mode: پس از اتمام هر فاز، با منوی کشویی تعویض نقش در نوار بالا حداقل ۴ نقش کلیدی (مدیر کل سامانه، ارزیاب تخصصی، نشانگر و نشان‌دار) را بررسی کنید تا از مخفی ماندن نام واقعی نشان‌دار برای ارزیاب تخصصی و فعال بودن گیت رضایت ولی قانونی برای دانش‌آموزان زیر ۱۸ سال مطمئن شوید. برای اصلاحات جزئی رابط کاربری نیز می‌توانید از قابلیت Annotation Mode در AI Studio استفاده کرده و مستقیماً روی المان مورد نظر کلیک کنید و تغییر دلخواه را توضیح دهید8.
+3. ذخیره‌سازی سورس‌کد در GitHub یا ZIP: بلافاصله پس از تکمیل فاز سوم، از مسیر Settings > GitHub پروژه را به یک مخزن خصوصی متصل کنید (جهت همگام‌سازی دوسویه و کار تیمی توسعه‌دهندگان) یا از گزینه Download ZIP خروجی کامل کد را برای نگهداری محلی دریافت نمایید8.
+4. مهاجرت ایمن از نمونه اولیه به سرورهای داخلی قوه قضاییه: نمونه تولیدشده در Google AI Studio یک نسخه کامل و قابل ارائه برای تأیید کارفرما و پایلوت با داده‌های مصنوعی است. پیش از ورود اولین داده واقعی دانش‌آموزان یا دانشجویان، لازم است تیم فنی قوه قضاییه چهار اقدام حاکمیتی جدول زیر را بر روی سورس‌کد خروجی اعمال کند1.
+
+
+لایه عملیاتی
+	الزام امنیتی و زیرساختی برای استقرار در محیط واقعی قوه قضاییه
+	میزبانی و پایگاه داده
+	انتقال کامل فرانت‌اند و سرور Node.js به دیتاسنتر داخلی و جایگزینی لایه ذخیره‌سازی آزمایشی با پایگاه داده رابطه‌ای درون‌سازمانی (مانند PostgreSQL) همراه با پشتیبان‌گیری و بازیابی منظم1
+	مخزن هویت (PII Vault)
+	استقرار جدول اطلاعات هویتی در مخزن جداگانه، رمزگذاری اطلاعات حساس و اعمال ثبت کامل و تغییرناپذیر سوابق دسترسی و افشای هویت1
+	احراز هویت و یکپارچگی
+	جایگزینی تعویض نقش آزمایشی با سامانه احراز هویت متمرکز سازمانی و ایجاد رابط‌های مجاز برای اتصال به سامانه‌های مدارس و دانشگاه‌ها در صورت وجود مجوز و زیرساخت1
+	حاکمیت بر سرویس هوشمندسازی
+	جایگزینی فراخوانی API ابری خارجی در اندپوینت /api/ai/talent-advisor با مدل زبانی مستقر در شبکه داخلی (یا اطمینان مطلق از ارسال صرفاً داده‌های عددی بدون هیچ‌گونه شناسه هویتی) و اخذ رضایت‌های قانونی ویژه دانش‌آموزان زیر ۱۸ سال1
+	Works cited
+1. سند_جامع_سامانه_ملی_نشان.docx
+2. AI Studio token limit bug post-Pro upgrade | Blocked by Google One, https://discuss.ai.google.dev/t/ai-studio-token-limit-bug-post-pro-upgrade-blocked-by-google-one-support-loop/183108
+3. AI Studio Build Mode repeatedly rejects messages with token-limit, https://discuss.ai.google.dev/t/ai-studio-build-mode-repeatedly-rejects-messages-with-token-limit-error-in-one-project/188336
+4. Google AI Studio in 2026: Complete Developer Guide to Gemini 4, https://www.metaforge.systems/blog/google-ai-studio-2026-developer-guide
+5. unknown_url
+6. JavaScript functions for converting Jalaali and Gregorian ... - GitHub, https://github.com/jalaali/jalaali-js
+7. Building an Arabic RTL landing page with Tailwind CSS v4, https://dev.to/younares/building-an-arabic-rtl-landing-page-with-tailwind-css-v4-5-things-that-break-and-how-i-fixed-them-2k3h
+8. Build apps in Google AI Studio - Gemini API, https://aistudio.google.com/docs/aistudio-build-mode
+9. My current general custom instructions : r/GoogleAIStudio - Reddit, https://www.reddit.com/r/GoogleAIStudio/comments/1qbvtag/my_current_general_custom_instructions/
+10. Google AI Studio (2026): What It Is and How to Use It, https://antigravityskills.com/docs/google-ai-studio
+11. Google AI Studio — features, pricing & guide (2026) - Hexell, https://hexell.app/en/kohde/google-ai-studio/
+12. Automated Essay Scoring and Language Certification: Assessing, https://direct.mit.edu/tacl/article/doi/10.1162/TACL.a.693/137209/Automated-Essay-Scoring-and-Language-Certification
+13. The accuracy of performance task scores after resolution of rater, https://www.researchgate.net/publication/251642794_The_accuracy_of_performance_task_scores_after_resolution_of_rater_disagreement_A_Monte_Carlo_study
+14. GitHub - hamed-zeidabadi/iranian-national-id-validator, https://github.com/hamed-zeidabadi/iranian-national-id-validator
+15. iran-national-code-validator - Yarn Classic, https://classic.yarnpkg.com/en/package/iran-national-code-validator
+16. How to validate National Identity (Shenaseh Meli) of Iranian legal, https://stackoverflow.com/questions/68150111/how-to-validate-national-identity-shenaseh-meli-of-iranian-legal-people
+17. How to change Gregorian date to Persian date in JavaScript?, https://stackoverflow.com/questions/35570884/how-to-change-gregorian-date-to-persian-date-in-javascript
+18. Render recharts chart in RTL - Stack Overflow, https://stackoverflow.com/questions/48496151/render-recharts-chart-in-rtl
+19. React + Tailwind + TypeScript for AI-First Development - ServiceStack, https://servicestack.net/posts/react
+20. Google AI Studio Token Limits: Input and Output Caps - Fastio, https://fast.io/resources/google-ai-studio-token-limit/
+21. Google AI Studio context window 2026: 1M tokens ... - Data Studios, https://www.datastudios.org/post/google-ai-studio-context-window-token-limits-and-memory-behavior
+22. From Idea to Interactive App: How I Built a Full-Stack Productivity, https://medium.com/@chandahnah/from-idea-to-interactive-app-how-i-built-a-full-stack-productivity-tool-with-googles-ai-studio-a9d2713e1944
+23. Overview of prompting strategies | Gemini platform, https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/prompts/prompt-design-strategies

@@ -1,0 +1,6 @@
+{
+  "name": "سامانه ملی نشان",
+  "description": "سامانه جامع شناسایی، ارزیابی، رتبه‌بندی و پرورش استعدادهای حقوقی و قضایی — اداره نشان‌گذاری و استعدادسنجی قوه قضاییه",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

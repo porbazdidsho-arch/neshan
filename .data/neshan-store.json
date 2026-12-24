@@ -1,0 +1,6590 @@
+{
+  "referrers": [
+    {
+      "code": "MA-000125",
+      "level": "عام",
+      "entityKind": "حقیقی",
+      "name": "دکتر مهدی شریعتی",
+      "nationalId": "0061234561",
+      "province": "تهران",
+      "city": "تهران",
+      "region": "منطقه ۳",
+      "activityField": "دبیر فلسفه و حقوق شهروندی — نشانگر باکیفیت",
+      "phone": "09123401125",
+      "email": "m.shariati@neshan-demo.ir",
+      "joinedAt": "2026-03-25T08:00:00Z",
+      "status": "تأییدشده",
+      "consistencyScore": 92,
+      "cooperationScore": 90,
+      "levelHistory": [],
+      "notes": "معرف حقیقی نمونه با دقت بالا در غربالگری اولیه."
+    },
+    {
+      "code": "MA-000126",
+      "level": "عام",
+      "entityKind": "حقیقی",
+      "name": "فرهاد قاسمی‌نیا",
+      "nationalId": "0074567890",
+      "province": "فارس",
+      "city": "شیراز",
+      "region": "ناحیه ۲",
+      "activityField": "مشاور آموزشی — ارسال انبوه بدون غربالگری",
+      "phone": "09173108841",
+      "email": "f.ghasemi@neshan-demo.ir",
+      "joinedAt": "2026-04-02T09:30:00Z",
+      "status": "تأییدشده",
+      "consistencyScore": 54,
+      "cooperationScore": 48,
+      "levelHistory": [],
+      "notes": "هشدار کیفیت: حجم بالای معرفی با نرخ رد شدید در غربالگری."
+    },
+    {
+      "code": "MA-000127",
+      "level": "عام",
+      "entityKind": "حقیقی",
+      "name": "زهرا نادری‌پور",
+      "nationalId": "1285544329",
+      "province": "آذربایجان شرقی",
+      "city": "تبریز",
+      "region": "ناحیه ۴",
+      "activityField": "دبیر علوم انسانی — نشانگر تازه‌وارد (۱ از ۱)",
+      "phone": "09142219033",
+      "email": "z.naderi@neshan-demo.ir",
+      "joinedAt": "2026-09-10T10:15:00Z",
+      "status": "تأییدشده",
+      "consistencyScore": 70,
+      "cooperationScore": 75,
+      "levelHistory": [],
+      "notes": "نشانگر تازه‌وارد با یک معرفی موفق — هموارسازی بیزین مانع امتیاز ۱۰۰ کاذب می‌شود."
+    },
+    {
+      "code": "MK-000214",
+      "level": "خاص",
+      "entityKind": "حقوقی",
+      "name": "دانشکده حقوق و علوم سیاسی دانشگاه تهران",
+      "legalEntityId": "14003829101",
+      "institutionName": "دانشکده حقوق و علوم سیاسی دانشگاه تهران",
+      "liaisonName": "دکتر حمیدرضا بهرامی",
+      "contractNumber": "TF-1405-014",
+      "province": "تهران",
+      "city": "تهران",
+      "region": "منطقه ۶",
+      "activityField": "مرکز علمی و دانشگاهی همکار (حجم بالا)",
+      "phone": "02161112204",
+      "email": "law.liaison@neshan-demo.ir",
+      "joinedAt": "2026-03-22T07:45:00Z",
+      "status": "تأییدشده",
+      "consistencyScore": 95,
+      "cooperationScore": 96,
+      "levelHistory": [],
+      "notes": "تفاهم‌نامه ملی شناسایی استعدادهای برتر حقوقی."
+    },
+    {
+      "code": "MK-000215",
+      "level": "خاص",
+      "entityKind": "حقوقی",
+      "name": "دبیرستان نمونه دولتی شهید بهشتی اصفهان",
+      "legalEntityId": "14004910288",
+      "institutionName": "دبیرستان نمونه دولتی شهید بهشتی اصفهان",
+      "liaisonName": "استاد علیرضا طباطبایی",
+      "contractNumber": "TF-1405-029",
+      "province": "اصفهان",
+      "city": "اصفهان",
+      "region": "ناحیه ۳",
+      "activityField": "مدرسه همکار استعدادیابی حقوقی",
+      "phone": "03132245011",
+      "email": "beheshti.isf@neshan-demo.ir",
+      "joinedAt": "2026-04-08T08:30:00Z",
+      "status": "تأییدشده",
+      "consistencyScore": 88,
+      "cooperationScore": 91,
+      "levelHistory": []
+    },
+    {
+      "code": "MK-000216",
+      "level": "خاص",
+      "entityKind": "حقوقی",
+      "name": "دانشکده حقوق و علوم سیاسی دانشگاه فردوسی مشهد",
+      "legalEntityId": "14005129377",
+      "institutionName": "دانشکده حقوق دانشگاه فردوسی مشهد",
+      "liaisonName": "دکتر سمانه رضوی",
+      "contractNumber": "TF-1405-041",
+      "province": "خراسان رضوی",
+      "city": "مشهد",
+      "region": "ناحیه ۱",
+      "activityField": "دانشکده همکار استانی",
+      "phone": "05138804422",
+      "email": "ferdowsi.law@neshan-demo.ir",
+      "joinedAt": "2026-04-15T09:00:00Z",
+      "status": "تأییدشده",
+      "consistencyScore": 86,
+      "cooperationScore": 89,
+      "levelHistory": []
+    },
+    {
+      "code": "MV-000031",
+      "level": "ویژه",
+      "entityKind": "حقیقی",
+      "name": "قاضی بازنشسته دکتر ناصر کاظمی",
+      "nationalId": "0042198374",
+      "province": "تهران",
+      "city": "تهران",
+      "region": "منطقه ۱",
+      "activityField": "استاد پیشکسوت آیین دادرسی و قضاوت",
+      "phone": "09121184531",
+      "email": "n.kazemi@neshan-demo.ir",
+      "joinedAt": "2026-03-21T08:00:00Z",
+      "status": "تأییدشده",
+      "consistencyScore": 96,
+      "cooperationScore": 98,
+      "levelHistory": [
+        {
+          "id": "lh-1",
+          "date": "2026-06-01T10:00:00Z",
+          "fromLevel": "عام",
+          "toLevel": "ویژه",
+          "reason": "کسب امتیاز بالای ۹۰ در دو فصل پیاپی و معرفی ۳ استعداد نشان زرین",
+          "changedBy": "مدیر نشانگرها"
+        }
+      ]
+    },
+    {
+      "code": "MV-000032",
+      "level": "ویژه",
+      "entityKind": "حقیقی",
+      "name": "حجت‌الاسلام دکتر محسن فقیهی",
+      "nationalId": "0381928371",
+      "province": "قم",
+      "city": "قم",
+      "region": "مرکزی",
+      "activityField": "پژوهشگر ارشد فقه القضاء و حقوق عمومی",
+      "phone": "09122519032",
+      "email": "m.faghihi@neshan-demo.ir",
+      "joinedAt": "2026-04-01T08:15:00Z",
+      "status": "تأییدشده",
+      "consistencyScore": 91,
+      "cooperationScore": 94,
+      "levelHistory": []
+    }
+  ],
+  "referrals": [
+    {
+      "id": "REF-101",
+      "referrerCode": "MA-000125",
+      "candidateCode": "SD-1405-00821",
+      "candidateName": "محمدرضا رادمنش",
+      "candidateNationalId": "0024518239",
+      "cohort": "SD",
+      "province": "تهران",
+      "city": "تهران",
+      "institution": "دبیرستان علامه حلی ۱ تهران",
+      "submittedAt": "2026-04-05T09:00:00Z",
+      "status": "پذیرفته‌شده",
+      "screeningNotes": "تأیید کامل مستندات و رتبه برتر المپیاد استدلال."
+    },
+    {
+      "id": "REF-102",
+      "referrerCode": "MA-000125",
+      "candidateCode": "SJ-1405-00321",
+      "candidateName": "علیرضا محمدی‌پور",
+      "candidateNationalId": "1372948120",
+      "cohort": "SJ",
+      "province": "تهران",
+      "city": "تهران",
+      "institution": "دانشگاه تهران",
+      "submittedAt": "2026-04-12T09:00:00Z",
+      "status": "پذیرفته‌شده"
+    },
+    {
+      "id": "REF-103",
+      "referrerCode": "MA-000125",
+      "candidateName": "کیانوش طاهری",
+      "candidateNationalId": "0051298341",
+      "cohort": "SD",
+      "province": "تهران",
+      "city": "تهران",
+      "institution": "دبیرستان علامه حلی ۲",
+      "submittedAt": "2026-07-10T09:00:00Z",
+      "status": "عبور از غربالگری"
+    },
+    {
+      "id": "REF-104",
+      "referrerCode": "MA-000125",
+      "candidateName": "مهدیه رحمتی",
+      "candidateNationalId": "0061298452",
+      "cohort": "SD",
+      "province": "تهران",
+      "city": "تهران",
+      "institution": "دبیرستان فرزانگان ۱",
+      "submittedAt": "2026-08-22T09:00:00Z",
+      "status": "عبور از غربالگری"
+    },
+    {
+      "id": "REF-201",
+      "referrerCode": "MA-000126",
+      "candidateCode": "SD-1405-00824",
+      "candidateName": "فاطمه کریمی‌فر",
+      "candidateNationalId": "2294810236",
+      "cohort": "SD",
+      "province": "فارس",
+      "city": "شیراز",
+      "institution": "دبیرستان فرزانگان شیراز",
+      "submittedAt": "2026-04-14T09:00:00Z",
+      "status": "پذیرفته‌شده"
+    },
+    {
+      "id": "REF-202",
+      "referrerCode": "MA-000126",
+      "candidateCode": "SJ-1405-00326",
+      "candidateName": "آیدا بهمنی",
+      "candidateNationalId": "0084575948",
+      "cohort": "SJ",
+      "province": "فارس",
+      "city": "شیراز",
+      "institution": "دانشگاه شیراز",
+      "submittedAt": "2026-05-04T09:00:00Z",
+      "status": "پذیرفته‌شده"
+    },
+    {
+      "id": "REF-203",
+      "referrerCode": "MA-000126",
+      "candidateName": "متقاضی نمونه شیراز 1",
+      "candidateNationalId": "2290001110",
+      "cohort": "SD",
+      "province": "فارس",
+      "city": "شیراز",
+      "institution": "مرکز آموزشی آزاد شیراز",
+      "submittedAt": "2026-06-05T10:00:00Z",
+      "status": "ردشده",
+      "screeningNotes": "عدم احراز حداقل شواهد استعداد حقوقی."
+    },
+    {
+      "id": "REF-204",
+      "referrerCode": "MA-000126",
+      "candidateName": "متقاضی نمونه شیراز 2",
+      "candidateNationalId": "2290001111",
+      "cohort": "SJ",
+      "province": "فارس",
+      "city": "شیراز",
+      "institution": "مرکز آموزشی آزاد شیراز",
+      "submittedAt": "2026-06-06T10:00:00Z",
+      "status": "ردشده",
+      "screeningNotes": "عدم احراز حداقل شواهد استعداد حقوقی."
+    },
+    {
+      "id": "REF-205",
+      "referrerCode": "MA-000126",
+      "candidateName": "متقاضی نمونه شیراز 3",
+      "candidateNationalId": "2290001112",
+      "cohort": "SD",
+      "province": "فارس",
+      "city": "شیراز",
+      "institution": "مرکز آموزشی آزاد شیراز",
+      "submittedAt": "2026-06-07T10:00:00Z",
+      "status": "ردشده",
+      "screeningNotes": "عدم احراز حداقل شواهد استعداد حقوقی."
+    },
+    {
+      "id": "REF-206",
+      "referrerCode": "MA-000126",
+      "candidateName": "متقاضی نمونه شیراز 4",
+      "candidateNationalId": "2290001113",
+      "cohort": "SJ",
+      "province": "فارس",
+      "city": "شیراز",
+      "institution": "مرکز آموزشی آزاد شیراز",
+      "submittedAt": "2026-06-08T10:00:00Z",
+      "status": "ردشده",
+      "screeningNotes": "عدم احراز حداقل شواهد استعداد حقوقی."
+    },
+    {
+      "id": "REF-207",
+      "referrerCode": "MA-000126",
+      "candidateName": "متقاضی نمونه شیراز 5",
+      "candidateNationalId": "2290001114",
+      "cohort": "SD",
+      "province": "فارس",
+      "city": "شیراز",
+      "institution": "مرکز آموزشی آزاد شیراز",
+      "submittedAt": "2026-06-09T10:00:00Z",
+      "status": "ردشده",
+      "screeningNotes": "عدم احراز حداقل شواهد استعداد حقوقی."
+    },
+    {
+      "id": "REF-208",
+      "referrerCode": "MA-000126",
+      "candidateName": "متقاضی نمونه شیراز 6",
+      "candidateNationalId": "2290001115",
+      "cohort": "SJ",
+      "province": "فارس",
+      "city": "شیراز",
+      "institution": "مرکز آموزشی آزاد شیراز",
+      "submittedAt": "2026-06-10T10:00:00Z",
+      "status": "ردشده",
+      "screeningNotes": "عدم احراز حداقل شواهد استعداد حقوقی."
+    },
+    {
+      "id": "REF-209",
+      "referrerCode": "MA-000126",
+      "candidateName": "متقاضی نمونه شیراز 7",
+      "candidateNationalId": "2290001116",
+      "cohort": "SD",
+      "province": "فارس",
+      "city": "شیراز",
+      "institution": "مرکز آموزشی آزاد شیراز",
+      "submittedAt": "2026-06-11T10:00:00Z",
+      "status": "ردشده",
+      "screeningNotes": "عدم احراز حداقل شواهد استعداد حقوقی."
+    },
+    {
+      "id": "REF-210",
+      "referrerCode": "MA-000126",
+      "candidateName": "متقاضی نمونه شیراز 8",
+      "candidateNationalId": "2290001117",
+      "cohort": "SJ",
+      "province": "فارس",
+      "city": "شیراز",
+      "institution": "مرکز آموزشی آزاد شیراز",
+      "submittedAt": "2026-06-12T10:00:00Z",
+      "status": "ردشده",
+      "screeningNotes": "عدم احراز حداقل شواهد استعداد حقوقی."
+    },
+    {
+      "id": "REF-211",
+      "referrerCode": "MA-000126",
+      "candidateName": "متقاضی نمونه شیراز 9",
+      "candidateNationalId": "2290001118",
+      "cohort": "SD",
+      "province": "فارس",
+      "city": "شیراز",
+      "institution": "مرکز آموزشی آزاد شیراز",
+      "submittedAt": "2026-06-13T10:00:00Z",
+      "status": "ردشده",
+      "screeningNotes": "عدم احراز حداقل شواهد استعداد حقوقی."
+    },
+    {
+      "id": "REF-212",
+      "referrerCode": "MA-000126",
+      "candidateName": "متقاضی نمونه شیراز 10",
+      "candidateNationalId": "2290001119",
+      "cohort": "SJ",
+      "province": "فارس",
+      "city": "شیراز",
+      "institution": "مرکز آموزشی آزاد شیراز",
+      "submittedAt": "2026-06-14T10:00:00Z",
+      "status": "ردشده",
+      "screeningNotes": "عدم احراز حداقل شواهد استعداد حقوقی."
+    },
+    {
+      "id": "REF-213",
+      "referrerCode": "MA-000126",
+      "candidateName": "متقاضی نمونه شیراز 11",
+      "candidateNationalId": "2290001120",
+      "cohort": "SD",
+      "province": "فارس",
+      "city": "شیراز",
+      "institution": "مرکز آموزشی آزاد شیراز",
+      "submittedAt": "2026-06-15T10:00:00Z",
+      "status": "ردشده",
+      "screeningNotes": "عدم احراز حداقل شواهد استعداد حقوقی."
+    },
+    {
+      "id": "REF-214",
+      "referrerCode": "MA-000126",
+      "candidateName": "متقاضی نمونه شیراز 12",
+      "candidateNationalId": "2290001121",
+      "cohort": "SJ",
+      "province": "فارس",
+      "city": "شیراز",
+      "institution": "مرکز آموزشی آزاد شیراز",
+      "submittedAt": "2026-06-16T10:00:00Z",
+      "status": "در انتظار غربالگری",
+      "screeningNotes": "در نوبت بررسی کارشناس"
+    },
+    {
+      "id": "REF-301",
+      "referrerCode": "MA-000127",
+      "candidateCode": "SD-1405-00826",
+      "candidateName": "هستی آذرباد",
+      "candidateNationalId": "0018293743",
+      "cohort": "SD",
+      "province": "آذربایجان شرقی",
+      "city": "تبریز",
+      "institution": "دبیرستان نمونه دولتی طالقانی تبریز",
+      "submittedAt": "2026-04-20T09:00:00Z",
+      "status": "پذیرفته‌شده"
+    },
+    {
+      "id": "REF-401",
+      "referrerCode": "MK-000214",
+      "candidateCode": "SJ-1405-00321",
+      "candidateName": "علیرضا محمدی‌پور",
+      "candidateNationalId": "1372948120",
+      "cohort": "SJ",
+      "province": "تهران",
+      "city": "تهران",
+      "institution": "دانشگاه تهران",
+      "submittedAt": "2026-03-28T09:00:00Z",
+      "status": "پذیرفته‌شده"
+    },
+    {
+      "id": "REF-402",
+      "referrerCode": "MK-000214",
+      "candidateCode": "SJ-1405-00324",
+      "candidateName": "زهرا سادات علوی",
+      "candidateNationalId": "0382918479",
+      "cohort": "SJ",
+      "province": "قم",
+      "city": "قم",
+      "institution": "دانشگاه مفید قم",
+      "submittedAt": "2026-04-16T09:00:00Z",
+      "status": "پذیرفته‌شده"
+    },
+    {
+      "id": "REF-403",
+      "referrerCode": "MK-000214",
+      "candidateCode": "SJ-1405-00325",
+      "candidateName": "سینا فرهادی",
+      "candidateNationalId": "0013520849",
+      "cohort": "SJ",
+      "province": "اصفهان",
+      "city": "اصفهان",
+      "institution": "دانشگاه اصفهان",
+      "submittedAt": "2026-04-21T09:00:00Z",
+      "status": "پذیرفته‌شده"
+    },
+    {
+      "id": "REF-404",
+      "referrerCode": "MK-000214",
+      "candidateName": "دانشجوی معرفی‌شده تهران 1",
+      "candidateNationalId": "0021102210",
+      "cohort": "SJ",
+      "province": "تهران",
+      "city": "تهران",
+      "institution": "دانشکده حقوق دانشگاه تهران",
+      "submittedAt": "2026-07-02T08:30:00Z",
+      "status": "عبور از غربالگری"
+    },
+    {
+      "id": "REF-405",
+      "referrerCode": "MK-000214",
+      "candidateName": "دانشجوی معرفی‌شده تهران 2",
+      "candidateNationalId": "0021102211",
+      "cohort": "SJ",
+      "province": "تهران",
+      "city": "تهران",
+      "institution": "دانشکده حقوق دانشگاه تهران",
+      "submittedAt": "2026-07-03T08:30:00Z",
+      "status": "عبور از غربالگری"
+    },
+    {
+      "id": "REF-406",
+      "referrerCode": "MK-000214",
+      "candidateName": "دانشجوی معرفی‌شده تهران 3",
+      "candidateNationalId": "0021102212",
+      "cohort": "SJ",
+      "province": "تهران",
+      "city": "تهران",
+      "institution": "دانشکده حقوق دانشگاه تهران",
+      "submittedAt": "2026-07-04T08:30:00Z",
+      "status": "عبور از غربالگری"
+    },
+    {
+      "id": "REF-407",
+      "referrerCode": "MK-000214",
+      "candidateName": "دانشجوی معرفی‌شده تهران 4",
+      "candidateNationalId": "0021102213",
+      "cohort": "SJ",
+      "province": "تهران",
+      "city": "تهران",
+      "institution": "دانشکده حقوق دانشگاه تهران",
+      "submittedAt": "2026-07-05T08:30:00Z",
+      "status": "عبور از غربالگری"
+    },
+    {
+      "id": "REF-408",
+      "referrerCode": "MK-000214",
+      "candidateName": "دانشجوی معرفی‌شده تهران 5",
+      "candidateNationalId": "0021102214",
+      "cohort": "SJ",
+      "province": "تهران",
+      "city": "تهران",
+      "institution": "دانشکده حقوق دانشگاه تهران",
+      "submittedAt": "2026-07-06T08:30:00Z",
+      "status": "عبور از غربالگری"
+    },
+    {
+      "id": "REF-409",
+      "referrerCode": "MK-000214",
+      "candidateName": "دانشجوی معرفی‌شده تهران 6",
+      "candidateNationalId": "0021102215",
+      "cohort": "SJ",
+      "province": "تهران",
+      "city": "تهران",
+      "institution": "دانشکده حقوق دانشگاه تهران",
+      "submittedAt": "2026-07-07T08:30:00Z",
+      "status": "عبور از غربالگری"
+    },
+    {
+      "id": "REF-410",
+      "referrerCode": "MK-000214",
+      "candidateName": "دانشجوی معرفی‌شده تهران 7",
+      "candidateNationalId": "0021102216",
+      "cohort": "SJ",
+      "province": "تهران",
+      "city": "تهران",
+      "institution": "دانشکده حقوق دانشگاه تهران",
+      "submittedAt": "2026-07-08T08:30:00Z",
+      "status": "عبور از غربالگری"
+    },
+    {
+      "id": "REF-411",
+      "referrerCode": "MK-000214",
+      "candidateName": "دانشجوی معرفی‌شده تهران 8",
+      "candidateNationalId": "0021102217",
+      "cohort": "SJ",
+      "province": "تهران",
+      "city": "تهران",
+      "institution": "دانشکده حقوق دانشگاه تهران",
+      "submittedAt": "2026-07-09T08:30:00Z",
+      "status": "عبور از غربالگری"
+    },
+    {
+      "id": "REF-412",
+      "referrerCode": "MK-000214",
+      "candidateName": "دانشجوی معرفی‌شده تهران 9",
+      "candidateNationalId": "0021102218",
+      "cohort": "SJ",
+      "province": "تهران",
+      "city": "تهران",
+      "institution": "دانشکده حقوق دانشگاه تهران",
+      "submittedAt": "2026-07-10T08:30:00Z",
+      "status": "عبور از غربالگری"
+    },
+    {
+      "id": "REF-413",
+      "referrerCode": "MK-000214",
+      "candidateName": "دانشجوی معرفی‌شده تهران 10",
+      "candidateNationalId": "0021102219",
+      "cohort": "SJ",
+      "province": "تهران",
+      "city": "تهران",
+      "institution": "دانشکده حقوق دانشگاه تهران",
+      "submittedAt": "2026-07-11T08:30:00Z",
+      "status": "در انتظار غربالگری"
+    },
+    {
+      "id": "REF-414",
+      "referrerCode": "MK-000214",
+      "candidateName": "دانشجوی معرفی‌شده تهران 11",
+      "candidateNationalId": "0021102220",
+      "cohort": "SJ",
+      "province": "تهران",
+      "city": "تهران",
+      "institution": "دانشکده حقوق دانشگاه تهران",
+      "submittedAt": "2026-07-12T08:30:00Z",
+      "status": "در انتظار غربالگری"
+    },
+    {
+      "id": "REF-415",
+      "referrerCode": "MK-000214",
+      "candidateName": "دانشجوی معرفی‌شده تهران 12",
+      "candidateNationalId": "0021102221",
+      "cohort": "SJ",
+      "province": "تهران",
+      "city": "تهران",
+      "institution": "دانشکده حقوق دانشگاه تهران",
+      "submittedAt": "2026-07-13T08:30:00Z",
+      "status": "ردشده"
+    },
+    {
+      "id": "REF-501",
+      "referrerCode": "MK-000215",
+      "candidateCode": "SD-1405-00822",
+      "candidateName": "سارا موسوی‌زاده",
+      "candidateNationalId": "0025839144",
+      "cohort": "SD",
+      "province": "اصفهان",
+      "city": "اصفهان",
+      "institution": "دبیرستان نمونه دولتی شهید بهشتی اصفهان",
+      "submittedAt": "2026-04-08T09:00:00Z",
+      "status": "پذیرفته‌شده"
+    },
+    {
+      "id": "REF-502",
+      "referrerCode": "MK-000215",
+      "candidateCode": "SD-1405-00823",
+      "candidateName": "امیرحسین جلالی",
+      "candidateNationalId": "1283947511",
+      "cohort": "SD",
+      "province": "اصفهان",
+      "city": "کاشان",
+      "institution": "دبیرستان فرهنگ کاشان",
+      "submittedAt": "2026-04-12T09:00:00Z",
+      "status": "پذیرفته‌شده"
+    },
+    {
+      "id": "REF-503",
+      "referrerCode": "MK-000215",
+      "candidateName": "آرمان صدقی",
+      "candidateNationalId": "1289912340",
+      "cohort": "SD",
+      "province": "اصفهان",
+      "city": "اصفهان",
+      "institution": "دبیرستان شهید بهشتی اصفهان",
+      "submittedAt": "2026-09-12T09:00:00Z",
+      "status": "در انتظار غربالگری"
+    },
+    {
+      "id": "REF-601",
+      "referrerCode": "MK-000216",
+      "candidateCode": "SJ-1405-00322",
+      "candidateName": "نگین هاشمی‌نسب",
+      "candidateNationalId": "2593817240",
+      "cohort": "SJ",
+      "province": "خراسان رضوی",
+      "city": "مشهد",
+      "institution": "دانشگاه فردوسی مشهد",
+      "submittedAt": "2026-04-04T09:00:00Z",
+      "status": "پذیرفته‌شده"
+    },
+    {
+      "id": "REF-602",
+      "referrerCode": "MK-000216",
+      "candidateCode": "SD-1405-00825",
+      "candidateName": "پارسا رضاییان",
+      "candidateNationalId": "0942817362",
+      "cohort": "SD",
+      "province": "خراسان رضوی",
+      "city": "مشهد",
+      "institution": "دبیرستان هاشمی‌نژاد مشهد",
+      "submittedAt": "2026-09-01T09:00:00Z",
+      "status": "عبور از غربالگری"
+    },
+    {
+      "id": "REF-701",
+      "referrerCode": "MV-000031",
+      "candidateCode": "SD-1405-00821",
+      "candidateName": "محمدرضا رادمنش",
+      "candidateNationalId": "0024518239",
+      "cohort": "SD",
+      "province": "تهران",
+      "city": "تهران",
+      "institution": "دبیرستان علامه حلی ۱ تهران",
+      "submittedAt": "2026-04-06T09:00:00Z",
+      "status": "پذیرفته‌شده"
+    },
+    {
+      "id": "REF-702",
+      "referrerCode": "MV-000031",
+      "candidateCode": "SJ-1405-00321",
+      "candidateName": "علیرضا محمدی‌پور",
+      "candidateNationalId": "1372948120",
+      "cohort": "SJ",
+      "province": "تهران",
+      "city": "تهران",
+      "institution": "دانشگاه تهران",
+      "submittedAt": "2026-04-10T09:00:00Z",
+      "status": "پذیرفته‌شده"
+    },
+    {
+      "id": "REF-801",
+      "referrerCode": "MV-000032",
+      "candidateCode": "SJ-1405-00323",
+      "candidateName": "محمدمهدی نوری",
+      "candidateNationalId": "4591827364",
+      "cohort": "SJ",
+      "province": "قم",
+      "city": "قم",
+      "institution": "دانشگاه قم",
+      "submittedAt": "2026-04-09T09:00:00Z",
+      "status": "پذیرفته‌شده"
+    },
+    {
+      "id": "REF-802",
+      "referrerCode": "MV-000032",
+      "candidateCode": "SJ-1405-00324",
+      "candidateName": "زهرا سادات علوی",
+      "candidateNationalId": "0382918479",
+      "cohort": "SJ",
+      "province": "قم",
+      "city": "قم",
+      "institution": "دانشگاه مفید قم",
+      "submittedAt": "2026-04-16T09:00:00Z",
+      "status": "پذیرفته‌شده"
+    }
+  ],
+  "talents": [
+    {
+      "personUid": "UID-1405-01001",
+      "code": "SD-1405-00821",
+      "cohort": "SD",
+      "status": "رتبه‌بندی‌شده",
+      "referrerCodes": [
+        "MA-000125",
+        "MV-000031"
+      ],
+      "referredAt": "2026-04-05T09:00:00Z",
+      "province": "تهران",
+      "city": "تهران",
+      "schoolInfo": {
+        "schoolName": "دبیرستان علامه حلی ۱ تهران",
+        "schoolType": "سمپاد (تیزهوشان)",
+        "educationDistrict": "منطقه ۳ تهران",
+        "grade": "یازدهم",
+        "major": "علوم انسانی",
+        "gpa": 19.78,
+        "competitions": [
+          "برگزیده اول رقابت طرح دعوا دانش‌آموزی",
+          "فینالیست مناظره ملی"
+        ]
+      },
+      "currentStage": 9,
+      "lifecycle": [
+        {
+          "stageNumber": 1,
+          "title": "۱. معرفی اولیه",
+          "owner": "مدیر دانش‌آموزی",
+          "startedAt": "2026-04-05T09:00:00Z",
+          "completedAt": "2026-04-14T10:30:00Z",
+          "status": "تکمیل‌شده",
+          "documents": [
+            "گزارش مرحله"
+          ]
+        },
+        {
+          "stageNumber": 2,
+          "title": "۲. غربالگری اولیه",
+          "owner": "مدیر دانش‌آموزی",
+          "startedAt": "2026-04-14T10:30:00Z",
+          "completedAt": "2026-04-26T11:00:00Z",
+          "status": "تکمیل‌شده",
+          "documents": [
+            "گزارش مرحله"
+          ]
+        },
+        {
+          "stageNumber": 3,
+          "title": "۳. پذیرش و تشکیل پرونده",
+          "owner": "مدیر دانش‌آموزی",
+          "startedAt": "2026-04-26T11:00:00Z",
+          "completedAt": "2026-05-12T08:45:00Z",
+          "status": "تکمیل‌شده",
+          "documents": [
+            "فرم پذیرش رسمی",
+            "تأییدیه تحصیلی"
+          ]
+        },
+        {
+          "stageNumber": 4,
+          "title": "۴. ارزیابی پایه",
+          "owner": "مدیر دانش‌آموزی",
+          "startedAt": "2026-05-12T08:45:00Z",
+          "completedAt": "2026-05-28T13:15:00Z",
+          "status": "تکمیل‌شده",
+          "documents": [
+            "گزارش مرحله"
+          ]
+        },
+        {
+          "stageNumber": 5,
+          "title": "۵. تعیین مسیر آموزشی",
+          "owner": "مدیر دانش‌آموزی",
+          "startedAt": "2026-05-28T13:15:00Z",
+          "completedAt": "2026-06-20T09:30:00Z",
+          "status": "تکمیل‌شده",
+          "documents": [
+            "گزارش مرحله"
+          ]
+        },
+        {
+          "stageNumber": 6,
+          "title": "۶. آموزش و توانمندسازی",
+          "owner": "مدیر دانش‌آموزی",
+          "startedAt": "2026-06-20T09:30:00Z",
+          "completedAt": "2026-08-10T11:20:00Z",
+          "status": "تکمیل‌شده",
+          "documents": [
+            "گزارش مرحله"
+          ]
+        },
+        {
+          "stageNumber": 7,
+          "title": "۷. ارزیابی تکمیلی",
+          "owner": "مدیر دانش‌آموزی",
+          "startedAt": "2026-08-10T11:20:00Z",
+          "completedAt": "2026-09-05T14:00:00Z",
+          "status": "تکمیل‌شده",
+          "documents": [
+            "گزارش مرحله"
+          ]
+        },
+        {
+          "stageNumber": 8,
+          "title": "۸. رتبه‌بندی و تعیین سطح",
+          "owner": "مدیر دانش‌آموزی",
+          "startedAt": "2026-09-05T14:00:00Z",
+          "completedAt": "2026-10-01T10:00:00Z",
+          "status": "تکمیل‌شده",
+          "documents": [
+            "گزارش مرحله"
+          ]
+        },
+        {
+          "stageNumber": 9,
+          "title": "۹. هدایت و پرورش تخصصی",
+          "owner": "مدیر دانش‌آموزی",
+          "startedAt": "2026-10-01T10:00:00Z",
+          "status": "در حال انجام",
+          "documents": [
+            "مستندات جاری"
+          ]
+        }
+      ],
+      "strengths": [
+        "استدلال قیاسی بسیار قوی",
+        "تسلط کم‌نظیر در دفاع شفاهی و فن بیان",
+        "پایبندی دقیق به اصول امانت‌داری"
+      ],
+      "weaknesses": [
+        "نیاز به آشنایی عمیق‌تر با آیین دادرسی مدنی و اسناد بین‌المللی"
+      ],
+      "idpNotes": "ورود به کارگروه نخبگان دانش‌آموزی حقوق عمومی و شرکت در اردوی تابستانی موت‌کورت کشوری.",
+      "ruleVersionId": "rule-v1.0",
+      "domains": [
+        {
+          "domainId": "DOM-01",
+          "proficiency": "سرآمد",
+          "domainScore": 93,
+          "evidence": "کسب رتبه اول در آزمون استدلال حقوقی و موت‌کورت دانش‌آموزی",
+          "successfulPrograms": [
+            "PR-1405-0018",
+            "PR-1405-0019"
+          ],
+          "trainingGaps": [
+            "آشنایی با رویه قضایی دیوان عالی کشور"
+          ],
+          "growthPath": "منتورینگ اختصاصی توسط قاضی پیشکسوت و نگارش یادداشت تحلیلی ماهانه"
+        },
+        {
+          "domainId": "DOM-04",
+          "proficiency": "پیشرفته",
+          "domainScore": 91,
+          "evidence": "دفاع شفاهی ممتاز در شبیه‌سازی دادگاه کیفری نوجوانان",
+          "successfulPrograms": [
+            "PR-1405-0018"
+          ],
+          "trainingGaps": [
+            "مهارت پرسشگری متقابل"
+          ],
+          "growthPath": "حضور در تیم منتخب موت‌کورت دانش‌آموزی استان تهران"
+        }
+      ],
+      "growthHistory": [
+        {
+          "period": "بهار ۱۴۰۵",
+          "score": 84.5,
+          "axisA": 86,
+          "axisM": 83,
+          "axisE": 88
+        },
+        {
+          "period": "تابستان ۱۴۰۵",
+          "score": 89.2,
+          "axisA": 91,
+          "axisM": 88,
+          "axisE": 90
+        },
+        {
+          "period": "پاییز ۱۴۰۵",
+          "score": 92.4,
+          "axisA": 94,
+          "axisM": 92,
+          "axisE": 92
+        }
+      ]
+    },
+    {
+      "personUid": "UID-1405-01002",
+      "code": "SD-1405-00822",
+      "cohort": "SD",
+      "status": "رتبه‌بندی‌شده",
+      "referrerCodes": [
+        "MK-000215"
+      ],
+      "referredAt": "2026-04-08T09:00:00Z",
+      "province": "اصفهان",
+      "city": "اصفهان",
+      "schoolInfo": {
+        "schoolName": "دبیرستان نمونه دولتی شهید بهشتی اصفهان",
+        "schoolType": "نمونه دولتی",
+        "educationDistrict": "ناحیه ۳ اصفهان",
+        "grade": "دوازدهم",
+        "major": "علوم انسانی",
+        "gpa": 19.45,
+        "competitions": [
+          "مقام دوم مسابقه نگارش حقوقی اصفهان",
+          "برگزیده المپیاد سواد رسانه‌ای"
+        ]
+      },
+      "currentStage": 8,
+      "lifecycle": [
+        {
+          "stageNumber": 1,
+          "title": "۱. معرفی اولیه",
+          "owner": "مدیر دانش‌آموزی",
+          "startedAt": "2026-04-05T09:00:00Z",
+          "completedAt": "2026-04-14T10:30:00Z",
+          "status": "تکمیل‌شده",
+          "documents": [
+            "گزارش مرحله"
+          ]
+        },
+        {
+          "stageNumber": 2,
+          "title": "۲. غربالگری اولیه",
+          "owner": "مدیر دانش‌آموزی",
+          "startedAt": "2026-04-14T10:30:00Z",
+          "completedAt": "2026-04-26T11:00:00Z",
+          "status": "تکمیل‌شده",
+          "documents": [
+            "گزارش مرحله"
+          ]
+        },
+        {
+          "stageNumber": 3,
+          "title": "۳. پذیرش و تشکیل پرونده",
+          "owner": "مدیر دانش‌آموزی",
+          "startedAt": "2026-04-26T11:00:00Z",
+          "completedAt": "2026-05-12T08:45:00Z",
+          "status": "تکمیل‌شده",
+          "documents": [
+            "فرم پذیرش رسمی",
+            "تأییدیه تحصیلی"
+          ]
+        },
+        {
+          "stageNumber": 4,
+          "title": "۴. ارزیابی پایه",
+          "owner": "مدیر دانش‌آموزی",
+          "startedAt": "2026-05-12T08:45:00Z",
+          "completedAt": "2026-05-28T13:15:00Z",
+          "status": "تکمیل‌شده",
+          "documents": [
+            "گزارش مرحله"
+          ]
+        },
+        {
+          "stageNumber": 5,
+          "title": "۵. تعیین مسیر آموزشی",
+          "owner": "مدیر دانش‌آموزی",
+          "startedAt": "2026-05-28T13:15:00Z",
+          "completedAt": "2026-06-20T09:30:00Z",
+          "status": "تکمیل‌شده",
+          "documents": [
+            "گزارش مرحله"
+          ]
+        },
+        {
+          "stageNumber": 6,
+          "title": "۶. آموزش و توانمندسازی",
+          "owner": "مدیر دانش‌آموزی",
+          "startedAt": "2026-06-20T09:30:00Z",
+          "completedAt": "2026-08-10T11:20:00Z",
+          "status": "تکمیل‌شده",
+          "documents": [
+            "گزارش مرحله"
+          ]
+        },
+        {
+          "stageNumber": 7,
+          "title": "۷. ارزیابی تکمیلی",
+          "owner": "مدیر دانش‌آموزی",
+          "startedAt": "2026-08-10T11:20:00Z",
+          "completedAt": "2026-09-05T14:00:00Z",
+          "status": "تکمیل‌شده",
+          "documents": [
+            "گزارش مرحله"
+          ]
+        },
+        {
+          "stageNumber": 8,
+          "title": "۸. رتبه‌بندی و تعیین سطح",
+          "owner": "مدیر دانش‌آموزی",
+          "startedAt": "2026-09-05T14:00:00Z",
+          "status": "در حال انجام",
+          "documents": [
+            "مستندات جاری"
+          ]
+        },
+        {
+          "stageNumber": 9,
+          "title": "۹. هدایت و پرورش تخصصی",
+          "owner": "تعیین‌نشده",
+          "status": "در انتظار",
+          "documents": []
+        }
+      ],
+      "strengths": [
+        "قلم روان و دقیق در نگارش متون تحلیلی",
+        "مسئولیت‌پذیری بالا در فعالیت‌های جمعی"
+      ],
+      "weaknesses": [
+        "اضطراب خفیف در دفاع شفاهی زیر فشار زمان"
+      ],
+      "idpNotes": "آماده‌سازی برای انتقال به جامعه دانشجویی در مهر سال آینده و تقویت مهارت دفاع شفاهی.",
+      "ruleVersionId": "rule-v1.0",
+      "domains": [
+        {
+          "domainId": "DOM-03",
+          "proficiency": "پیشرفته",
+          "domainScore": 86,
+          "evidence": "پژوهش برگزیده در موضوع حقوق شهروندی دانش‌آموزی",
+          "successfulPrograms": [
+            "PR-1405-0019"
+          ],
+          "trainingGaps": [
+            "استناددهی استاندارد حقوقی"
+          ],
+          "growthPath": "شرکت در کارگاه روش تحقیق حقوقی و پژوهش دانشجویی"
+        },
+        {
+          "domainId": "DOM-10",
+          "proficiency": "پیشرفته",
+          "domainScore": 85,
+          "evidence": "راهبری انجمن حقوق شهروندی مدرسه",
+          "successfulPrograms": [
+            "PR-1405-0018"
+          ],
+          "trainingGaps": [
+            "مدیریت تعارض در تیم‌های بزرگ"
+          ],
+          "growthPath": "مسئولیت دبیر اجرایی نشست‌های استانی"
+        }
+      ],
+      "growthHistory": [
+        {
+          "period": "بهار ۱۴۰۵",
+          "score": 77,
+          "axisA": 78,
+          "axisM": 74,
+          "axisE": 82
+        },
+        {
+          "period": "تابستان ۱۴۰۵",
+          "score": 81.5,
+          "axisA": 83,
+          "axisM": 79,
+          "axisE": 84
+        },
+        {
+          "period": "پاییز ۱۴۰۵",
+          "score": 84.3,
+          "axisA": 86,
+          "axisM": 82,
+          "axisE": 86
+        }
+      ]
+    },
+    {
+      "personUid": "UID-1405-01003",
+      "code": "SD-1405-00823",
+      "cohort": "SD",
+      "status": "در حال ارزیابی",
+      "referrerCodes": [
+        "MK-000215"
+      ],
+      "referredAt": "2026-04-12T09:00:00Z",
+      "province": "اصفهان",
+      "city": "کاشان",
+      "schoolInfo": {
+        "schoolName": "دبیرستان فرهنگ کاشان",
+        "schoolType": "دولتی فرهنگ",
+        "educationDistrict": "ناحیه ۱ کاشان",
+        "grade": "دهم",
+        "major": "معارف اسلامی",
+        "gpa": 18.92,
+        "competitions": [
+          "مقام سوم مسابقه سخنوری دانش‌آموزی"
+        ]
+      },
+      "currentStage": 7,
+      "lifecycle": [
+        {
+          "stageNumber": 1,
+          "title": "۱. معرفی اولیه",
+          "owner": "مدیر دانش‌آموزی",
+          "startedAt": "2026-04-05T09:00:00Z",
+          "completedAt": "2026-04-14T10:30:00Z",
+          "status": "تکمیل‌شده",
+          "documents": [
+            "گزارش مرحله"
+          ]
+        },
+        {
+          "stageNumber": 2,
+          "title": "۲. غربالگری اولیه",
+          "owner": "مدیر دانش‌آموزی",
+          "startedAt": "2026-04-14T10:30:00Z",
+          "completedAt": "2026-04-26T11:00:00Z",
+          "status": "تکمیل‌شده",
+          "documents": [
+            "گزارش مرحله"
+          ]
+        },
+        {
+          "stageNumber": 3,
+          "title": "۳. پذیرش و تشکیل پرونده",
+          "owner": "مدیر دانش‌آموزی",
+          "startedAt": "2026-04-26T11:00:00Z",
+          "completedAt": "2026-05-12T08:45:00Z",
+          "status": "تکمیل‌شده",
+          "documents": [
+            "فرم پذیرش رسمی",
+            "تأییدیه تحصیلی"
+          ]
+        },
+        {
+          "stageNumber": 4,
+          "title": "۴. ارزیابی پایه",
+          "owner": "مدیر دانش‌آموزی",
+          "startedAt": "2026-05-12T08:45:00Z",
+          "completedAt": "2026-05-28T13:15:00Z",
+          "status": "تکمیل‌شده",
+          "documents": [
+            "گزارش مرحله"
+          ]
+        },
+        {
+          "stageNumber": 5,
+          "title": "۵. تعیین مسیر آموزشی",
+          "owner": "مدیر دانش‌آموزی",
+          "startedAt": "2026-05-28T13:15:00Z",
+          "completedAt": "2026-06-20T09:30:00Z",
+          "status": "تکمیل‌شده",
+          "documents": [
+            "گزارش مرحله"
+          ]
+        },
+        {
+          "stageNumber": 6,
+          "title": "۶. آموزش و توانمندسازی",
+          "owner": "مدیر دانش‌آموزی",
+          "startedAt": "2026-06-20T09:30:00Z",
+          "completedAt": "2026-08-10T11:20:00Z",
+          "status": "تکمیل‌شده",
+          "documents": [
+            "گزارش مرحله"
+          ]
+        },
+        {
+          "stageNumber": 7,
+          "title": "۷. ارزیابی تکمیلی",
+          "owner": "مدیر دانش‌آموزی",
+          "startedAt": "2026-08-10T11:20:00Z",
+          "status": "در حال انجام",
+          "documents": [
+            "مستندات جاری"
+          ]
+        },
+        {
+          "stageNumber": 8,
+          "title": "۸. رتبه‌بندی و تعیین سطح",
+          "owner": "تعیین‌نشده",
+          "status": "در انتظار",
+          "documents": []
+        },
+        {
+          "stageNumber": 9,
+          "title": "۹. هدایت و پرورش تخصصی",
+          "owner": "تعیین‌نشده",
+          "status": "در انتظار",
+          "documents": []
+        }
+      ],
+      "strengths": [
+        "انگیزه بالا و تعامل اجتماعی مثبت",
+        "آشنایی خوب با مبانی فقهی"
+      ],
+      "weaknesses": [
+        "نیاز به تقویت تحلیل ساختاری پرونده‌ها و استدلال منطقی"
+      ],
+      "idpNotes": "ثبت‌نام در دوره تفکر انتقادی و استدلال حقوقی دانش‌آموزی.",
+      "ruleVersionId": "rule-v1.0",
+      "domains": [
+        {
+          "domainId": "DOM-05",
+          "proficiency": "متوسط",
+          "domainScore": 76,
+          "evidence": "عملکرد سازنده در فعالیت گروهی میانجی‌گری همسالان",
+          "successfulPrograms": [
+            "PR-1405-0018"
+          ],
+          "trainingGaps": [
+            "تکنیک‌های اقناع ساختارمند"
+          ],
+          "growthPath": "دوره مذاکره و حل اختلاف مقدماتی"
+        }
+      ],
+      "growthHistory": [
+        {
+          "period": "بهار ۱۴۰۵",
+          "score": 68.5,
+          "axisA": 67,
+          "axisM": 70,
+          "axisE": 75
+        },
+        {
+          "period": "تابستان ۱۴۰۵",
+          "score": 72.1,
+          "axisA": 71,
+          "axisM": 73,
+          "axisE": 76
+        },
+        {
+          "period": "پاییز ۱۴۰۵",
+          "score": 74.8,
+          "axisA": 74,
+          "axisM": 76,
+          "axisE": 78
+        }
+      ]
+    },
+    {
+      "personUid": "UID-1405-01004",
+      "code": "SD-1405-00824",
+      "cohort": "SD",
+      "status": "رتبه‌بندی‌شده",
+      "referrerCodes": [
+        "MA-000126"
+      ],
+      "referredAt": "2026-04-14T09:00:00Z",
+      "province": "فارس",
+      "city": "شیراز",
+      "schoolInfo": {
+        "schoolName": "دبیرستان فرزانگان شیراز",
+        "schoolType": "سمپاد (تیزهوشان)",
+        "educationDistrict": "ناحیه ۲ شیراز",
+        "grade": "دوازدهم",
+        "major": "علوم انسانی",
+        "gpa": 19.62,
+        "competitions": [
+          "رتبه برتر آزمون استدلال استانی فارس"
+        ]
+      },
+      "currentStage": 8,
+      "lifecycle": [
+        {
+          "stageNumber": 1,
+          "title": "۱. معرفی اولیه",
+          "owner": "مدیر دانش‌آموزی",
+          "startedAt": "2026-04-05T09:00:00Z",
+          "completedAt": "2026-04-14T10:30:00Z",
+          "status": "تکمیل‌شده",
+          "documents": [
+            "گزارش مرحله"
+          ]
+        },
+        {
+          "stageNumber": 2,
+          "title": "۲. غربالگری اولیه",
+          "owner": "مدیر دانش‌آموزی",
+          "startedAt": "2026-04-14T10:30:00Z",
+          "completedAt": "2026-04-26T11:00:00Z",
+          "status": "تکمیل‌شده",
+          "documents": [
+            "گزارش مرحله"
+          ]
+        },
+        {
+          "stageNumber": 3,
+          "title": "۳. پذیرش و تشکیل پرونده",
+          "owner": "مدیر دانش‌آموزی",
+          "startedAt": "2026-04-26T11:00:00Z",
+          "completedAt": "2026-05-12T08:45:00Z",
+          "status": "تکمیل‌شده",
+          "documents": [
+            "فرم پذیرش رسمی",
+            "تأییدیه تحصیلی"
+          ]
+        },
+        {
+          "stageNumber": 4,
+          "title": "۴. ارزیابی پایه",
+          "owner": "مدیر دانش‌آموزی",
+          "startedAt": "2026-05-12T08:45:00Z",
+          "completedAt": "2026-05-28T13:15:00Z",
+          "status": "تکمیل‌شده",
+          "documents": [
+            "گزارش مرحله"
+          ]
+        },
+        {
+          "stageNumber": 5,
+          "title": "۵. تعیین مسیر آموزشی",
+          "owner": "مدیر دانش‌آموزی",
+          "startedAt": "2026-05-28T13:15:00Z",
+          "completedAt": "2026-06-20T09:30:00Z",
+          "status": "تکمیل‌شده",
+          "documents": [
+            "گزارش مرحله"
+          ]
+        },
+        {
+          "stageNumber": 6,
+          "title": "۶. آموزش و توانمندسازی",
+          "owner": "مدیر دانش‌آموزی",
+          "startedAt": "2026-06-20T09:30:00Z",
+          "completedAt": "2026-08-10T11:20:00Z",
+          "status": "تکمیل‌شده",
+          "documents": [
+            "گزارش مرحله"
+          ]
+        },
+        {
+          "stageNumber": 7,
+          "title": "۷. ارزیابی تکمیلی",
+          "owner": "مدیر دانش‌آموزی",
+          "startedAt": "2026-08-10T11:20:00Z",
+          "completedAt": "2026-09-05T14:00:00Z",
+          "status": "تکمیل‌شده",
+          "documents": [
+            "گزارش مرحله"
+          ]
+        },
+        {
+          "stageNumber": 8,
+          "title": "۸. رتبه‌بندی و تعیین سطح",
+          "owner": "مدیر دانش‌آموزی",
+          "startedAt": "2026-09-05T14:00:00Z",
+          "status": "در حال انجام",
+          "documents": [
+            "مستندات جاری"
+          ]
+        },
+        {
+          "stageNumber": 9,
+          "title": "۹. هدایت و پرورش تخصصی",
+          "owner": "تعیین‌نشده",
+          "status": "در انتظار",
+          "documents": []
+        }
+      ],
+      "strengths": [
+        "درک سریع مفاهیم حقوق اساسی",
+        "آماده انتقال به دوره دانشجویی"
+      ],
+      "weaknesses": [
+        "نیاز به توسعه کار تیمی در پروژه‌های بلندمدت"
+      ],
+      "idpNotes": "فارغ‌التحصیل پایه دوازدهم — واجد شرایط اجرای فرایند انتقال دانش‌آموز به دانشجو.",
+      "ruleVersionId": "rule-v1.0",
+      "domains": [
+        {
+          "domainId": "DOM-07",
+          "proficiency": "پیشرفته",
+          "domainScore": 84,
+          "evidence": "تحلیل ممتاز اصول قانون اساسی در آزمون استدلال",
+          "successfulPrograms": [
+            "PR-1405-0019"
+          ],
+          "trainingGaps": [
+            "آشنایی با حقوق اداری تطبیقی"
+          ],
+          "growthPath": "مسیر حقوق عمومی و حکمرانی پس از ورود به دانشگاه"
+        }
+      ],
+      "growthHistory": [
+        {
+          "period": "بهار ۱۴۰۵",
+          "score": 76.2,
+          "axisA": 78,
+          "axisM": 74,
+          "axisE": 79
+        },
+        {
+          "period": "تابستان ۱۴۰۵",
+          "score": 80.1,
+          "axisA": 82,
+          "axisM": 78,
+          "axisE": 81
+        },
+        {
+          "period": "پاییز ۱۴۰۵",
+          "score": 82.8,
+          "axisA": 85,
+          "axisM": 81,
+          "axisE": 82
+        }
+      ]
+    },
+    {
+      "personUid": "UID-1405-01005",
+      "code": "SD-1405-00825",
+      "cohort": "SD",
+      "status": "در غربالگری",
+      "referrerCodes": [
+        "MK-000216"
+      ],
+      "referredAt": "2026-09-01T09:00:00Z",
+      "province": "خراسان رضوی",
+      "city": "مشهد",
+      "schoolInfo": {
+        "schoolName": "دبیرستان هاشمی‌نژاد مشهد",
+        "schoolType": "سمپاد (تیزهوشان)",
+        "educationDistrict": "ناحیه ۱ مشهد",
+        "grade": "دهم",
+        "major": "ریاضی و فیزیک",
+        "gpa": 19.35,
+        "competitions": [
+          "مقام اول المپیاد استدلال منطقی استان"
+        ]
+      },
+      "currentStage": 2,
+      "lifecycle": [
+        {
+          "stageNumber": 1,
+          "title": "۱. معرفی اولیه",
+          "owner": "مدیر دانش‌آموزی",
+          "startedAt": "2026-04-05T09:00:00Z",
+          "completedAt": "2026-04-14T10:30:00Z",
+          "status": "تکمیل‌شده",
+          "documents": [
+            "گزارش مرحله"
+          ]
+        },
+        {
+          "stageNumber": 2,
+          "title": "۲. غربالگری اولیه",
+          "owner": "مدیر دانش‌آموزی",
+          "startedAt": "2026-04-14T10:30:00Z",
+          "status": "در حال انجام",
+          "documents": [
+            "فرم معرفی اولیه"
+          ]
+        },
+        {
+          "stageNumber": 3,
+          "title": "۳. پذیرش و تشکیل پرونده",
+          "owner": "تعیین‌نشده",
+          "status": "در انتظار",
+          "documents": []
+        },
+        {
+          "stageNumber": 4,
+          "title": "۴. ارزیابی پایه",
+          "owner": "تعیین‌نشده",
+          "status": "در انتظار",
+          "documents": []
+        },
+        {
+          "stageNumber": 5,
+          "title": "۵. تعیین مسیر آموزشی",
+          "owner": "تعیین‌نشده",
+          "status": "در انتظار",
+          "documents": []
+        },
+        {
+          "stageNumber": 6,
+          "title": "۶. آموزش و توانمندسازی",
+          "owner": "تعیین‌نشده",
+          "status": "در انتظار",
+          "documents": []
+        },
+        {
+          "stageNumber": 7,
+          "title": "۷. ارزیابی تکمیلی",
+          "owner": "تعیین‌نشده",
+          "status": "در انتظار",
+          "documents": []
+        },
+        {
+          "stageNumber": 8,
+          "title": "۸. رتبه‌بندی و تعیین سطح",
+          "owner": "تعیین‌نشده",
+          "status": "در انتظار",
+          "documents": []
+        },
+        {
+          "stageNumber": 9,
+          "title": "۹. هدایت و پرورش تخصصی",
+          "owner": "تعیین‌نشده",
+          "status": "در انتظار",
+          "documents": []
+        }
+      ],
+      "strengths": [
+        "استعداد قوی در منطق ریاضی و تحلیل ساختارمند"
+      ],
+      "weaknesses": [
+        "ارزیابی پایه هنوز تکمیل نشده است"
+      ],
+      "idpNotes": "در انتظار تکمیل اطلاعات ولی قانونی و تأیید رضایت‌نامه کتبی جهت ورود به مرحله ۳.",
+      "ruleVersionId": "rule-v1.0",
+      "domains": [],
+      "growthHistory": [
+        {
+          "period": "پاییز ۱۴۰۵",
+          "score": 78,
+          "axisA": 80,
+          "axisM": 76,
+          "axisE": 0
+        }
+      ]
+    },
+    {
+      "personUid": "UID-1405-01006",
+      "code": "SD-1405-00826",
+      "cohort": "SD",
+      "status": "در حال آموزش",
+      "referrerCodes": [
+        "MA-000127"
+      ],
+      "referredAt": "2026-04-20T09:00:00Z",
+      "province": "آذربایجان شرقی",
+      "city": "تبریز",
+      "schoolInfo": {
+        "schoolName": "دبیرستان نمونه دولتی طالقانی تبریز",
+        "schoolType": "نمونه دولتی",
+        "educationDistrict": "ناحیه ۴ تبریز",
+        "grade": "یازدهم",
+        "major": "علوم انسانی",
+        "gpa": 18.75,
+        "competitions": [
+          "شرکت‌کننده فعال نشست‌های سواد حقوقی تبریز"
+        ]
+      },
+      "currentStage": 6,
+      "lifecycle": [
+        {
+          "stageNumber": 1,
+          "title": "۱. معرفی اولیه",
+          "owner": "مدیر دانش‌آموزی",
+          "startedAt": "2026-04-05T09:00:00Z",
+          "completedAt": "2026-04-14T10:30:00Z",
+          "status": "تکمیل‌شده",
+          "documents": [
+            "گزارش مرحله"
+          ]
+        },
+        {
+          "stageNumber": 2,
+          "title": "۲. غربالگری اولیه",
+          "owner": "مدیر دانش‌آموزی",
+          "startedAt": "2026-04-14T10:30:00Z",
+          "completedAt": "2026-04-26T11:00:00Z",
+          "status": "تکمیل‌شده",
+          "documents": [
+            "گزارش مرحله"
+          ]
+        },
+        {
+          "stageNumber": 3,
+          "title": "۳. پذیرش و تشکیل پرونده",
+          "owner": "مدیر دانش‌آموزی",
+          "startedAt": "2026-04-26T11:00:00Z",
+          "completedAt": "2026-05-12T08:45:00Z",
+          "status": "تکمیل‌شده",
+          "documents": [
+            "فرم پذیرش رسمی",
+            "تأییدیه تحصیلی"
+          ]
+        },
+        {
+          "stageNumber": 4,
+          "title": "۴. ارزیابی پایه",
+          "owner": "مدیر دانش‌آموزی",
+          "startedAt": "2026-05-12T08:45:00Z",
+          "completedAt": "2026-05-28T13:15:00Z",
+          "status": "تکمیل‌شده",
+          "documents": [
+            "گزارش مرحله"
+          ]
+        },
+        {
+          "stageNumber": 5,
+          "title": "۵. تعیین مسیر آموزشی",
+          "owner": "مدیر دانش‌آموزی",
+          "startedAt": "2026-05-28T13:15:00Z",
+          "completedAt": "2026-06-20T09:30:00Z",
+          "status": "تکمیل‌شده",
+          "documents": [
+            "گزارش مرحله"
+          ]
+        },
+        {
+          "stageNumber": 6,
+          "title": "۶. آموزش و توانمندسازی",
+          "owner": "مدیر دانش‌آموزی",
+          "startedAt": "2026-06-20T09:30:00Z",
+          "status": "در حال انجام",
+          "documents": [
+            "مستندات جاری"
+          ]
+        },
+        {
+          "stageNumber": 7,
+          "title": "۷. ارزیابی تکمیلی",
+          "owner": "تعیین‌نشده",
+          "status": "در انتظار",
+          "documents": []
+        },
+        {
+          "stageNumber": 8,
+          "title": "۸. رتبه‌بندی و تعیین سطح",
+          "owner": "تعیین‌نشده",
+          "status": "در انتظار",
+          "documents": []
+        },
+        {
+          "stageNumber": 9,
+          "title": "۹. هدایت و پرورش تخصصی",
+          "owner": "تعیین‌نشده",
+          "status": "در انتظار",
+          "documents": []
+        }
+      ],
+      "strengths": [
+        "قدرت بیان مناسب در رقابت‌های گروهی",
+        "هوش تحلیلی خوب"
+      ],
+      "weaknesses": [
+        "نمره محور اخلاقی زیر حدنصاب (نیازمند کارگاه پایبندی به تعهدات و نظم)"
+      ],
+      "idpNotes": "ارائه بسته مداخله تربیتی و پیگیری ماهانه توسط مشاور پرورشی استان.",
+      "ruleVersionId": "rule-v1.0",
+      "domains": [
+        {
+          "domainId": "DOM-04",
+          "proficiency": "متوسط",
+          "domainScore": 77,
+          "evidence": "اجرای قابل قبول در دفاع شفاهی مقدماتی",
+          "successfulPrograms": [
+            "PR-1405-0018"
+          ],
+          "trainingGaps": [
+            "نظم پژوهشی و رعایت اخلاق مناظره"
+          ],
+          "growthPath": "تکمیل دوره اخلاق اجتماعی پیش از ارزیابی مجدد"
+        }
+      ],
+      "growthHistory": [
+        {
+          "period": "بهار ۱۴۰۵",
+          "score": 71,
+          "axisA": 78,
+          "axisM": 76,
+          "axisE": 59
+        },
+        {
+          "period": "تابستان ۱۴۰۵",
+          "score": 72.5,
+          "axisA": 80,
+          "axisM": 78,
+          "axisE": 61
+        },
+        {
+          "period": "پاییز ۱۴۰۵",
+          "score": 74.1,
+          "axisA": 81,
+          "axisM": 79,
+          "axisE": 62
+        }
+      ]
+    },
+    {
+      "personUid": "UID-1405-01007",
+      "code": "SJ-1405-00321",
+      "cohort": "SJ",
+      "status": "رتبه‌بندی‌شده",
+      "referrerCodes": [
+        "MK-000214",
+        "MV-000031"
+      ],
+      "referredAt": "2026-03-28T09:00:00Z",
+      "province": "تهران",
+      "city": "تهران",
+      "universityInfo": {
+        "universityName": "دانشگاه تهران",
+        "faculty": "دانشکده حقوق و علوم سیاسی",
+        "degree": "کارشناسی ارشد",
+        "major": "حقوق جزا و جرم‌شناسی",
+        "semester": 3,
+        "gpa": 18.85,
+        "papersCount": 4,
+        "advisorName": "دکتر حمیدرضا بهرامی",
+        "activities": [
+          "برگزیده اول موت‌کورت کیفری ملی",
+          "دبیر انجمن علمی حقوق دانشگاه تهران"
+        ]
+      },
+      "currentStage": 9,
+      "lifecycle": [
+        {
+          "stageNumber": 1,
+          "title": "۱. معرفی اولیه",
+          "owner": "مدیر دانشجویی",
+          "startedAt": "2026-04-05T09:00:00Z",
+          "completedAt": "2026-04-14T10:30:00Z",
+          "status": "تکمیل‌شده",
+          "documents": [
+            "گزارش مرحله"
+          ]
+        },
+        {
+          "stageNumber": 2,
+          "title": "۲. غربالگری اولیه",
+          "owner": "مدیر دانشجویی",
+          "startedAt": "2026-04-14T10:30:00Z",
+          "completedAt": "2026-04-26T11:00:00Z",
+          "status": "تکمیل‌شده",
+          "documents": [
+            "گزارش مرحله"
+          ]
+        },
+        {
+          "stageNumber": 3,
+          "title": "۳. پذیرش و تشکیل پرونده",
+          "owner": "مدیر دانشجویی",
+          "startedAt": "2026-04-26T11:00:00Z",
+          "completedAt": "2026-05-12T08:45:00Z",
+          "status": "تکمیل‌شده",
+          "documents": [
+            "فرم پذیرش رسمی",
+            "تأییدیه تحصیلی"
+          ]
+        },
+        {
+          "stageNumber": 4,
+          "title": "۴. ارزیابی پایه",
+          "owner": "مدیر دانشجویی",
+          "startedAt": "2026-05-12T08:45:00Z",
+          "completedAt": "2026-05-28T13:15:00Z",
+          "status": "تکمیل‌شده",
+          "documents": [
+            "گزارش مرحله"
+          ]
+        },
+        {
+          "stageNumber": 5,
+          "title": "۵. تعیین مسیر آموزشی",
+          "owner": "مدیر دانشجویی",
+          "startedAt": "2026-05-28T13:15:00Z",
+          "completedAt": "2026-06-20T09:30:00Z",
+          "status": "تکمیل‌شده",
+          "documents": [
+            "گزارش مرحله"
+          ]
+        },
+        {
+          "stageNumber": 6,
+          "title": "۶. آموزش و توانمندسازی",
+          "owner": "مدیر دانشجویی",
+          "startedAt": "2026-06-20T09:30:00Z",
+          "completedAt": "2026-08-10T11:20:00Z",
+          "status": "تکمیل‌شده",
+          "documents": [
+            "گزارش مرحله"
+          ]
+        },
+        {
+          "stageNumber": 7,
+          "title": "۷. ارزیابی تکمیلی",
+          "owner": "مدیر دانشجویی",
+          "startedAt": "2026-08-10T11:20:00Z",
+          "completedAt": "2026-09-05T14:00:00Z",
+          "status": "تکمیل‌شده",
+          "documents": [
+            "گزارش مرحله"
+          ]
+        },
+        {
+          "stageNumber": 8,
+          "title": "۸. رتبه‌بندی و تعیین سطح",
+          "owner": "مدیر دانشجویی",
+          "startedAt": "2026-09-05T14:00:00Z",
+          "completedAt": "2026-10-01T10:00:00Z",
+          "status": "تکمیل‌شده",
+          "documents": [
+            "گزارش مرحله"
+          ]
+        },
+        {
+          "stageNumber": 9,
+          "title": "۹. هدایت و پرورش تخصصی",
+          "owner": "مدیر دانشجویی",
+          "startedAt": "2026-10-01T10:00:00Z",
+          "status": "در حال انجام",
+          "documents": [
+            "مستندات جاری"
+          ]
+        }
+      ],
+      "strengths": [
+        "تحلیل عمیق پرونده‌های پیچیده کیفری",
+        "لایحه نویسی مستند و مستدل",
+        "اصالت کامل آثار علمی"
+      ],
+      "weaknesses": [
+        "نیاز به تجربه بیشتر در داوری تجاری بین‌المللی"
+      ],
+      "idpNotes": "معرفی به کارگروه پرورش قضات آینده و کارآموزی تخصصی در دیوان عالی کشور.",
+      "ruleVersionId": "rule-v1.0",
+      "domains": [
+        {
+          "domainId": "DOM-08",
+          "proficiency": "سرآمد",
+          "domainScore": 95,
+          "evidence": "انتشار ۲ مقاله علمی-پژوهشی در ادله اثبات کیفری و قهرمانی موت‌کورت تخصصی",
+          "successfulPrograms": [
+            "PR-1405-0020",
+            "PR-1405-0021"
+          ],
+          "trainingGaps": [
+            "آشنایی با جرایم سایبری فراملی"
+          ],
+          "growthPath": "هدایت تخصصی به کرسی قضاوت کیفری و پژوهشگاه قوه قضاییه"
+        },
+        {
+          "domainId": "DOM-02",
+          "proficiency": "سرآمد",
+          "domainScore": 92,
+          "evidence": "عملکرد بی‌نقص در آزمون تحلیل پرونده و صدور رأی فرضی",
+          "successfulPrograms": [
+            "PR-1405-0021"
+          ],
+          "trainingGaps": [
+            "مدیریت پرونده‌های کثیرالشاکی"
+          ],
+          "growthPath": "شرکت در شبیه‌سازی شعب تخصصی دادگاه کیفری یک"
+        }
+      ],
+      "growthHistory": [
+        {
+          "period": "بهار ۱۴۰۵",
+          "score": 87.4,
+          "axisA": 89,
+          "axisM": 86,
+          "axisE": 89
+        },
+        {
+          "period": "تابستان ۱۴۰۵",
+          "score": 90.8,
+          "axisA": 92,
+          "axisM": 90,
+          "axisE": 91
+        },
+        {
+          "period": "پاییز ۱۴۰۵",
+          "score": 93.6,
+          "axisA": 95,
+          "axisM": 93,
+          "axisE": 93
+        }
+      ]
+    },
+    {
+      "personUid": "UID-1405-01008",
+      "code": "SJ-1405-00322",
+      "cohort": "SJ",
+      "status": "رتبه‌بندی‌شده",
+      "referrerCodes": [
+        "MK-000216"
+      ],
+      "referredAt": "2026-04-04T09:00:00Z",
+      "province": "خراسان رضوی",
+      "city": "مشهد",
+      "universityInfo": {
+        "universityName": "دانشگاه فردوسی مشهد",
+        "faculty": "دانشکده حقوق و علوم سیاسی",
+        "degree": "کارشناسی ارشد",
+        "major": "حقوق بین‌الملل",
+        "semester": 2,
+        "gpa": 18.42,
+        "papersCount": 3,
+        "advisorName": "دکتر سمانه رضوی",
+        "activities": [
+          "عضو تیم موت‌کورت جساپ",
+          "مدرس کارگاه حقوق معاهدات"
+        ]
+      },
+      "currentStage": 9,
+      "lifecycle": [
+        {
+          "stageNumber": 1,
+          "title": "۱. معرفی اولیه",
+          "owner": "مدیر دانشجویی",
+          "startedAt": "2026-04-05T09:00:00Z",
+          "completedAt": "2026-04-14T10:30:00Z",
+          "status": "تکمیل‌شده",
+          "documents": [
+            "گزارش مرحله"
+          ]
+        },
+        {
+          "stageNumber": 2,
+          "title": "۲. غربالگری اولیه",
+          "owner": "مدیر دانشجویی",
+          "startedAt": "2026-04-14T10:30:00Z",
+          "completedAt": "2026-04-26T11:00:00Z",
+          "status": "تکمیل‌شده",
+          "documents": [
+            "گزارش مرحله"
+          ]
+        },
+        {
+          "stageNumber": 3,
+          "title": "۳. پذیرش و تشکیل پرونده",
+          "owner": "مدیر دانشجویی",
+          "startedAt": "2026-04-26T11:00:00Z",
+          "completedAt": "2026-05-12T08:45:00Z",
+          "status": "تکمیل‌شده",
+          "documents": [
+            "فرم پذیرش رسمی",
+            "تأییدیه تحصیلی"
+          ]
+        },
+        {
+          "stageNumber": 4,
+          "title": "۴. ارزیابی پایه",
+          "owner": "مدیر دانشجویی",
+          "startedAt": "2026-05-12T08:45:00Z",
+          "completedAt": "2026-05-28T13:15:00Z",
+          "status": "تکمیل‌شده",
+          "documents": [
+            "گزارش مرحله"
+          ]
+        },
+        {
+          "stageNumber": 5,
+          "title": "۵. تعیین مسیر آموزشی",
+          "owner": "مدیر دانشجویی",
+          "startedAt": "2026-05-28T13:15:00Z",
+          "completedAt": "2026-06-20T09:30:00Z",
+          "status": "تکمیل‌شده",
+          "documents": [
+            "گزارش مرحله"
+          ]
+        },
+        {
+          "stageNumber": 6,
+          "title": "۶. آموزش و توانمندسازی",
+          "owner": "مدیر دانشجویی",
+          "startedAt": "2026-06-20T09:30:00Z",
+          "completedAt": "2026-08-10T11:20:00Z",
+          "status": "تکمیل‌شده",
+          "documents": [
+            "گزارش مرحله"
+          ]
+        },
+        {
+          "stageNumber": 7,
+          "title": "۷. ارزیابی تکمیلی",
+          "owner": "مدیر دانشجویی",
+          "startedAt": "2026-08-10T11:20:00Z",
+          "completedAt": "2026-09-05T14:00:00Z",
+          "status": "تکمیل‌شده",
+          "documents": [
+            "گزارش مرحله"
+          ]
+        },
+        {
+          "stageNumber": 8,
+          "title": "۸. رتبه‌بندی و تعیین سطح",
+          "owner": "مدیر دانشجویی",
+          "startedAt": "2026-09-05T14:00:00Z",
+          "completedAt": "2026-10-01T10:00:00Z",
+          "status": "تکمیل‌شده",
+          "documents": [
+            "گزارش مرحله"
+          ]
+        },
+        {
+          "stageNumber": 9,
+          "title": "۹. هدایت و پرورش تخصصی",
+          "owner": "مدیر دانشجویی",
+          "startedAt": "2026-10-01T10:00:00Z",
+          "status": "در حال انجام",
+          "documents": [
+            "مستندات جاری"
+          ]
+        }
+      ],
+      "strengths": [
+        "تسلط بالا بر حقوق بین‌الملل و مذاکره چندجانبه",
+        "توانمندی دفاع شفاهی و اقناع"
+      ],
+      "weaknesses": [
+        "نیاز به افزایش دقت در آیین دادرسی داخلی"
+      ],
+      "idpNotes": "هدایت به کارگروه دعاوی بین‌المللی و داوری تجاری قوه قضاییه.",
+      "ruleVersionId": "rule-v1.0",
+      "domains": [
+        {
+          "domainId": "DOM-06",
+          "proficiency": "سرآمد",
+          "domainScore": 91,
+          "evidence": "مقاله برگزیده داوری سرمایه‌گذاری و عملکرد ممتاز در موت‌کورت تخصصی",
+          "successfulPrograms": [
+            "PR-1405-0020",
+            "PR-1405-0022"
+          ],
+          "trainingGaps": [
+            "تحریم‌های بانکی و حقوق تجارت بین‌الملل"
+          ],
+          "growthPath": "کارورزی در مرکز امور حقوقی بین‌المللی"
+        },
+        {
+          "domainId": "DOM-05",
+          "proficiency": "پیشرفته",
+          "domainScore": 89,
+          "evidence": "رتبه اول کارگاه مذاکره و حل اختلاف حقوقی",
+          "successfulPrograms": [
+            "PR-1405-0022"
+          ],
+          "trainingGaps": [
+            "میانجی‌گری در اختلافات پیچیده چندطرفه"
+          ],
+          "growthPath": "گواهینامه داوری تخصصی"
+        }
+      ],
+      "growthHistory": [
+        {
+          "period": "بهار ۱۴۰۵",
+          "score": 83.2,
+          "axisA": 84,
+          "axisM": 86,
+          "axisE": 83
+        },
+        {
+          "period": "تابستان ۱۴۰۵",
+          "score": 86.9,
+          "axisA": 88,
+          "axisM": 89,
+          "axisE": 85
+        },
+        {
+          "period": "پاییز ۱۴۰۵",
+          "score": 89.5,
+          "axisA": 90,
+          "axisM": 91,
+          "axisE": 88
+        }
+      ]
+    },
+    {
+      "personUid": "UID-1405-01009",
+      "code": "SJ-1405-00323",
+      "cohort": "SJ",
+      "status": "رتبه‌بندی‌شده",
+      "referrerCodes": [
+        "MV-000032"
+      ],
+      "referredAt": "2026-04-09T09:00:00Z",
+      "province": "قم",
+      "city": "قم",
+      "universityInfo": {
+        "universityName": "دانشگاه قم",
+        "faculty": "دانشکده حقوق",
+        "degree": "دکتری",
+        "major": "فقه و مبانی حقوق اسلامی",
+        "semester": 4,
+        "gpa": 19.1,
+        "papersCount": 7,
+        "advisorName": "حجت‌الاسلام دکتر محسن فقیهی",
+        "activities": [
+          "پژوهشگر برتر فقه القضاء",
+          "عضو هیئت تحریریه فصلنامه حقوق عمومی"
+        ]
+      },
+      "currentStage": 8,
+      "lifecycle": [
+        {
+          "stageNumber": 1,
+          "title": "۱. معرفی اولیه",
+          "owner": "مدیر دانشجویی",
+          "startedAt": "2026-04-05T09:00:00Z",
+          "completedAt": "2026-04-14T10:30:00Z",
+          "status": "تکمیل‌شده",
+          "documents": [
+            "گزارش مرحله"
+          ]
+        },
+        {
+          "stageNumber": 2,
+          "title": "۲. غربالگری اولیه",
+          "owner": "مدیر دانشجویی",
+          "startedAt": "2026-04-14T10:30:00Z",
+          "completedAt": "2026-04-26T11:00:00Z",
+          "status": "تکمیل‌شده",
+          "documents": [
+            "گزارش مرحله"
+          ]
+        },
+        {
+          "stageNumber": 3,
+          "title": "۳. پذیرش و تشکیل پرونده",
+          "owner": "مدیر دانشجویی",
+          "startedAt": "2026-04-26T11:00:00Z",
+          "completedAt": "2026-05-12T08:45:00Z",
+          "status": "تکمیل‌شده",
+          "documents": [
+            "فرم پذیرش رسمی",
+            "تأییدیه تحصیلی"
+          ]
+        },
+        {
+          "stageNumber": 4,
+          "title": "۴. ارزیابی پایه",
+          "owner": "مدیر دانشجویی",
+          "startedAt": "2026-05-12T08:45:00Z",
+          "completedAt": "2026-05-28T13:15:00Z",
+          "status": "تکمیل‌شده",
+          "documents": [
+            "گزارش مرحله"
+          ]
+        },
+        {
+          "stageNumber": 5,
+          "title": "۵. تعیین مسیر آموزشی",
+          "owner": "مدیر دانشجویی",
+          "startedAt": "2026-05-28T13:15:00Z",
+          "completedAt": "2026-06-20T09:30:00Z",
+          "status": "تکمیل‌شده",
+          "documents": [
+            "گزارش مرحله"
+          ]
+        },
+        {
+          "stageNumber": 6,
+          "title": "۶. آموزش و توانمندسازی",
+          "owner": "مدیر دانشجویی",
+          "startedAt": "2026-06-20T09:30:00Z",
+          "completedAt": "2026-08-10T11:20:00Z",
+          "status": "تکمیل‌شده",
+          "documents": [
+            "گزارش مرحله"
+          ]
+        },
+        {
+          "stageNumber": 7,
+          "title": "۷. ارزیابی تکمیلی",
+          "owner": "مدیر دانشجویی",
+          "startedAt": "2026-08-10T11:20:00Z",
+          "completedAt": "2026-09-05T14:00:00Z",
+          "status": "تکمیل‌شده",
+          "documents": [
+            "گزارش مرحله"
+          ]
+        },
+        {
+          "stageNumber": 8,
+          "title": "۸. رتبه‌بندی و تعیین سطح",
+          "owner": "مدیر دانشجویی",
+          "startedAt": "2026-09-05T14:00:00Z",
+          "status": "در حال انجام",
+          "documents": [
+            "مستندات جاری"
+          ]
+        },
+        {
+          "stageNumber": 9,
+          "title": "۹. هدایت و پرورش تخصصی",
+          "owner": "تعیین‌نشده",
+          "status": "در انتظار",
+          "documents": []
+        }
+      ],
+      "strengths": [
+        "استنباط عمیق فقهی-حقوقی",
+        "اخلاق حرفه‌ای و امانت‌داری مثال‌زدنی",
+        "پژوهشگری سطح بالا"
+      ],
+      "weaknesses": [
+        "نیاز به حضور بیشتر در رقابت‌های شفاهی و مذاکره کاربردی"
+      ],
+      "idpNotes": "انتساب به حوزه قضاوت و تشخیص موضوع و پژوهشگاه حقوق عمومی.",
+      "ruleVersionId": "rule-v1.0",
+      "domains": [
+        {
+          "domainId": "DOM-02",
+          "proficiency": "پیشرفته",
+          "domainScore": 88,
+          "evidence": "پژوهش مستند در قواعد فقهی دادرسی و رأی‌نویسی",
+          "successfulPrograms": [
+            "PR-1405-0021"
+          ],
+          "trainingGaps": [
+            "آشنایی با سامانه‌های هوشمند قضایی"
+          ],
+          "growthPath": "کارگاه تحلیل آراء وحدت رویه"
+        },
+        {
+          "domainId": "DOM-07",
+          "proficiency": "پیشرفته",
+          "domainScore": 86,
+          "evidence": "تدوین پیش‌نویس پژوهشی اصلاح قوانین اداری",
+          "successfulPrograms": [
+            "PR-1405-0021"
+          ],
+          "trainingGaps": [
+            "تنظیم‌گری اقتصادی"
+          ],
+          "growthPath": "همکاری با معاونت حقوقی و امور مجلس"
+        }
+      ],
+      "growthHistory": [
+        {
+          "period": "بهار ۱۴۰۵",
+          "score": 80.5,
+          "axisA": 85,
+          "axisM": 74,
+          "axisE": 90
+        },
+        {
+          "period": "تابستان ۱۴۰۵",
+          "score": 83.4,
+          "axisA": 87,
+          "axisM": 77,
+          "axisE": 91
+        },
+        {
+          "period": "پاییز ۱۴۰۵",
+          "score": 85.7,
+          "axisA": 89,
+          "axisM": 79,
+          "axisE": 92
+        }
+      ]
+    },
+    {
+      "personUid": "UID-1405-01010",
+      "code": "SJ-1405-00324",
+      "cohort": "SJ",
+      "status": "رتبه‌بندی‌شده",
+      "referrerCodes": [
+        "MV-000032",
+        "MK-000214"
+      ],
+      "referredAt": "2026-04-16T09:00:00Z",
+      "province": "قم",
+      "city": "قم",
+      "universityInfo": {
+        "universityName": "دانشگاه مفید قم",
+        "faculty": "دانشکده حقوق",
+        "degree": "کارشناسی",
+        "major": "حقوق خصوصی",
+        "semester": 7,
+        "gpa": 18.2,
+        "papersCount": 2,
+        "advisorName": "دکتر سعید محسنی",
+        "activities": [
+          "برگزیده کارگاه تنظیم قراردادهای تجاری",
+          "همیار کلینیک حقوقی دانشگاه"
+        ]
+      },
+      "currentStage": 8,
+      "lifecycle": [
+        {
+          "stageNumber": 1,
+          "title": "۱. معرفی اولیه",
+          "owner": "مدیر دانشجویی",
+          "startedAt": "2026-04-05T09:00:00Z",
+          "completedAt": "2026-04-14T10:30:00Z",
+          "status": "تکمیل‌شده",
+          "documents": [
+            "گزارش مرحله"
+          ]
+        },
+        {
+          "stageNumber": 2,
+          "title": "۲. غربالگری اولیه",
+          "owner": "مدیر دانشجویی",
+          "startedAt": "2026-04-14T10:30:00Z",
+          "completedAt": "2026-04-26T11:00:00Z",
+          "status": "تکمیل‌شده",
+          "documents": [
+            "گزارش مرحله"
+          ]
+        },
+        {
+          "stageNumber": 3,
+          "title": "۳. پذیرش و تشکیل پرونده",
+          "owner": "مدیر دانشجویی",
+          "startedAt": "2026-04-26T11:00:00Z",
+          "completedAt": "2026-05-12T08:45:00Z",
+          "status": "تکمیل‌شده",
+          "documents": [
+            "فرم پذیرش رسمی",
+            "تأییدیه تحصیلی"
+          ]
+        },
+        {
+          "stageNumber": 4,
+          "title": "۴. ارزیابی پایه",
+          "owner": "مدیر دانشجویی",
+          "startedAt": "2026-05-12T08:45:00Z",
+          "completedAt": "2026-05-28T13:15:00Z",
+          "status": "تکمیل‌شده",
+          "documents": [
+            "گزارش مرحله"
+          ]
+        },
+        {
+          "stageNumber": 5,
+          "title": "۵. تعیین مسیر آموزشی",
+          "owner": "مدیر دانشجویی",
+          "startedAt": "2026-05-28T13:15:00Z",
+          "completedAt": "2026-06-20T09:30:00Z",
+          "status": "تکمیل‌شده",
+          "documents": [
+            "گزارش مرحله"
+          ]
+        },
+        {
+          "stageNumber": 6,
+          "title": "۶. آموزش و توانمندسازی",
+          "owner": "مدیر دانشجویی",
+          "startedAt": "2026-06-20T09:30:00Z",
+          "completedAt": "2026-08-10T11:20:00Z",
+          "status": "تکمیل‌شده",
+          "documents": [
+            "گزارش مرحله"
+          ]
+        },
+        {
+          "stageNumber": 7,
+          "title": "۷. ارزیابی تکمیلی",
+          "owner": "مدیر دانشجویی",
+          "startedAt": "2026-08-10T11:20:00Z",
+          "completedAt": "2026-09-05T14:00:00Z",
+          "status": "تکمیل‌شده",
+          "documents": [
+            "گزارش مرحله"
+          ]
+        },
+        {
+          "stageNumber": 8,
+          "title": "۸. رتبه‌بندی و تعیین سطح",
+          "owner": "مدیر دانشجویی",
+          "startedAt": "2026-09-05T14:00:00Z",
+          "status": "در حال انجام",
+          "documents": [
+            "مستندات جاری"
+          ]
+        },
+        {
+          "stageNumber": 9,
+          "title": "۹. هدایت و پرورش تخصصی",
+          "owner": "تعیین‌نشده",
+          "status": "در انتظار",
+          "documents": []
+        }
+      ],
+      "strengths": [
+        "نگارش دقیق دادخواست و قراردادهای مدنی",
+        "مشارکت فعال در کلینیک معاضدت حقوقی"
+      ],
+      "weaknesses": [
+        "نیاز به تقویت تحلیل در حوزه حقوق کیفری و عمومی"
+      ],
+      "idpNotes": "توسعه مهارت قراردادنویسی تخصصی و داوری تجاری داخلی.",
+      "ruleVersionId": "rule-v1.0",
+      "domains": [
+        {
+          "domainId": "DOM-09",
+          "proficiency": "پیشرفته",
+          "domainScore": 83,
+          "evidence": "رتبه برتر آزمون نگارش دادخواست و لایحه مدنی",
+          "successfulPrograms": [
+            "PR-1405-0020",
+            "PR-1405-0022"
+          ],
+          "trainingGaps": [
+            "حقوق مالکیت فکری و استارتاپ‌ها"
+          ],
+          "growthPath": "شرکت در کلینیک تخصصی حقوق شرکت‌ها"
+        }
+      ],
+      "growthHistory": [
+        {
+          "period": "بهار ۱۴۰۵",
+          "score": 75,
+          "axisA": 76,
+          "axisM": 75,
+          "axisE": 80
+        },
+        {
+          "period": "تابستان ۱۴۰۵",
+          "score": 78.2,
+          "axisA": 79,
+          "axisM": 78,
+          "axisE": 81
+        },
+        {
+          "period": "پاییز ۱۴۰۵",
+          "score": 80.6,
+          "axisA": 81,
+          "axisM": 80,
+          "axisE": 82
+        }
+      ]
+    },
+    {
+      "personUid": "UID-1405-01011",
+      "code": "SJ-1405-00325",
+      "cohort": "SJ",
+      "status": "در حال ارزیابی",
+      "referrerCodes": [
+        "MK-000214"
+      ],
+      "referredAt": "2026-04-21T09:00:00Z",
+      "province": "اصفهان",
+      "city": "اصفهان",
+      "universityInfo": {
+        "universityName": "دانشگاه اصفهان",
+        "faculty": "دانشکده علوم اداری و اقتصاد (گروه حقوق)",
+        "degree": "کارشناسی",
+        "major": "حقوق",
+        "semester": 6,
+        "gpa": 17.65,
+        "papersCount": 1,
+        "advisorName": "دکتر مهدی ترابی",
+        "activities": [
+          "عضو کانون مناظره دانشجویی",
+          "شرکت‌کننده موت‌کورت استانی"
+        ]
+      },
+      "currentStage": 7,
+      "lifecycle": [
+        {
+          "stageNumber": 1,
+          "title": "۱. معرفی اولیه",
+          "owner": "مدیر دانشجویی",
+          "startedAt": "2026-04-05T09:00:00Z",
+          "completedAt": "2026-04-14T10:30:00Z",
+          "status": "تکمیل‌شده",
+          "documents": [
+            "گزارش مرحله"
+          ]
+        },
+        {
+          "stageNumber": 2,
+          "title": "۲. غربالگری اولیه",
+          "owner": "مدیر دانشجویی",
+          "startedAt": "2026-04-14T10:30:00Z",
+          "completedAt": "2026-04-26T11:00:00Z",
+          "status": "تکمیل‌شده",
+          "documents": [
+            "گزارش مرحله"
+          ]
+        },
+        {
+          "stageNumber": 3,
+          "title": "۳. پذیرش و تشکیل پرونده",
+          "owner": "مدیر دانشجویی",
+          "startedAt": "2026-04-26T11:00:00Z",
+          "completedAt": "2026-05-12T08:45:00Z",
+          "status": "تکمیل‌شده",
+          "documents": [
+            "فرم پذیرش رسمی",
+            "تأییدیه تحصیلی"
+          ]
+        },
+        {
+          "stageNumber": 4,
+          "title": "۴. ارزیابی پایه",
+          "owner": "مدیر دانشجویی",
+          "startedAt": "2026-05-12T08:45:00Z",
+          "completedAt": "2026-05-28T13:15:00Z",
+          "status": "تکمیل‌شده",
+          "documents": [
+            "گزارش مرحله"
+          ]
+        },
+        {
+          "stageNumber": 5,
+          "title": "۵. تعیین مسیر آموزشی",
+          "owner": "مدیر دانشجویی",
+          "startedAt": "2026-05-28T13:15:00Z",
+          "completedAt": "2026-06-20T09:30:00Z",
+          "status": "تکمیل‌شده",
+          "documents": [
+            "گزارش مرحله"
+          ]
+        },
+        {
+          "stageNumber": 6,
+          "title": "۶. آموزش و توانمندسازی",
+          "owner": "مدیر دانشجویی",
+          "startedAt": "2026-06-20T09:30:00Z",
+          "completedAt": "2026-08-10T11:20:00Z",
+          "status": "تکمیل‌شده",
+          "documents": [
+            "گزارش مرحله"
+          ]
+        },
+        {
+          "stageNumber": 7,
+          "title": "۷. ارزیابی تکمیلی",
+          "owner": "مدیر دانشجویی",
+          "startedAt": "2026-08-10T11:20:00Z",
+          "status": "در حال انجام",
+          "documents": [
+            "مستندات جاری"
+          ]
+        },
+        {
+          "stageNumber": 8,
+          "title": "۸. رتبه‌بندی و تعیین سطح",
+          "owner": "تعیین‌نشده",
+          "status": "در انتظار",
+          "documents": []
+        },
+        {
+          "stageNumber": 9,
+          "title": "۹. هدایت و پرورش تخصصی",
+          "owner": "تعیین‌نشده",
+          "status": "در انتظار",
+          "documents": []
+        }
+      ],
+      "strengths": [
+        "انرژی بالا در دفاع شفاهی و کار گروهی"
+      ],
+      "weaknesses": [
+        "دارای یک مورد اختلاف ارزیابی بیش از ۱۵ نمره — منتظر داور سوم"
+      ],
+      "idpNotes": "تعیین تکلیف ارزیابی دارای اختلاف و سپس نهایی‌سازی سطح.",
+      "ruleVersionId": "rule-v1.0",
+      "domains": [
+        {
+          "domainId": "DOM-04",
+          "proficiency": "متوسط",
+          "domainScore": 74,
+          "evidence": "حضور در موت‌کورت تخصصی مرحله مقدماتی",
+          "successfulPrograms": [
+            "PR-1405-0020"
+          ],
+          "trainingGaps": [
+            "استناد دقیق به مواد قانونی در لایحه دفاعیه"
+          ],
+          "growthPath": "کارگاه نگارش دادخواست و لایحه"
+        }
+      ],
+      "growthHistory": [
+        {
+          "period": "بهار ۱۴۰۵",
+          "score": 69,
+          "axisA": 68,
+          "axisM": 72,
+          "axisE": 74
+        },
+        {
+          "period": "تابستان ۱۴۰۵",
+          "score": 71.8,
+          "axisA": 71,
+          "axisM": 75,
+          "axisE": 75
+        },
+        {
+          "period": "پاییز ۱۴۰۵",
+          "score": 73.5,
+          "axisA": 73,
+          "axisM": 77,
+          "axisE": 76
+        }
+      ]
+    },
+    {
+      "personUid": "UID-1405-01012",
+      "code": "SJ-1405-00326",
+      "cohort": "SJ",
+      "status": "در حال ارزیابی",
+      "referrerCodes": [
+        "MA-000126"
+      ],
+      "referredAt": "2026-05-04T09:00:00Z",
+      "province": "فارس",
+      "city": "شیراز",
+      "universityInfo": {
+        "universityName": "دانشگاه شیراز",
+        "faculty": "دانشکده حقوق و علوم سیاسی",
+        "degree": "کارشناسی",
+        "major": "حقوق",
+        "semester": 5,
+        "gpa": 17.4,
+        "papersCount": 1,
+        "advisorName": "دکتر مژگان صابری",
+        "activities": [
+          "عضو انجمن مطالعات حقوق شهروندی"
+        ]
+      },
+      "currentStage": 4,
+      "lifecycle": [
+        {
+          "stageNumber": 1,
+          "title": "۱. معرفی اولیه",
+          "owner": "مدیر دانشجویی",
+          "startedAt": "2026-04-05T09:00:00Z",
+          "completedAt": "2026-04-14T10:30:00Z",
+          "status": "تکمیل‌شده",
+          "documents": [
+            "گزارش مرحله"
+          ]
+        },
+        {
+          "stageNumber": 2,
+          "title": "۲. غربالگری اولیه",
+          "owner": "مدیر دانشجویی",
+          "startedAt": "2026-04-14T10:30:00Z",
+          "completedAt": "2026-04-26T11:00:00Z",
+          "status": "تکمیل‌شده",
+          "documents": [
+            "گزارش مرحله"
+          ]
+        },
+        {
+          "stageNumber": 3,
+          "title": "۳. پذیرش و تشکیل پرونده",
+          "owner": "مدیر دانشجویی",
+          "startedAt": "2026-04-26T11:00:00Z",
+          "completedAt": "2026-05-12T08:45:00Z",
+          "status": "تکمیل‌شده",
+          "documents": [
+            "فرم پذیرش رسمی",
+            "تأییدیه تحصیلی"
+          ]
+        },
+        {
+          "stageNumber": 4,
+          "title": "۴. ارزیابی پایه",
+          "owner": "مدیر دانشجویی",
+          "startedAt": "2026-05-12T08:45:00Z",
+          "status": "در حال انجام",
+          "documents": [
+            "مستندات جاری"
+          ]
+        },
+        {
+          "stageNumber": 5,
+          "title": "۵. تعیین مسیر آموزشی",
+          "owner": "تعیین‌نشده",
+          "status": "در انتظار",
+          "documents": []
+        },
+        {
+          "stageNumber": 6,
+          "title": "۶. آموزش و توانمندسازی",
+          "owner": "تعیین‌نشده",
+          "status": "در انتظار",
+          "documents": []
+        },
+        {
+          "stageNumber": 7,
+          "title": "۷. ارزیابی تکمیلی",
+          "owner": "تعیین‌نشده",
+          "status": "در انتظار",
+          "documents": []
+        },
+        {
+          "stageNumber": 8,
+          "title": "۸. رتبه‌بندی و تعیین سطح",
+          "owner": "تعیین‌نشده",
+          "status": "در انتظار",
+          "documents": []
+        },
+        {
+          "stageNumber": 9,
+          "title": "۹. هدایت و پرورش تخصصی",
+          "owner": "تعیین‌نشده",
+          "status": "در انتظار",
+          "documents": []
+        }
+      ],
+      "strengths": [
+        "تسلط مناسب بر مفاهیم پایه حقوق خصوصی"
+      ],
+      "weaknesses": [
+        "ارزیابی در ۳ محور هنوز تکمیل نشده است (کمتر از ۶۰٪ تکمیل)"
+      ],
+      "idpNotes": "برنامه‌ریزی برای تکمیل ارزیابی محورهای اخلاقی، اصالت و اجتماعی جهت احراز رتبه قطعی.",
+      "ruleVersionId": "rule-v1.0",
+      "domains": [],
+      "growthHistory": [
+        {
+          "period": "پاییز ۱۴۰۵",
+          "score": 76,
+          "axisA": 77,
+          "axisM": 75,
+          "axisE": 0
+        }
+      ]
+    }
+  ],
+  "identityVault": [
+    {
+      "personUid": "UID-1405-01001",
+      "fullName": "محمدرضا رادمنش",
+      "nationalId": "0024518239",
+      "birthYearShamsi": 1388,
+      "age": 17,
+      "phone": "09128810001",
+      "email": "mr.radmanesh@neshan-demo.ir",
+      "province": "تهران",
+      "city": "تهران",
+      "guardian": {
+        "required": true,
+        "guardianName": "احمد رادمنش",
+        "relation": "پدر",
+        "guardianPhone": "09121094401",
+        "status": "تأییدشده",
+        "verifiedAt": "2026-04-20T09:15:00Z",
+        "documentRef": "CONSENT-1405-821"
+      },
+      "activeCodes": [
+        "SD-1405-00821"
+      ],
+      "createdAt": "2026-04-05T09:00:00Z"
+    },
+    {
+      "personUid": "UID-1405-01002",
+      "fullName": "سارا موسوی‌زاده",
+      "nationalId": "0025839144",
+      "birthYearShamsi": 1388,
+      "age": 17,
+      "phone": "09138810002",
+      "email": "s.mousavi@neshan-demo.ir",
+      "province": "اصفهان",
+      "city": "اصفهان",
+      "guardian": {
+        "required": true,
+        "guardianName": "سید جواد موسوی‌زاده",
+        "relation": "پدر",
+        "guardianPhone": "09131145002",
+        "status": "تأییدشده",
+        "verifiedAt": "2026-04-22T10:00:00Z",
+        "documentRef": "CONSENT-1405-822"
+      },
+      "activeCodes": [
+        "SD-1405-00822"
+      ],
+      "createdAt": "2026-04-08T09:00:00Z"
+    },
+    {
+      "personUid": "UID-1405-01003",
+      "fullName": "امیرحسین جلالی",
+      "nationalId": "1283947511",
+      "birthYearShamsi": 1389,
+      "age": 16,
+      "phone": "09138810003",
+      "email": "a.jalali@neshan-demo.ir",
+      "province": "اصفهان",
+      "city": "کاشان",
+      "guardian": {
+        "required": true,
+        "guardianName": "مریم اکبری",
+        "relation": "مادر",
+        "guardianPhone": "09132245003",
+        "status": "تأییدشده",
+        "verifiedAt": "2026-04-25T11:00:00Z",
+        "documentRef": "CONSENT-1405-823"
+      },
+      "activeCodes": [
+        "SD-1405-00823"
+      ],
+      "createdAt": "2026-04-12T09:00:00Z"
+    },
+    {
+      "personUid": "UID-1405-01004",
+      "fullName": "فاطمه کریمی‌فر",
+      "nationalId": "2294810236",
+      "birthYearShamsi": 1387,
+      "age": 18,
+      "phone": "09178810004",
+      "email": "f.karimi@neshan-demo.ir",
+      "province": "فارس",
+      "city": "شیراز",
+      "guardian": {
+        "required": false,
+        "guardianName": "",
+        "relation": "",
+        "guardianPhone": "",
+        "status": "نیاز ندارد"
+      },
+      "activeCodes": [
+        "SD-1405-00824"
+      ],
+      "createdAt": "2026-04-14T09:00:00Z"
+    },
+    {
+      "personUid": "UID-1405-01005",
+      "fullName": "پارسا رضاییان",
+      "nationalId": "0942817362",
+      "birthYearShamsi": 1390,
+      "age": 15,
+      "phone": "09158810005",
+      "email": "p.rezaeian@neshan-demo.ir",
+      "province": "خراسان رضوی",
+      "city": "مشهد",
+      "guardian": {
+        "required": true,
+        "guardianName": "",
+        "relation": "پدر",
+        "guardianPhone": "",
+        "status": "در انتظار"
+      },
+      "activeCodes": [
+        "SD-1405-00825"
+      ],
+      "createdAt": "2026-09-01T09:00:00Z"
+    },
+    {
+      "personUid": "UID-1405-01006",
+      "fullName": "هستی آذرباد",
+      "nationalId": "0018293743",
+      "birthYearShamsi": 1389,
+      "age": 16,
+      "phone": "09148810006",
+      "email": "h.azarbad@neshan-demo.ir",
+      "province": "آذربایجان شرقی",
+      "city": "تبریز",
+      "guardian": {
+        "required": true,
+        "guardianName": "بهروز آذرباد",
+        "relation": "پدر",
+        "guardianPhone": "09141108006",
+        "status": "تأییدشده",
+        "verifiedAt": "2026-05-02T08:00:00Z",
+        "documentRef": "CONSENT-1405-826"
+      },
+      "activeCodes": [
+        "SD-1405-00826"
+      ],
+      "createdAt": "2026-04-20T09:00:00Z"
+    },
+    {
+      "personUid": "UID-1405-01007",
+      "fullName": "علیرضا محمدی‌پور",
+      "nationalId": "1372948120",
+      "birthYearShamsi": 1382,
+      "age": 23,
+      "phone": "09128820007",
+      "email": "ar.mohammadi@neshan-demo.ir",
+      "province": "تهران",
+      "city": "تهران",
+      "activeCodes": [
+        "SJ-1405-00321"
+      ],
+      "createdAt": "2026-03-28T09:00:00Z"
+    },
+    {
+      "personUid": "UID-1405-01008",
+      "fullName": "نگین هاشمی‌نسب",
+      "nationalId": "2593817240",
+      "birthYearShamsi": 1381,
+      "age": 24,
+      "phone": "09158820008",
+      "email": "n.hashemi@neshan-demo.ir",
+      "province": "خراسان رضوی",
+      "city": "مشهد",
+      "activeCodes": [
+        "SJ-1405-00322"
+      ],
+      "createdAt": "2026-04-04T09:00:00Z"
+    },
+    {
+      "personUid": "UID-1405-01009",
+      "fullName": "محمدمهدی نوری",
+      "nationalId": "4591827364",
+      "birthYearShamsi": 1380,
+      "age": 25,
+      "phone": "09128820009",
+      "email": "mm.nouri@neshan-demo.ir",
+      "province": "قم",
+      "city": "قم",
+      "activeCodes": [
+        "SJ-1405-00323"
+      ],
+      "createdAt": "2026-04-09T09:00:00Z"
+    },
+    {
+      "personUid": "UID-1405-01010",
+      "fullName": "زهرا سادات علوی",
+      "nationalId": "0382918479",
+      "birthYearShamsi": 1383,
+      "age": 22,
+      "phone": "09128820010",
+      "email": "z.alavi@neshan-demo.ir",
+      "province": "قم",
+      "city": "قم",
+      "activeCodes": [
+        "SJ-1405-00324"
+      ],
+      "createdAt": "2026-04-16T09:00:00Z"
+    },
+    {
+      "personUid": "UID-1405-01011",
+      "fullName": "سینا فرهادی",
+      "nationalId": "0013520849",
+      "birthYearShamsi": 1382,
+      "age": 23,
+      "phone": "09138820011",
+      "email": "s.farhadi@neshan-demo.ir",
+      "province": "اصفهان",
+      "city": "اصفهان",
+      "activeCodes": [
+        "SJ-1405-00325"
+      ],
+      "createdAt": "2026-04-21T09:00:00Z"
+    },
+    {
+      "personUid": "UID-1405-01012",
+      "fullName": "آیدا بهمنی",
+      "nationalId": "0084575948",
+      "birthYearShamsi": 1383,
+      "age": 22,
+      "phone": "09178820012",
+      "email": "a.bahmani@neshan-demo.ir",
+      "province": "فارس",
+      "city": "شیراز",
+      "activeCodes": [
+        "SJ-1405-00326"
+      ],
+      "createdAt": "2026-05-04T09:00:00Z"
+    }
+  ],
+  "evaluators": [
+    {
+      "code": "AR-000051",
+      "fullName": "دکتر پرویز صدیقی",
+      "specialty": "حقوق کیفری و استدلال قضایی",
+      "axes": [
+        "A",
+        "M",
+        "O"
+      ],
+      "province": "تهران",
+      "active": true,
+      "joinedAt": "2026-03-22T08:00:00Z"
+    },
+    {
+      "code": "AR-000052",
+      "fullName": "دکتر مریم کاشانی",
+      "specialty": "حقوق خصوصی، دفاع شفاهی و مذاکره",
+      "axes": [
+        "A",
+        "M",
+        "C"
+      ],
+      "province": "اصفهان",
+      "active": true,
+      "joinedAt": "2026-03-25T08:00:00Z"
+    },
+    {
+      "code": "AR-000053",
+      "fullName": "دکتر عباس خرم‌آبادی",
+      "specialty": "اخلاق حرفه‌ای قضایی و احراز اصالت",
+      "axes": [
+        "E",
+        "O",
+        "C"
+      ],
+      "province": "قم",
+      "active": true,
+      "joinedAt": "2026-04-01T08:00:00Z"
+    },
+    {
+      "code": "AR-000054",
+      "fullName": "دکتر لیلا فروزنده",
+      "specialty": "داور ارشد تطبیقی و حقوق بین‌الملل (داور سوم)",
+      "axes": [
+        "A",
+        "M",
+        "E",
+        "O",
+        "C"
+      ],
+      "province": "خراسان رضوی",
+      "active": true,
+      "joinedAt": "2026-04-05T08:00:00Z"
+    }
+  ],
+  "evaluations": [
+    {
+      "id": "EV-101",
+      "talentCode": "SD-1405-00821",
+      "cohort": "SD",
+      "cycleId": "CYC-1405-1",
+      "programCode": "PR-1405-0018",
+      "programTitle": "رقابت طرح دعوا دانش‌آموزی",
+      "axis": "A",
+      "indicatorId": "A1",
+      "date": "2026-09-18T10:00:00Z",
+      "raters": [
+        {
+          "evaluatorCode": "AR-000051",
+          "score": 92,
+          "evidence": "بررسی مستندات پرونده و عملکرد عملی در جلسه ارزیابی کور.",
+          "submittedAt": "2026-09-18T10:00:00Z"
+        },
+        {
+          "evaluatorCode": "AR-000052",
+          "score": 94,
+          "evidence": "تطبیق با شاخص‌های مصوب آیین‌نامه و چک‌لیست ارزیابی.",
+          "submittedAt": "2026-09-18T10:00:00Z"
+        }
+      ],
+      "adjudicationStatus": "توافق ارزیابان",
+      "rawScore": 93,
+      "equatedScore": 95.63,
+      "programStats": {
+        "mean": 73,
+        "sd": 11,
+        "n": 24
+      },
+      "fraudFlag": false,
+      "finalized": true,
+      "approvedBy": "مدیر ارزیابی",
+      "approvedAt": "2026-09-25T09:00:00Z",
+      "revisions": []
+    },
+    {
+      "id": "EV-102",
+      "talentCode": "SD-1405-00821",
+      "cohort": "SD",
+      "cycleId": "CYC-1405-1",
+      "programCode": "PR-1405-0019",
+      "programTitle": "آزمون استدلال حقوقی",
+      "axis": "A",
+      "indicatorId": "A2",
+      "date": "2026-09-18T10:00:00Z",
+      "raters": [
+        {
+          "evaluatorCode": "AR-000051",
+          "score": 94,
+          "evidence": "بررسی مستندات پرونده و عملکرد عملی در جلسه ارزیابی کور.",
+          "submittedAt": "2026-09-18T10:00:00Z"
+        },
+        {
+          "evaluatorCode": "AR-000052",
+          "score": 92,
+          "evidence": "تطبیق با شاخص‌های مصوب آیین‌نامه و چک‌لیست ارزیابی.",
+          "submittedAt": "2026-09-18T10:00:00Z"
+        }
+      ],
+      "adjudicationStatus": "توافق ارزیابان",
+      "rawScore": 93,
+      "equatedScore": 95.21,
+      "programStats": {
+        "mean": 72,
+        "sd": 12,
+        "n": 28
+      },
+      "fraudFlag": false,
+      "finalized": true,
+      "approvedBy": "مدیر ارزیابی",
+      "approvedAt": "2026-09-25T09:00:00Z",
+      "revisions": []
+    },
+    {
+      "id": "EV-103",
+      "talentCode": "SD-1405-00821",
+      "cohort": "SD",
+      "cycleId": "CYC-1405-1",
+      "programCode": "PR-1405-0018",
+      "programTitle": "رقابت طرح دعوا دانش‌آموزی",
+      "axis": "M",
+      "indicatorId": "M1",
+      "date": "2026-09-18T10:00:00Z",
+      "raters": [
+        {
+          "evaluatorCode": "AR-000052",
+          "score": 90,
+          "evidence": "بررسی مستندات پرونده و عملکرد عملی در جلسه ارزیابی کور.",
+          "submittedAt": "2026-09-18T10:00:00Z"
+        },
+        {
+          "evaluatorCode": "AR-000054",
+          "score": 92,
+          "evidence": "تطبیق با شاخص‌های مصوب آیین‌نامه و چک‌لیست ارزیابی.",
+          "submittedAt": "2026-09-18T10:00:00Z"
+        }
+      ],
+      "adjudicationStatus": "توافق ارزیابان",
+      "rawScore": 91,
+      "equatedScore": 92.75,
+      "programStats": {
+        "mean": 74,
+        "sd": 11,
+        "n": 24
+      },
+      "fraudFlag": false,
+      "finalized": true,
+      "approvedBy": "مدیر ارزیابی",
+      "approvedAt": "2026-09-25T09:00:00Z",
+      "revisions": []
+    },
+    {
+      "id": "EV-104",
+      "talentCode": "SD-1405-00821",
+      "cohort": "SD",
+      "cycleId": "CYC-1405-1",
+      "programCode": "PR-1405-0018",
+      "programTitle": "موت‌کورت دانش‌آموزی",
+      "axis": "M",
+      "indicatorId": "M2",
+      "date": "2026-09-18T10:00:00Z",
+      "raters": [
+        {
+          "evaluatorCode": "AR-000051",
+          "score": 91,
+          "evidence": "بررسی مستندات پرونده و عملکرد عملی در جلسه ارزیابی کور.",
+          "submittedAt": "2026-09-18T10:00:00Z"
+        },
+        {
+          "evaluatorCode": "AR-000052",
+          "score": 93,
+          "evidence": "تطبیق با شاخص‌های مصوب آیین‌نامه و چک‌لیست ارزیابی.",
+          "submittedAt": "2026-09-18T10:00:00Z"
+        }
+      ],
+      "adjudicationStatus": "توافق ارزیابان",
+      "rawScore": 92,
+      "equatedScore": 96.92,
+      "programStats": {
+        "mean": 71,
+        "sd": 10,
+        "n": 18
+      },
+      "fraudFlag": false,
+      "finalized": true,
+      "approvedBy": "مدیر ارزیابی",
+      "approvedAt": "2026-09-25T09:00:00Z",
+      "revisions": []
+    },
+    {
+      "id": "EV-105",
+      "talentCode": "SD-1405-00821",
+      "cohort": "SD",
+      "cycleId": "CYC-1405-1",
+      "programCode": "PR-1405-0019",
+      "programTitle": "مصاحبه استعدادسنجی",
+      "axis": "E",
+      "indicatorId": "E1",
+      "date": "2026-09-18T10:00:00Z",
+      "raters": [
+        {
+          "evaluatorCode": "AR-000053",
+          "score": 91,
+          "evidence": "بررسی مستندات پرونده و عملکرد عملی در جلسه ارزیابی کور.",
+          "submittedAt": "2026-09-18T10:00:00Z"
+        },
+        {
+          "evaluatorCode": "AR-000054",
+          "score": 93,
+          "evidence": "تطبیق با شاخص‌های مصوب آیین‌نامه و چک‌لیست ارزیابی.",
+          "submittedAt": "2026-09-18T10:00:00Z"
+        }
+      ],
+      "adjudicationStatus": "توافق ارزیابان",
+      "rawScore": 92,
+      "equatedScore": 93.42,
+      "programStats": {
+        "mean": 76,
+        "sd": 10,
+        "n": 22
+      },
+      "fraudFlag": false,
+      "finalized": true,
+      "approvedBy": "مدیر ارزیابی",
+      "approvedAt": "2026-09-25T09:00:00Z",
+      "revisions": []
+    },
+    {
+      "id": "EV-106",
+      "talentCode": "SD-1405-00821",
+      "cohort": "SD",
+      "cycleId": "CYC-1405-1",
+      "programCode": "PR-1405-0019",
+      "programTitle": "احراز اصالت پرونده",
+      "axis": "O",
+      "indicatorId": "O1",
+      "date": "2026-09-18T10:00:00Z",
+      "raters": [
+        {
+          "evaluatorCode": "AR-000053",
+          "score": 95,
+          "evidence": "بررسی مستندات پرونده و عملکرد عملی در جلسه ارزیابی کور.",
+          "submittedAt": "2026-09-18T10:00:00Z"
+        },
+        {
+          "evaluatorCode": "AR-000051",
+          "score": 93,
+          "evidence": "تطبیق با شاخص‌های مصوب آیین‌نامه و چک‌لیست ارزیابی.",
+          "submittedAt": "2026-09-18T10:00:00Z"
+        }
+      ],
+      "adjudicationStatus": "توافق ارزیابان",
+      "rawScore": 94,
+      "equatedScore": 94.13,
+      "programStats": {
+        "mean": 78,
+        "sd": 10,
+        "n": 22
+      },
+      "verificationStatus": "احرازشده",
+      "fraudFlag": false,
+      "finalized": true,
+      "approvedBy": "مدیر ارزیابی",
+      "approvedAt": "2026-09-25T09:00:00Z",
+      "revisions": []
+    },
+    {
+      "id": "EV-107",
+      "talentCode": "SD-1405-00821",
+      "cohort": "SD",
+      "cycleId": "CYC-1405-1",
+      "programCode": "PR-1405-0018",
+      "programTitle": "موت‌کورت دانش‌آموزی",
+      "axis": "C",
+      "indicatorId": "C1",
+      "date": "2026-09-18T10:00:00Z",
+      "raters": [
+        {
+          "evaluatorCode": "AR-000052",
+          "score": 89,
+          "evidence": "بررسی مستندات پرونده و عملکرد عملی در جلسه ارزیابی کور.",
+          "submittedAt": "2026-09-18T10:00:00Z"
+        },
+        {
+          "evaluatorCode": "AR-000053",
+          "score": 91,
+          "evidence": "تطبیق با شاخص‌های مصوب آیین‌نامه و چک‌لیست ارزیابی.",
+          "submittedAt": "2026-09-18T10:00:00Z"
+        }
+      ],
+      "adjudicationStatus": "توافق ارزیابان",
+      "rawScore": 90,
+      "equatedScore": 90.88,
+      "programStats": {
+        "mean": 75,
+        "sd": 11,
+        "n": 20
+      },
+      "fraudFlag": false,
+      "finalized": true,
+      "approvedBy": "مدیر ارزیابی",
+      "approvedAt": "2026-09-25T09:00:00Z",
+      "revisions": []
+    },
+    {
+      "id": "EV-201",
+      "talentCode": "SD-1405-00822",
+      "cohort": "SD",
+      "cycleId": "CYC-1405-1",
+      "programCode": "PR-1405-0019",
+      "programTitle": "آزمون استدلال حقوقی",
+      "axis": "A",
+      "indicatorId": "A2",
+      "date": "2026-09-18T10:00:00Z",
+      "raters": [
+        {
+          "evaluatorCode": "AR-000051",
+          "score": 84,
+          "evidence": "بررسی مستندات پرونده و عملکرد عملی در جلسه ارزیابی کور.",
+          "submittedAt": "2026-09-18T10:00:00Z"
+        },
+        {
+          "evaluatorCode": "AR-000052",
+          "score": 86,
+          "evidence": "تطبیق با شاخص‌های مصوب آیین‌نامه و چک‌لیست ارزیابی.",
+          "submittedAt": "2026-09-18T10:00:00Z"
+        }
+      ],
+      "adjudicationStatus": "توافق ارزیابان",
+      "rawScore": 85,
+      "equatedScore": 87.21,
+      "programStats": {
+        "mean": 72,
+        "sd": 12,
+        "n": 28
+      },
+      "fraudFlag": false,
+      "finalized": true,
+      "approvedBy": "مدیر ارزیابی",
+      "approvedAt": "2026-09-25T09:00:00Z",
+      "revisions": []
+    },
+    {
+      "id": "EV-202",
+      "talentCode": "SD-1405-00822",
+      "cohort": "SD",
+      "cycleId": "CYC-1405-1",
+      "programCode": "PR-1405-0019",
+      "programTitle": "آزمون استدلال حقوقی",
+      "axis": "A",
+      "indicatorId": "A5",
+      "date": "2026-09-18T10:00:00Z",
+      "raters": [
+        {
+          "evaluatorCode": "AR-000051",
+          "score": 87,
+          "evidence": "بررسی مستندات پرونده و عملکرد عملی در جلسه ارزیابی کور.",
+          "submittedAt": "2026-09-18T10:00:00Z"
+        },
+        {
+          "evaluatorCode": "AR-000054",
+          "score": 85,
+          "evidence": "تطبیق با شاخص‌های مصوب آیین‌نامه و چک‌لیست ارزیابی.",
+          "submittedAt": "2026-09-18T10:00:00Z"
+        }
+      ],
+      "adjudicationStatus": "توافق ارزیابان",
+      "rawScore": 86,
+      "equatedScore": 87.35,
+      "programStats": {
+        "mean": 74,
+        "sd": 11,
+        "n": 20
+      },
+      "fraudFlag": false,
+      "finalized": true,
+      "approvedBy": "مدیر ارزیابی",
+      "approvedAt": "2026-09-25T09:00:00Z",
+      "revisions": []
+    },
+    {
+      "id": "EV-203",
+      "talentCode": "SD-1405-00822",
+      "cohort": "SD",
+      "cycleId": "CYC-1405-1",
+      "programCode": "PR-1405-0018",
+      "programTitle": "رقابت طرح دعوا دانش‌آموزی",
+      "axis": "M",
+      "indicatorId": "M1",
+      "date": "2026-09-18T10:00:00Z",
+      "raters": [
+        {
+          "evaluatorCode": "AR-000052",
+          "score": 78,
+          "evidence": "بررسی مستندات پرونده و عملکرد عملی در جلسه ارزیابی کور.",
+          "submittedAt": "2026-09-18T10:00:00Z"
+        },
+        {
+          "evaluatorCode": "AR-000054",
+          "score": 82,
+          "evidence": "تطبیق با شاخص‌های مصوب آیین‌نامه و چک‌لیست ارزیابی.",
+          "submittedAt": "2026-09-18T10:00:00Z"
+        }
+      ],
+      "adjudicationStatus": "توافق ارزیابان",
+      "rawScore": 80,
+      "equatedScore": 81.06,
+      "programStats": {
+        "mean": 74,
+        "sd": 11,
+        "n": 24
+      },
+      "fraudFlag": false,
+      "finalized": true,
+      "approvedBy": "مدیر ارزیابی",
+      "approvedAt": "2026-09-25T09:00:00Z",
+      "revisions": []
+    },
+    {
+      "id": "EV-204",
+      "talentCode": "SD-1405-00822",
+      "cohort": "SD",
+      "cycleId": "CYC-1405-1",
+      "programCode": "PR-1405-0019",
+      "programTitle": "مصاحبه استعدادسنجی",
+      "axis": "E",
+      "indicatorId": "E2",
+      "date": "2026-09-18T10:00:00Z",
+      "raters": [
+        {
+          "evaluatorCode": "AR-000053",
+          "score": 86,
+          "evidence": "بررسی مستندات پرونده و عملکرد عملی در جلسه ارزیابی کور.",
+          "submittedAt": "2026-09-18T10:00:00Z"
+        },
+        {
+          "evaluatorCode": "AR-000054",
+          "score": 84,
+          "evidence": "تطبیق با شاخص‌های مصوب آیین‌نامه و چک‌لیست ارزیابی.",
+          "submittedAt": "2026-09-18T10:00:00Z"
+        }
+      ],
+      "adjudicationStatus": "توافق ارزیابان",
+      "rawScore": 85,
+      "equatedScore": 85.52,
+      "programStats": {
+        "mean": 76,
+        "sd": 10,
+        "n": 22
+      },
+      "fraudFlag": false,
+      "finalized": true,
+      "approvedBy": "مدیر ارزیابی",
+      "approvedAt": "2026-09-25T09:00:00Z",
+      "revisions": []
+    },
+    {
+      "id": "EV-205",
+      "talentCode": "SD-1405-00822",
+      "cohort": "SD",
+      "cycleId": "CYC-1405-1",
+      "programCode": "PR-1405-0019",
+      "programTitle": "احراز اصالت پرونده",
+      "axis": "O",
+      "indicatorId": "O2",
+      "date": "2026-09-18T10:00:00Z",
+      "raters": [
+        {
+          "evaluatorCode": "AR-000053",
+          "score": 88,
+          "evidence": "بررسی مستندات پرونده و عملکرد عملی در جلسه ارزیابی کور.",
+          "submittedAt": "2026-09-18T10:00:00Z"
+        },
+        {
+          "evaluatorCode": "AR-000051",
+          "score": 86,
+          "evidence": "تطبیق با شاخص‌های مصوب آیین‌نامه و چک‌لیست ارزیابی.",
+          "submittedAt": "2026-09-18T10:00:00Z"
+        }
+      ],
+      "adjudicationStatus": "توافق ارزیابان",
+      "rawScore": 87,
+      "equatedScore": 86.22,
+      "programStats": {
+        "mean": 78,
+        "sd": 10,
+        "n": 22
+      },
+      "verificationStatus": "احرازشده",
+      "fraudFlag": false,
+      "finalized": true,
+      "approvedBy": "مدیر ارزیابی",
+      "approvedAt": "2026-09-25T09:00:00Z",
+      "revisions": []
+    },
+    {
+      "id": "EV-206",
+      "talentCode": "SD-1405-00822",
+      "cohort": "SD",
+      "cycleId": "CYC-1405-1",
+      "programCode": "PR-1405-0018",
+      "programTitle": "موت‌کورت دانش‌آموزی",
+      "axis": "C",
+      "indicatorId": "C2",
+      "date": "2026-09-18T10:00:00Z",
+      "raters": [
+        {
+          "evaluatorCode": "AR-000052",
+          "score": 85,
+          "evidence": "بررسی مستندات پرونده و عملکرد عملی در جلسه ارزیابی کور.",
+          "submittedAt": "2026-09-18T10:00:00Z"
+        },
+        {
+          "evaluatorCode": "AR-000053",
+          "score": 83,
+          "evidence": "تطبیق با شاخص‌های مصوب آیین‌نامه و چک‌لیست ارزیابی.",
+          "submittedAt": "2026-09-18T10:00:00Z"
+        }
+      ],
+      "adjudicationStatus": "توافق ارزیابان",
+      "rawScore": 84,
+      "equatedScore": 84.53,
+      "programStats": {
+        "mean": 75,
+        "sd": 11,
+        "n": 20
+      },
+      "fraudFlag": false,
+      "finalized": true,
+      "approvedBy": "مدیر ارزیابی",
+      "approvedAt": "2026-09-25T09:00:00Z",
+      "revisions": []
+    },
+    {
+      "id": "EV-301",
+      "talentCode": "SD-1405-00823",
+      "cohort": "SD",
+      "cycleId": "CYC-1405-1",
+      "programCode": "PR-1405-0018",
+      "programTitle": "رقابت طرح دعوا دانش‌آموزی",
+      "axis": "A",
+      "indicatorId": "A3",
+      "date": "2026-09-18T10:00:00Z",
+      "raters": [
+        {
+          "evaluatorCode": "AR-000051",
+          "score": 74,
+          "evidence": "بررسی مستندات پرونده و عملکرد عملی در جلسه ارزیابی کور.",
+          "submittedAt": "2026-09-18T10:00:00Z"
+        },
+        {
+          "evaluatorCode": "AR-000052",
+          "score": 76,
+          "evidence": "تطبیق با شاخص‌های مصوب آیین‌نامه و چک‌لیست ارزیابی.",
+          "submittedAt": "2026-09-18T10:00:00Z"
+        }
+      ],
+      "adjudicationStatus": "توافق ارزیابان",
+      "rawScore": 75,
+      "equatedScore": 76.5,
+      "programStats": {
+        "mean": 73,
+        "sd": 11,
+        "n": 24
+      },
+      "fraudFlag": false,
+      "finalized": true,
+      "approvedBy": "مدیر ارزیابی",
+      "approvedAt": "2026-09-25T09:00:00Z",
+      "revisions": []
+    },
+    {
+      "id": "EV-302",
+      "talentCode": "SD-1405-00823",
+      "cohort": "SD",
+      "cycleId": "CYC-1405-1",
+      "programCode": "PR-1405-0018",
+      "programTitle": "رقابت طرح دعوا دانش‌آموزی",
+      "axis": "M",
+      "indicatorId": "M3",
+      "date": "2026-09-18T10:00:00Z",
+      "raters": [
+        {
+          "evaluatorCode": "AR-000051",
+          "score": 56,
+          "evidence": "اختلاف ۲۲ نمره‌ای با ورود داور سوم (AR-000054) تعیین تکلیف و میانگین دو نمره نزدیک‌تر (۷۶ و ۷۸) ثبت شد.",
+          "submittedAt": "2026-09-18T10:00:00Z"
+        },
+        {
+          "evaluatorCode": "AR-000052",
+          "score": 78,
+          "evidence": "تطبیق با شاخص‌های مصوب آیین‌نامه و چک‌لیست ارزیابی.",
+          "submittedAt": "2026-09-18T10:00:00Z"
+        },
+        {
+          "evaluatorCode": "AR-000054",
+          "score": 76,
+          "evidence": "داوری سوم مستقل جهت رفع اختلاف معنادار بین دو ارزیاب اولیه.",
+          "submittedAt": "2026-09-22T11:30:00Z",
+          "isAdjudicator": true
+        }
+      ],
+      "adjudicationStatus": "تعیین تکلیف شده با داور سوم",
+      "rawScore": 77,
+      "equatedScore": 77.88,
+      "programStats": {
+        "mean": 74,
+        "sd": 11,
+        "n": 24
+      },
+      "fraudFlag": false,
+      "finalized": true,
+      "approvedBy": "مدیر ارزیابی",
+      "approvedAt": "2026-09-25T09:00:00Z",
+      "revisions": []
+    },
+    {
+      "id": "EV-303",
+      "talentCode": "SD-1405-00823",
+      "cohort": "SD",
+      "cycleId": "CYC-1405-1",
+      "programCode": "PR-1405-0019",
+      "programTitle": "مصاحبه استعدادسنجی",
+      "axis": "E",
+      "indicatorId": "E4",
+      "date": "2026-09-18T10:00:00Z",
+      "raters": [
+        {
+          "evaluatorCode": "AR-000053",
+          "score": 78,
+          "evidence": "بررسی مستندات پرونده و عملکرد عملی در جلسه ارزیابی کور.",
+          "submittedAt": "2026-09-18T10:00:00Z"
+        },
+        {
+          "evaluatorCode": "AR-000054",
+          "score": 76,
+          "evidence": "تطبیق با شاخص‌های مصوب آیین‌نامه و چک‌لیست ارزیابی.",
+          "submittedAt": "2026-09-18T10:00:00Z"
+        }
+      ],
+      "adjudicationStatus": "توافق ارزیابان",
+      "rawScore": 77,
+      "equatedScore": 76.48,
+      "programStats": {
+        "mean": 76,
+        "sd": 10,
+        "n": 22
+      },
+      "fraudFlag": false,
+      "finalized": true,
+      "approvedBy": "مدیر ارزیابی",
+      "approvedAt": "2026-09-25T09:00:00Z",
+      "revisions": []
+    },
+    {
+      "id": "EV-304",
+      "talentCode": "SD-1405-00823",
+      "cohort": "SD",
+      "cycleId": "CYC-1405-1",
+      "programCode": "PR-1405-0019",
+      "programTitle": "احراز اصالت پرونده",
+      "axis": "O",
+      "indicatorId": "O1",
+      "date": "2026-09-18T10:00:00Z",
+      "raters": [
+        {
+          "evaluatorCode": "AR-000053",
+          "score": 82,
+          "evidence": "بررسی مستندات پرونده و عملکرد عملی در جلسه ارزیابی کور.",
+          "submittedAt": "2026-09-18T10:00:00Z"
+        },
+        {
+          "evaluatorCode": "AR-000051",
+          "score": 80,
+          "evidence": "تطبیق با شاخص‌های مصوب آیین‌نامه و چک‌لیست ارزیابی.",
+          "submittedAt": "2026-09-18T10:00:00Z"
+        }
+      ],
+      "adjudicationStatus": "توافق ارزیابان",
+      "rawScore": 81,
+      "equatedScore": 79.45,
+      "programStats": {
+        "mean": 78,
+        "sd": 10,
+        "n": 22
+      },
+      "verificationStatus": "احرازشده",
+      "fraudFlag": false,
+      "finalized": true,
+      "approvedBy": "مدیر ارزیابی",
+      "approvedAt": "2026-09-25T09:00:00Z",
+      "revisions": []
+    },
+    {
+      "id": "EV-305",
+      "talentCode": "SD-1405-00823",
+      "cohort": "SD",
+      "cycleId": "CYC-1405-1",
+      "programCode": "PR-1405-0018",
+      "programTitle": "موت‌کورت دانش‌آموزی",
+      "axis": "C",
+      "indicatorId": "C3",
+      "date": "2026-09-18T10:00:00Z",
+      "raters": [
+        {
+          "evaluatorCode": "AR-000052",
+          "score": 75,
+          "evidence": "بررسی مستندات پرونده و عملکرد عملی در جلسه ارزیابی کور.",
+          "submittedAt": "2026-09-18T10:00:00Z"
+        },
+        {
+          "evaluatorCode": "AR-000053",
+          "score": 77,
+          "evidence": "تطبیق با شاخص‌های مصوب آیین‌نامه و چک‌لیست ارزیابی.",
+          "submittedAt": "2026-09-18T10:00:00Z"
+        }
+      ],
+      "adjudicationStatus": "توافق ارزیابان",
+      "rawScore": 76,
+      "equatedScore": 76.06,
+      "programStats": {
+        "mean": 75,
+        "sd": 11,
+        "n": 20
+      },
+      "fraudFlag": false,
+      "finalized": true,
+      "approvedBy": "مدیر ارزیابی",
+      "approvedAt": "2026-09-25T09:00:00Z",
+      "revisions": []
+    },
+    {
+      "id": "EV-401",
+      "talentCode": "SD-1405-00824",
+      "cohort": "SD",
+      "cycleId": "CYC-1405-1",
+      "programCode": "PR-1405-0019",
+      "programTitle": "آزمون استدلال حقوقی",
+      "axis": "A",
+      "indicatorId": "A2",
+      "date": "2026-09-18T10:00:00Z",
+      "raters": [
+        {
+          "evaluatorCode": "AR-000051",
+          "score": 83,
+          "evidence": "بررسی مستندات پرونده و عملکرد عملی در جلسه ارزیابی کور.",
+          "submittedAt": "2026-09-18T10:00:00Z"
+        },
+        {
+          "evaluatorCode": "AR-000052",
+          "score": 85,
+          "evidence": "تطبیق با شاخص‌های مصوب آیین‌نامه و چک‌لیست ارزیابی.",
+          "submittedAt": "2026-09-18T10:00:00Z"
+        }
+      ],
+      "adjudicationStatus": "توافق ارزیابان",
+      "rawScore": 84,
+      "equatedScore": 86.21,
+      "programStats": {
+        "mean": 72,
+        "sd": 12,
+        "n": 28
+      },
+      "fraudFlag": false,
+      "finalized": true,
+      "approvedBy": "مدیر ارزیابی",
+      "approvedAt": "2026-09-25T09:00:00Z",
+      "revisions": []
+    },
+    {
+      "id": "EV-402",
+      "talentCode": "SD-1405-00824",
+      "cohort": "SD",
+      "cycleId": "CYC-1405-1",
+      "programCode": "PR-1405-0018",
+      "programTitle": "رقابت طرح دعوا دانش‌آموزی",
+      "axis": "M",
+      "indicatorId": "M4",
+      "date": "2026-09-18T10:00:00Z",
+      "raters": [
+        {
+          "evaluatorCode": "AR-000052",
+          "score": 79,
+          "evidence": "بررسی مستندات پرونده و عملکرد عملی در جلسه ارزیابی کور.",
+          "submittedAt": "2026-09-18T10:00:00Z"
+        },
+        {
+          "evaluatorCode": "AR-000054",
+          "score": 81,
+          "evidence": "تطبیق با شاخص‌های مصوب آیین‌نامه و چک‌لیست ارزیابی.",
+          "submittedAt": "2026-09-18T10:00:00Z"
+        }
+      ],
+      "adjudicationStatus": "توافق ارزیابان",
+      "rawScore": 80,
+      "equatedScore": 81.06,
+      "programStats": {
+        "mean": 74,
+        "sd": 11,
+        "n": 24
+      },
+      "fraudFlag": false,
+      "finalized": true,
+      "approvedBy": "مدیر ارزیابی",
+      "approvedAt": "2026-09-25T09:00:00Z",
+      "revisions": []
+    },
+    {
+      "id": "EV-403",
+      "talentCode": "SD-1405-00824",
+      "cohort": "SD",
+      "cycleId": "CYC-1405-1",
+      "programCode": "PR-1405-0019",
+      "programTitle": "مصاحبه استعدادسنجی",
+      "axis": "E",
+      "indicatorId": "E1",
+      "date": "2026-09-18T10:00:00Z",
+      "raters": [
+        {
+          "evaluatorCode": "AR-000053",
+          "score": 83,
+          "evidence": "بررسی مستندات پرونده و عملکرد عملی در جلسه ارزیابی کور.",
+          "submittedAt": "2026-09-18T10:00:00Z"
+        },
+        {
+          "evaluatorCode": "AR-000054",
+          "score": 81,
+          "evidence": "تطبیق با شاخص‌های مصوب آیین‌نامه و چک‌لیست ارزیابی.",
+          "submittedAt": "2026-09-18T10:00:00Z"
+        }
+      ],
+      "adjudicationStatus": "توافق ارزیابان",
+      "rawScore": 82,
+      "equatedScore": 82.13,
+      "programStats": {
+        "mean": 76,
+        "sd": 10,
+        "n": 22
+      },
+      "fraudFlag": false,
+      "finalized": true,
+      "approvedBy": "مدیر ارزیابی",
+      "approvedAt": "2026-09-25T09:00:00Z",
+      "revisions": []
+    },
+    {
+      "id": "EV-404",
+      "talentCode": "SD-1405-00824",
+      "cohort": "SD",
+      "cycleId": "CYC-1405-1",
+      "programCode": "PR-1405-0019",
+      "programTitle": "احراز اصالت پرونده",
+      "axis": "O",
+      "indicatorId": "O1",
+      "date": "2026-09-18T10:00:00Z",
+      "raters": [
+        {
+          "evaluatorCode": "AR-000053",
+          "score": 86,
+          "evidence": "بررسی مستندات پرونده و عملکرد عملی در جلسه ارزیابی کور.",
+          "submittedAt": "2026-09-18T10:00:00Z"
+        },
+        {
+          "evaluatorCode": "AR-000051",
+          "score": 84,
+          "evidence": "تطبیق با شاخص‌های مصوب آیین‌نامه و چک‌لیست ارزیابی.",
+          "submittedAt": "2026-09-18T10:00:00Z"
+        }
+      ],
+      "adjudicationStatus": "توافق ارزیابان",
+      "rawScore": 85,
+      "equatedScore": 83.96,
+      "programStats": {
+        "mean": 78,
+        "sd": 10,
+        "n": 22
+      },
+      "verificationStatus": "احرازشده",
+      "fraudFlag": false,
+      "finalized": true,
+      "approvedBy": "مدیر ارزیابی",
+      "approvedAt": "2026-09-25T09:00:00Z",
+      "revisions": []
+    },
+    {
+      "id": "EV-405",
+      "talentCode": "SD-1405-00824",
+      "cohort": "SD",
+      "cycleId": "CYC-1405-1",
+      "programCode": "PR-1405-0018",
+      "programTitle": "موت‌کورت دانش‌آموزی",
+      "axis": "C",
+      "indicatorId": "C1",
+      "date": "2026-09-18T10:00:00Z",
+      "raters": [
+        {
+          "evaluatorCode": "AR-000052",
+          "score": 78,
+          "evidence": "بررسی مستندات پرونده و عملکرد عملی در جلسه ارزیابی کور.",
+          "submittedAt": "2026-09-18T10:00:00Z"
+        },
+        {
+          "evaluatorCode": "AR-000053",
+          "score": 80,
+          "evidence": "تطبیق با شاخص‌های مصوب آیین‌نامه و چک‌لیست ارزیابی.",
+          "submittedAt": "2026-09-18T10:00:00Z"
+        }
+      ],
+      "adjudicationStatus": "توافق ارزیابان",
+      "rawScore": 79,
+      "equatedScore": 79.24,
+      "programStats": {
+        "mean": 75,
+        "sd": 11,
+        "n": 20
+      },
+      "fraudFlag": false,
+      "finalized": true,
+      "approvedBy": "مدیر ارزیابی",
+      "approvedAt": "2026-09-25T09:00:00Z",
+      "revisions": []
+    },
+    {
+      "id": "EV-501",
+      "talentCode": "SD-1405-00825",
+      "cohort": "SD",
+      "cycleId": "CYC-1405-1",
+      "programCode": "PR-1405-0019",
+      "programTitle": "آزمون استدلال حقوقی",
+      "axis": "A",
+      "indicatorId": "A2",
+      "date": "2026-09-18T10:00:00Z",
+      "raters": [
+        {
+          "evaluatorCode": "AR-000051",
+          "score": 80,
+          "evidence": "بررسی مستندات پرونده و عملکرد عملی در جلسه ارزیابی کور.",
+          "submittedAt": "2026-09-18T10:00:00Z"
+        },
+        {
+          "evaluatorCode": "AR-000052",
+          "score": 78,
+          "evidence": "تطبیق با شاخص‌های مصوب آیین‌نامه و چک‌لیست ارزیابی.",
+          "submittedAt": "2026-09-18T10:00:00Z"
+        }
+      ],
+      "adjudicationStatus": "توافق ارزیابان",
+      "rawScore": 79,
+      "equatedScore": 81.21,
+      "programStats": {
+        "mean": 72,
+        "sd": 12,
+        "n": 28
+      },
+      "fraudFlag": false,
+      "finalized": true,
+      "approvedBy": "مدیر ارزیابی",
+      "approvedAt": "2026-09-25T09:00:00Z",
+      "revisions": []
+    },
+    {
+      "id": "EV-502",
+      "talentCode": "SD-1405-00825",
+      "cohort": "SD",
+      "cycleId": "CYC-1405-1",
+      "programCode": "PR-1405-0018",
+      "programTitle": "رقابت طرح دعوا دانش‌آموزی",
+      "axis": "M",
+      "indicatorId": "M4",
+      "date": "2026-09-18T10:00:00Z",
+      "raters": [
+        {
+          "evaluatorCode": "AR-000052",
+          "score": 76,
+          "evidence": "بررسی مستندات پرونده و عملکرد عملی در جلسه ارزیابی کور.",
+          "submittedAt": "2026-09-18T10:00:00Z"
+        },
+        {
+          "evaluatorCode": "AR-000054",
+          "score": 74,
+          "evidence": "تطبیق با شاخص‌های مصوب آیین‌نامه و چک‌لیست ارزیابی.",
+          "submittedAt": "2026-09-18T10:00:00Z"
+        }
+      ],
+      "adjudicationStatus": "توافق ارزیابان",
+      "rawScore": 75,
+      "equatedScore": 75.75,
+      "programStats": {
+        "mean": 74,
+        "sd": 11,
+        "n": 24
+      },
+      "fraudFlag": false,
+      "finalized": true,
+      "approvedBy": "مدیر ارزیابی",
+      "approvedAt": "2026-09-25T09:00:00Z",
+      "revisions": []
+    },
+    {
+      "id": "EV-601",
+      "talentCode": "SD-1405-00826",
+      "cohort": "SD",
+      "cycleId": "CYC-1405-1",
+      "programCode": "PR-1405-0019",
+      "programTitle": "آزمون استدلال حقوقی",
+      "axis": "A",
+      "indicatorId": "A1",
+      "date": "2026-09-18T10:00:00Z",
+      "raters": [
+        {
+          "evaluatorCode": "AR-000051",
+          "score": 80,
+          "evidence": "بررسی مستندات پرونده و عملکرد عملی در جلسه ارزیابی کور.",
+          "submittedAt": "2026-09-18T10:00:00Z"
+        },
+        {
+          "evaluatorCode": "AR-000052",
+          "score": 82,
+          "evidence": "تطبیق با شاخص‌های مصوب آیین‌نامه و چک‌لیست ارزیابی.",
+          "submittedAt": "2026-09-18T10:00:00Z"
+        }
+      ],
+      "adjudicationStatus": "توافق ارزیابان",
+      "rawScore": 81,
+      "equatedScore": 83.21,
+      "programStats": {
+        "mean": 72,
+        "sd": 12,
+        "n": 28
+      },
+      "fraudFlag": false,
+      "finalized": true,
+      "approvedBy": "مدیر ارزیابی",
+      "approvedAt": "2026-09-25T09:00:00Z",
+      "revisions": []
+    },
+    {
+      "id": "EV-602",
+      "talentCode": "SD-1405-00826",
+      "cohort": "SD",
+      "cycleId": "CYC-1405-1",
+      "programCode": "PR-1405-0018",
+      "programTitle": "رقابت طرح دعوا دانش‌آموزی",
+      "axis": "M",
+      "indicatorId": "M1",
+      "date": "2026-09-18T10:00:00Z",
+      "raters": [
+        {
+          "evaluatorCode": "AR-000052",
+          "score": 79,
+          "evidence": "بررسی مستندات پرونده و عملکرد عملی در جلسه ارزیابی کور.",
+          "submittedAt": "2026-09-18T10:00:00Z"
+        },
+        {
+          "evaluatorCode": "AR-000054",
+          "score": 77,
+          "evidence": "تطبیق با شاخص‌های مصوب آیین‌نامه و چک‌لیست ارزیابی.",
+          "submittedAt": "2026-09-18T10:00:00Z"
+        }
+      ],
+      "adjudicationStatus": "توافق ارزیابان",
+      "rawScore": 78,
+      "equatedScore": 78.94,
+      "programStats": {
+        "mean": 74,
+        "sd": 11,
+        "n": 24
+      },
+      "fraudFlag": false,
+      "finalized": true,
+      "approvedBy": "مدیر ارزیابی",
+      "approvedAt": "2026-09-25T09:00:00Z",
+      "revisions": []
+    },
+    {
+      "id": "EV-603",
+      "talentCode": "SD-1405-00826",
+      "cohort": "SD",
+      "cycleId": "CYC-1405-1",
+      "programCode": "PR-1405-0019",
+      "programTitle": "مصاحبه استعدادسنجی",
+      "axis": "E",
+      "indicatorId": "E5",
+      "date": "2026-09-18T10:00:00Z",
+      "raters": [
+        {
+          "evaluatorCode": "AR-000053",
+          "score": 60,
+          "evidence": "بررسی مستندات پرونده و عملکرد عملی در جلسه ارزیابی کور.",
+          "submittedAt": "2026-09-18T10:00:00Z"
+        },
+        {
+          "evaluatorCode": "AR-000054",
+          "score": 62,
+          "evidence": "تطبیق با شاخص‌های مصوب آیین‌نامه و چک‌لیست ارزیابی.",
+          "submittedAt": "2026-09-18T10:00:00Z"
+        }
+      ],
+      "adjudicationStatus": "توافق ارزیابان",
+      "rawScore": 61,
+      "equatedScore": 58.41,
+      "programStats": {
+        "mean": 76,
+        "sd": 10,
+        "n": 22
+      },
+      "fraudFlag": false,
+      "finalized": true,
+      "approvedBy": "مدیر ارزیابی",
+      "approvedAt": "2026-09-25T09:00:00Z",
+      "revisions": []
+    },
+    {
+      "id": "EV-604",
+      "talentCode": "SD-1405-00826",
+      "cohort": "SD",
+      "cycleId": "CYC-1405-1",
+      "programCode": "PR-1405-0019",
+      "programTitle": "احراز اصالت پرونده",
+      "axis": "O",
+      "indicatorId": "O4",
+      "date": "2026-09-18T10:00:00Z",
+      "raters": [
+        {
+          "evaluatorCode": "AR-000053",
+          "score": 82,
+          "evidence": "بررسی مستندات پرونده و عملکرد عملی در جلسه ارزیابی کور.",
+          "submittedAt": "2026-09-18T10:00:00Z"
+        },
+        {
+          "evaluatorCode": "AR-000051",
+          "score": 80,
+          "evidence": "تطبیق با شاخص‌های مصوب آیین‌نامه و چک‌لیست ارزیابی.",
+          "submittedAt": "2026-09-18T10:00:00Z"
+        }
+      ],
+      "adjudicationStatus": "توافق ارزیابان",
+      "rawScore": 81,
+      "equatedScore": 79.45,
+      "programStats": {
+        "mean": 78,
+        "sd": 10,
+        "n": 22
+      },
+      "verificationStatus": "احرازشده",
+      "fraudFlag": false,
+      "finalized": true,
+      "approvedBy": "مدیر ارزیابی",
+      "approvedAt": "2026-09-25T09:00:00Z",
+      "revisions": []
+    },
+    {
+      "id": "EV-605",
+      "talentCode": "SD-1405-00826",
+      "cohort": "SD",
+      "cycleId": "CYC-1405-1",
+      "programCode": "PR-1405-0018",
+      "programTitle": "موت‌کورت دانش‌آموزی",
+      "axis": "C",
+      "indicatorId": "C4",
+      "date": "2026-09-18T10:00:00Z",
+      "raters": [
+        {
+          "evaluatorCode": "AR-000052",
+          "score": 74,
+          "evidence": "بررسی مستندات پرونده و عملکرد عملی در جلسه ارزیابی کور.",
+          "submittedAt": "2026-09-18T10:00:00Z"
+        },
+        {
+          "evaluatorCode": "AR-000053",
+          "score": 76,
+          "evidence": "تطبیق با شاخص‌های مصوب آیین‌نامه و چک‌لیست ارزیابی.",
+          "submittedAt": "2026-09-18T10:00:00Z"
+        }
+      ],
+      "adjudicationStatus": "توافق ارزیابان",
+      "rawScore": 75,
+      "equatedScore": 75,
+      "programStats": {
+        "mean": 75,
+        "sd": 11,
+        "n": 20
+      },
+      "fraudFlag": false,
+      "finalized": true,
+      "approvedBy": "مدیر ارزیابی",
+      "approvedAt": "2026-09-25T09:00:00Z",
+      "revisions": []
+    },
+    {
+      "id": "EV-701",
+      "talentCode": "SJ-1405-00321",
+      "cohort": "SJ",
+      "cycleId": "CYC-1405-1",
+      "programCode": "PR-1405-0020",
+      "programTitle": "موت‌کورت تخصصی دانشگاهی",
+      "axis": "A",
+      "indicatorId": "A1",
+      "date": "2026-09-18T10:00:00Z",
+      "raters": [
+        {
+          "evaluatorCode": "AR-000051",
+          "score": 93,
+          "evidence": "بررسی مستندات پرونده و عملکرد عملی در جلسه ارزیابی کور.",
+          "submittedAt": "2026-09-18T10:00:00Z"
+        },
+        {
+          "evaluatorCode": "AR-000052",
+          "score": 95,
+          "evidence": "تطبیق با شاخص‌های مصوب آیین‌نامه و چک‌لیست ارزیابی.",
+          "submittedAt": "2026-09-18T10:00:00Z"
+        }
+      ],
+      "adjudicationStatus": "توافق ارزیابان",
+      "rawScore": 94,
+      "equatedScore": 97.81,
+      "programStats": {
+        "mean": 70,
+        "sd": 12,
+        "n": 32
+      },
+      "fraudFlag": false,
+      "finalized": true,
+      "approvedBy": "مدیر ارزیابی",
+      "approvedAt": "2026-09-25T09:00:00Z",
+      "revisions": []
+    },
+    {
+      "id": "EV-702",
+      "talentCode": "SJ-1405-00321",
+      "cohort": "SJ",
+      "cycleId": "CYC-1405-1",
+      "programCode": "PR-1405-0021",
+      "programTitle": "آزمون تحلیل پرونده",
+      "axis": "A",
+      "indicatorId": "A4",
+      "date": "2026-09-18T10:00:00Z",
+      "raters": [
+        {
+          "evaluatorCode": "AR-000051",
+          "score": 92,
+          "evidence": "بررسی مستندات پرونده و عملکرد عملی در جلسه ارزیابی کور.",
+          "submittedAt": "2026-09-18T10:00:00Z"
+        },
+        {
+          "evaluatorCode": "AR-000054",
+          "score": 94,
+          "evidence": "تطبیق با شاخص‌های مصوب آیین‌نامه و چک‌لیست ارزیابی.",
+          "submittedAt": "2026-09-18T10:00:00Z"
+        }
+      ],
+      "adjudicationStatus": "توافق ارزیابان",
+      "rawScore": 93,
+      "equatedScore": 99.53,
+      "programStats": {
+        "mean": 68,
+        "sd": 11,
+        "n": 26
+      },
+      "fraudFlag": false,
+      "finalized": true,
+      "approvedBy": "مدیر ارزیابی",
+      "approvedAt": "2026-09-25T09:00:00Z",
+      "revisions": []
+    },
+    {
+      "id": "EV-703",
+      "talentCode": "SJ-1405-00321",
+      "cohort": "SJ",
+      "cycleId": "CYC-1405-1",
+      "programCode": "PR-1405-0020",
+      "programTitle": "موت‌کورت تخصصی دانشگاهی",
+      "axis": "M",
+      "indicatorId": "M2",
+      "date": "2026-09-18T10:00:00Z",
+      "raters": [
+        {
+          "evaluatorCode": "AR-000052",
+          "score": 91,
+          "evidence": "بررسی مستندات پرونده و عملکرد عملی در جلسه ارزیابی کور.",
+          "submittedAt": "2026-09-18T10:00:00Z"
+        },
+        {
+          "evaluatorCode": "AR-000054",
+          "score": 93,
+          "evidence": "تطبیق با شاخص‌های مصوب آیین‌نامه و چک‌لیست ارزیابی.",
+          "submittedAt": "2026-09-18T10:00:00Z"
+        }
+      ],
+      "adjudicationStatus": "توافق ارزیابان",
+      "rawScore": 92,
+      "equatedScore": 96.41,
+      "programStats": {
+        "mean": 71,
+        "sd": 11,
+        "n": 32
+      },
+      "fraudFlag": false,
+      "finalized": true,
+      "approvedBy": "مدیر ارزیابی",
+      "approvedAt": "2026-09-25T09:00:00Z",
+      "revisions": []
+    },
+    {
+      "id": "EV-704",
+      "talentCode": "SJ-1405-00321",
+      "cohort": "SJ",
+      "cycleId": "CYC-1405-1",
+      "programCode": "PR-1405-0022",
+      "programTitle": "کارگاه مذاکره و حل اختلاف",
+      "axis": "M",
+      "indicatorId": "M3",
+      "date": "2026-09-18T10:00:00Z",
+      "raters": [
+        {
+          "evaluatorCode": "AR-000052",
+          "score": 90,
+          "evidence": "بررسی مستندات پرونده و عملکرد عملی در جلسه ارزیابی کور.",
+          "submittedAt": "2026-09-18T10:00:00Z"
+        },
+        {
+          "evaluatorCode": "AR-000051",
+          "score": 92,
+          "evidence": "تطبیق با شاخص‌های مصوب آیین‌نامه و چک‌لیست ارزیابی.",
+          "submittedAt": "2026-09-18T10:00:00Z"
+        }
+      ],
+      "adjudicationStatus": "توافق ارزیابان",
+      "rawScore": 91,
+      "equatedScore": 93.93,
+      "programStats": {
+        "mean": 74,
+        "sd": 10,
+        "n": 24
+      },
+      "fraudFlag": false,
+      "finalized": true,
+      "approvedBy": "مدیر ارزیابی",
+      "approvedAt": "2026-09-25T09:00:00Z",
+      "revisions": []
+    },
+    {
+      "id": "EV-705",
+      "talentCode": "SJ-1405-00321",
+      "cohort": "SJ",
+      "cycleId": "CYC-1405-1",
+      "programCode": "PR-1405-0021",
+      "programTitle": "ارزیابی اخلاق حرفه‌ای",
+      "axis": "E",
+      "indicatorId": "E1",
+      "date": "2026-09-18T10:00:00Z",
+      "raters": [
+        {
+          "evaluatorCode": "AR-000053",
+          "score": 92,
+          "evidence": "بررسی مستندات پرونده و عملکرد عملی در جلسه ارزیابی کور.",
+          "submittedAt": "2026-09-18T10:00:00Z"
+        },
+        {
+          "evaluatorCode": "AR-000054",
+          "score": 94,
+          "evidence": "تطبیق با شاخص‌های مصوب آیین‌نامه و چک‌لیست ارزیابی.",
+          "submittedAt": "2026-09-18T10:00:00Z"
+        }
+      ],
+      "adjudicationStatus": "توافق ارزیابان",
+      "rawScore": 93,
+      "equatedScore": 94.64,
+      "programStats": {
+        "mean": 76,
+        "sd": 10,
+        "n": 26
+      },
+      "fraudFlag": false,
+      "finalized": true,
+      "approvedBy": "مدیر ارزیابی",
+      "approvedAt": "2026-09-25T09:00:00Z",
+      "revisions": []
+    },
+    {
+      "id": "EV-706",
+      "talentCode": "SJ-1405-00321",
+      "cohort": "SJ",
+      "cycleId": "CYC-1405-1",
+      "programCode": "PR-1405-0021",
+      "programTitle": "مقاله و پژوهش حقوقی",
+      "axis": "O",
+      "indicatorId": "O2",
+      "date": "2026-09-18T10:00:00Z",
+      "raters": [
+        {
+          "evaluatorCode": "AR-000053",
+          "score": 96,
+          "evidence": "بررسی مستندات پرونده و عملکرد عملی در جلسه ارزیابی کور.",
+          "submittedAt": "2026-09-18T10:00:00Z"
+        },
+        {
+          "evaluatorCode": "AR-000051",
+          "score": 94,
+          "evidence": "تطبیق با شاخص‌های مصوب آیین‌نامه و چک‌لیست ارزیابی.",
+          "submittedAt": "2026-09-18T10:00:00Z"
+        }
+      ],
+      "adjudicationStatus": "توافق ارزیابان",
+      "rawScore": 95,
+      "equatedScore": 96.09,
+      "programStats": {
+        "mean": 77,
+        "sd": 10,
+        "n": 26
+      },
+      "verificationStatus": "احرازشده",
+      "fraudFlag": false,
+      "finalized": true,
+      "approvedBy": "مدیر ارزیابی",
+      "approvedAt": "2026-09-25T09:00:00Z",
+      "revisions": []
+    },
+    {
+      "id": "EV-707",
+      "talentCode": "SJ-1405-00321",
+      "cohort": "SJ",
+      "cycleId": "CYC-1405-1",
+      "programCode": "PR-1405-0022",
+      "programTitle": "کارگاه مذاکره و حل اختلاف",
+      "axis": "C",
+      "indicatorId": "C1",
+      "date": "2026-09-18T10:00:00Z",
+      "raters": [
+        {
+          "evaluatorCode": "AR-000052",
+          "score": 88,
+          "evidence": "بررسی مستندات پرونده و عملکرد عملی در جلسه ارزیابی کور.",
+          "submittedAt": "2026-09-18T10:00:00Z"
+        },
+        {
+          "evaluatorCode": "AR-000053",
+          "score": 90,
+          "evidence": "تطبیق با شاخص‌های مصوب آیین‌نامه و چک‌لیست ارزیابی.",
+          "submittedAt": "2026-09-18T10:00:00Z"
+        }
+      ],
+      "adjudicationStatus": "توافق ارزیابان",
+      "rawScore": 89,
+      "equatedScore": 90.87,
+      "programStats": {
+        "mean": 75,
+        "sd": 10,
+        "n": 24
+      },
+      "fraudFlag": false,
+      "finalized": true,
+      "approvedBy": "مدیر ارزیابی",
+      "approvedAt": "2026-09-25T09:00:00Z",
+      "revisions": []
+    },
+    {
+      "id": "EV-801",
+      "talentCode": "SJ-1405-00322",
+      "cohort": "SJ",
+      "cycleId": "CYC-1405-1",
+      "programCode": "PR-1405-0020",
+      "programTitle": "موت‌کورت تخصصی دانشگاهی",
+      "axis": "A",
+      "indicatorId": "A2",
+      "date": "2026-09-18T10:00:00Z",
+      "raters": [
+        {
+          "evaluatorCode": "AR-000051",
+          "score": 88,
+          "evidence": "بررسی مستندات پرونده و عملکرد عملی در جلسه ارزیابی کور.",
+          "submittedAt": "2026-09-18T10:00:00Z"
+        },
+        {
+          "evaluatorCode": "AR-000052",
+          "score": 90,
+          "evidence": "تطبیق با شاخص‌های مصوب آیین‌نامه و چک‌لیست ارزیابی.",
+          "submittedAt": "2026-09-18T10:00:00Z"
+        }
+      ],
+      "adjudicationStatus": "توافق ارزیابان",
+      "rawScore": 89,
+      "equatedScore": 92.81,
+      "programStats": {
+        "mean": 70,
+        "sd": 12,
+        "n": 32
+      },
+      "fraudFlag": false,
+      "finalized": true,
+      "approvedBy": "مدیر ارزیابی",
+      "approvedAt": "2026-09-25T09:00:00Z",
+      "revisions": []
+    },
+    {
+      "id": "EV-802",
+      "talentCode": "SJ-1405-00322",
+      "cohort": "SJ",
+      "cycleId": "CYC-1405-1",
+      "programCode": "PR-1405-0020",
+      "programTitle": "موت‌کورت تخصصی دانشگاهی",
+      "axis": "M",
+      "indicatorId": "M2",
+      "date": "2026-09-18T10:00:00Z",
+      "raters": [
+        {
+          "evaluatorCode": "AR-000052",
+          "score": 90,
+          "evidence": "بررسی مستندات پرونده و عملکرد عملی در جلسه ارزیابی کور.",
+          "submittedAt": "2026-09-18T10:00:00Z"
+        },
+        {
+          "evaluatorCode": "AR-000054",
+          "score": 92,
+          "evidence": "تطبیق با شاخص‌های مصوب آیین‌نامه و چک‌لیست ارزیابی.",
+          "submittedAt": "2026-09-18T10:00:00Z"
+        }
+      ],
+      "adjudicationStatus": "توافق ارزیابان",
+      "rawScore": 91,
+      "equatedScore": 95.34,
+      "programStats": {
+        "mean": 71,
+        "sd": 11,
+        "n": 32
+      },
+      "fraudFlag": false,
+      "finalized": true,
+      "approvedBy": "مدیر ارزیابی",
+      "approvedAt": "2026-09-25T09:00:00Z",
+      "revisions": []
+    },
+    {
+      "id": "EV-803",
+      "talentCode": "SJ-1405-00322",
+      "cohort": "SJ",
+      "cycleId": "CYC-1405-1",
+      "programCode": "PR-1405-0022",
+      "programTitle": "کارگاه مذاکره و حل اختلاف",
+      "axis": "M",
+      "indicatorId": "M3",
+      "date": "2026-09-18T10:00:00Z",
+      "raters": [
+        {
+          "evaluatorCode": "AR-000052",
+          "score": 91,
+          "evidence": "بررسی مستندات پرونده و عملکرد عملی در جلسه ارزیابی کور.",
+          "submittedAt": "2026-09-18T10:00:00Z"
+        },
+        {
+          "evaluatorCode": "AR-000051",
+          "score": 89,
+          "evidence": "تطبیق با شاخص‌های مصوب آیین‌نامه و چک‌لیست ارزیابی.",
+          "submittedAt": "2026-09-18T10:00:00Z"
+        }
+      ],
+      "adjudicationStatus": "توافق ارزیابان",
+      "rawScore": 90,
+      "equatedScore": 92.8,
+      "programStats": {
+        "mean": 74,
+        "sd": 10,
+        "n": 24
+      },
+      "fraudFlag": false,
+      "finalized": true,
+      "approvedBy": "مدیر ارزیابی",
+      "approvedAt": "2026-09-25T09:00:00Z",
+      "revisions": []
+    },
+    {
+      "id": "EV-804",
+      "talentCode": "SJ-1405-00322",
+      "cohort": "SJ",
+      "cycleId": "CYC-1405-1",
+      "programCode": "PR-1405-0021",
+      "programTitle": "ارزیابی اخلاق حرفه‌ای",
+      "axis": "E",
+      "indicatorId": "E4",
+      "date": "2026-09-18T10:00:00Z",
+      "raters": [
+        {
+          "evaluatorCode": "AR-000053",
+          "score": 87,
+          "evidence": "بررسی مستندات پرونده و عملکرد عملی در جلسه ارزیابی کور.",
+          "submittedAt": "2026-09-18T10:00:00Z"
+        },
+        {
+          "evaluatorCode": "AR-000054",
+          "score": 89,
+          "evidence": "تطبیق با شاخص‌های مصوب آیین‌نامه و چک‌لیست ارزیابی.",
+          "submittedAt": "2026-09-18T10:00:00Z"
+        }
+      ],
+      "adjudicationStatus": "توافق ارزیابان",
+      "rawScore": 88,
+      "equatedScore": 88.96,
+      "programStats": {
+        "mean": 76,
+        "sd": 10,
+        "n": 26
+      },
+      "fraudFlag": false,
+      "finalized": true,
+      "approvedBy": "مدیر ارزیابی",
+      "approvedAt": "2026-09-25T09:00:00Z",
+      "revisions": []
+    },
+    {
+      "id": "EV-805",
+      "talentCode": "SJ-1405-00322",
+      "cohort": "SJ",
+      "cycleId": "CYC-1405-1",
+      "programCode": "PR-1405-0021",
+      "programTitle": "مقاله و پژوهش حقوقی",
+      "axis": "O",
+      "indicatorId": "O5",
+      "date": "2026-09-18T10:00:00Z",
+      "raters": [
+        {
+          "evaluatorCode": "AR-000053",
+          "score": 90,
+          "evidence": "بررسی مستندات پرونده و عملکرد عملی در جلسه ارزیابی کور.",
+          "submittedAt": "2026-09-18T10:00:00Z"
+        },
+        {
+          "evaluatorCode": "AR-000051",
+          "score": 88,
+          "evidence": "تطبیق با شاخص‌های مصوب آیین‌نامه و چک‌لیست ارزیابی.",
+          "submittedAt": "2026-09-18T10:00:00Z"
+        }
+      ],
+      "adjudicationStatus": "توافق ارزیابان",
+      "rawScore": 89,
+      "equatedScore": 89.27,
+      "programStats": {
+        "mean": 77,
+        "sd": 10,
+        "n": 26
+      },
+      "verificationStatus": "احرازشده",
+      "fraudFlag": false,
+      "finalized": true,
+      "approvedBy": "مدیر ارزیابی",
+      "approvedAt": "2026-09-25T09:00:00Z",
+      "revisions": []
+    },
+    {
+      "id": "EV-806",
+      "talentCode": "SJ-1405-00322",
+      "cohort": "SJ",
+      "cycleId": "CYC-1405-1",
+      "programCode": "PR-1405-0022",
+      "programTitle": "کارگاه مذاکره و حل اختلاف",
+      "axis": "C",
+      "indicatorId": "C2",
+      "date": "2026-09-18T10:00:00Z",
+      "raters": [
+        {
+          "evaluatorCode": "AR-000052",
+          "score": 88,
+          "evidence": "بررسی مستندات پرونده و عملکرد عملی در جلسه ارزیابی کور.",
+          "submittedAt": "2026-09-18T10:00:00Z"
+        },
+        {
+          "evaluatorCode": "AR-000053",
+          "score": 86,
+          "evidence": "تطبیق با شاخص‌های مصوب آیین‌نامه و چک‌لیست ارزیابی.",
+          "submittedAt": "2026-09-18T10:00:00Z"
+        }
+      ],
+      "adjudicationStatus": "توافق ارزیابان",
+      "rawScore": 87,
+      "equatedScore": 88.6,
+      "programStats": {
+        "mean": 75,
+        "sd": 10,
+        "n": 24
+      },
+      "fraudFlag": false,
+      "finalized": true,
+      "approvedBy": "مدیر ارزیابی",
+      "approvedAt": "2026-09-25T09:00:00Z",
+      "revisions": []
+    },
+    {
+      "id": "EV-901",
+      "talentCode": "SJ-1405-00323",
+      "cohort": "SJ",
+      "cycleId": "CYC-1405-1",
+      "programCode": "PR-1405-0021",
+      "programTitle": "آزمون تحلیل پرونده",
+      "axis": "A",
+      "indicatorId": "A4",
+      "date": "2026-09-18T10:00:00Z",
+      "raters": [
+        {
+          "evaluatorCode": "AR-000051",
+          "score": 86,
+          "evidence": "بررسی مستندات پرونده و عملکرد عملی در جلسه ارزیابی کور.",
+          "submittedAt": "2026-09-18T10:00:00Z"
+        },
+        {
+          "evaluatorCode": "AR-000052",
+          "score": 88,
+          "evidence": "تطبیق با شاخص‌های مصوب آیین‌نامه و چک‌لیست ارزیابی.",
+          "submittedAt": "2026-09-18T10:00:00Z"
+        }
+      ],
+      "adjudicationStatus": "توافق ارزیابان",
+      "rawScore": 87,
+      "equatedScore": 93.15,
+      "programStats": {
+        "mean": 68,
+        "sd": 11,
+        "n": 26
+      },
+      "fraudFlag": false,
+      "finalized": true,
+      "approvedBy": "مدیر ارزیابی",
+      "approvedAt": "2026-09-25T09:00:00Z",
+      "revisions": []
+    },
+    {
+      "id": "EV-902",
+      "talentCode": "SJ-1405-00323",
+      "cohort": "SJ",
+      "cycleId": "CYC-1405-1",
+      "programCode": "PR-1405-0021",
+      "programTitle": "مقاله و پژوهش حقوقی",
+      "axis": "A",
+      "indicatorId": "A5",
+      "date": "2026-09-18T10:00:00Z",
+      "raters": [
+        {
+          "evaluatorCode": "AR-000051",
+          "score": 89,
+          "evidence": "بررسی مستندات پرونده و عملکرد عملی در جلسه ارزیابی کور.",
+          "submittedAt": "2026-09-18T10:00:00Z"
+        },
+        {
+          "evaluatorCode": "AR-000054",
+          "score": 87,
+          "evidence": "تطبیق با شاخص‌های مصوب آیین‌نامه و چک‌لیست ارزیابی.",
+          "submittedAt": "2026-09-18T10:00:00Z"
+        }
+      ],
+      "adjudicationStatus": "توافق ارزیابان",
+      "rawScore": 88,
+      "equatedScore": 89.6,
+      "programStats": {
+        "mean": 74,
+        "sd": 11,
+        "n": 26
+      },
+      "fraudFlag": false,
+      "finalized": true,
+      "approvedBy": "مدیر ارزیابی",
+      "approvedAt": "2026-09-25T09:00:00Z",
+      "revisions": []
+    },
+    {
+      "id": "EV-903",
+      "talentCode": "SJ-1405-00323",
+      "cohort": "SJ",
+      "cycleId": "CYC-1405-1",
+      "programCode": "PR-1405-0022",
+      "programTitle": "کارگاه مذاکره و حل اختلاف",
+      "axis": "M",
+      "indicatorId": "M5",
+      "date": "2026-09-18T10:00:00Z",
+      "raters": [
+        {
+          "evaluatorCode": "AR-000052",
+          "score": 77,
+          "evidence": "بررسی مستندات پرونده و عملکرد عملی در جلسه ارزیابی کور.",
+          "submittedAt": "2026-09-18T10:00:00Z"
+        },
+        {
+          "evaluatorCode": "AR-000054",
+          "score": 79,
+          "evidence": "تطبیق با شاخص‌های مصوب آیین‌نامه و چک‌لیست ارزیابی.",
+          "submittedAt": "2026-09-18T10:00:00Z"
+        }
+      ],
+      "adjudicationStatus": "توافق ارزیابان",
+      "rawScore": 78,
+      "equatedScore": 79.2,
+      "programStats": {
+        "mean": 74,
+        "sd": 10,
+        "n": 24
+      },
+      "fraudFlag": false,
+      "finalized": true,
+      "approvedBy": "مدیر ارزیابی",
+      "approvedAt": "2026-09-25T09:00:00Z",
+      "revisions": []
+    },
+    {
+      "id": "EV-904",
+      "talentCode": "SJ-1405-00323",
+      "cohort": "SJ",
+      "cycleId": "CYC-1405-1",
+      "programCode": "PR-1405-0021",
+      "programTitle": "ارزیابی اخلاق حرفه‌ای",
+      "axis": "E",
+      "indicatorId": "E1",
+      "date": "2026-09-18T10:00:00Z",
+      "raters": [
+        {
+          "evaluatorCode": "AR-000053",
+          "score": 92,
+          "evidence": "بررسی مستندات پرونده و عملکرد عملی در جلسه ارزیابی کور.",
+          "submittedAt": "2026-09-18T10:00:00Z"
+        },
+        {
+          "evaluatorCode": "AR-000054",
+          "score": 90,
+          "evidence": "تطبیق با شاخص‌های مصوب آیین‌نامه و چک‌لیست ارزیابی.",
+          "submittedAt": "2026-09-18T10:00:00Z"
+        }
+      ],
+      "adjudicationStatus": "توافق ارزیابان",
+      "rawScore": 91,
+      "equatedScore": 92.37,
+      "programStats": {
+        "mean": 76,
+        "sd": 10,
+        "n": 26
+      },
+      "fraudFlag": false,
+      "finalized": true,
+      "approvedBy": "مدیر ارزیابی",
+      "approvedAt": "2026-09-25T09:00:00Z",
+      "revisions": []
+    },
+    {
+      "id": "EV-905",
+      "talentCode": "SJ-1405-00323",
+      "cohort": "SJ",
+      "cycleId": "CYC-1405-1",
+      "programCode": "PR-1405-0021",
+      "programTitle": "مقاله و پژوهش حقوقی",
+      "axis": "O",
+      "indicatorId": "O2",
+      "date": "2026-09-18T10:00:00Z",
+      "raters": [
+        {
+          "evaluatorCode": "AR-000053",
+          "score": 91,
+          "evidence": "بررسی مستندات پرونده و عملکرد عملی در جلسه ارزیابی کور.",
+          "submittedAt": "2026-09-18T10:00:00Z"
+        },
+        {
+          "evaluatorCode": "AR-000051",
+          "score": 89,
+          "evidence": "تطبیق با شاخص‌های مصوب آیین‌نامه و چک‌لیست ارزیابی.",
+          "submittedAt": "2026-09-18T10:00:00Z"
+        }
+      ],
+      "adjudicationStatus": "توافق ارزیابان",
+      "rawScore": 90,
+      "equatedScore": 90.41,
+      "programStats": {
+        "mean": 77,
+        "sd": 10,
+        "n": 26
+      },
+      "verificationStatus": "احرازشده",
+      "fraudFlag": false,
+      "finalized": true,
+      "approvedBy": "مدیر ارزیابی",
+      "approvedAt": "2026-09-25T09:00:00Z",
+      "revisions": []
+    },
+    {
+      "id": "EV-906",
+      "talentCode": "SJ-1405-00323",
+      "cohort": "SJ",
+      "cycleId": "CYC-1405-1",
+      "programCode": "PR-1405-0022",
+      "programTitle": "کارگاه مذاکره و حل اختلاف",
+      "axis": "C",
+      "indicatorId": "C4",
+      "date": "2026-09-18T10:00:00Z",
+      "raters": [
+        {
+          "evaluatorCode": "AR-000052",
+          "score": 80,
+          "evidence": "بررسی مستندات پرونده و عملکرد عملی در جلسه ارزیابی کور.",
+          "submittedAt": "2026-09-18T10:00:00Z"
+        },
+        {
+          "evaluatorCode": "AR-000053",
+          "score": 82,
+          "evidence": "تطبیق با شاخص‌های مصوب آیین‌نامه و چک‌لیست ارزیابی.",
+          "submittedAt": "2026-09-18T10:00:00Z"
+        }
+      ],
+      "adjudicationStatus": "توافق ارزیابان",
+      "rawScore": 81,
+      "equatedScore": 81.8,
+      "programStats": {
+        "mean": 75,
+        "sd": 10,
+        "n": 24
+      },
+      "fraudFlag": false,
+      "finalized": true,
+      "approvedBy": "مدیر ارزیابی",
+      "approvedAt": "2026-09-25T09:00:00Z",
+      "revisions": []
+    },
+    {
+      "id": "EV-1001",
+      "talentCode": "SJ-1405-00324",
+      "cohort": "SJ",
+      "cycleId": "CYC-1405-1",
+      "programCode": "PR-1405-0020",
+      "programTitle": "نگارش دادخواست و لایحه",
+      "axis": "A",
+      "indicatorId": "A5",
+      "date": "2026-09-18T10:00:00Z",
+      "raters": [
+        {
+          "evaluatorCode": "AR-000051",
+          "score": 80,
+          "evidence": "بررسی مستندات پرونده و عملکرد عملی در جلسه ارزیابی کور.",
+          "submittedAt": "2026-09-18T10:00:00Z"
+        },
+        {
+          "evaluatorCode": "AR-000052",
+          "score": 82,
+          "evidence": "تطبیق با شاخص‌های مصوب آیین‌نامه و چک‌لیست ارزیابی.",
+          "submittedAt": "2026-09-18T10:00:00Z"
+        }
+      ],
+      "adjudicationStatus": "توافق ارزیابان",
+      "rawScore": 81,
+      "equatedScore": 82.96,
+      "programStats": {
+        "mean": 73,
+        "sd": 11,
+        "n": 28
+      },
+      "fraudFlag": false,
+      "finalized": true,
+      "approvedBy": "مدیر ارزیابی",
+      "approvedAt": "2026-09-25T09:00:00Z",
+      "revisions": []
+    },
+    {
+      "id": "EV-1002",
+      "talentCode": "SJ-1405-00324",
+      "cohort": "SJ",
+      "cycleId": "CYC-1405-1",
+      "programCode": "PR-1405-0022",
+      "programTitle": "کارگاه مذاکره و حل اختلاف",
+      "axis": "M",
+      "indicatorId": "M3",
+      "date": "2026-09-18T10:00:00Z",
+      "raters": [
+        {
+          "evaluatorCode": "AR-000052",
+          "score": 79,
+          "evidence": "بررسی مستندات پرونده و عملکرد عملی در جلسه ارزیابی کور.",
+          "submittedAt": "2026-09-18T10:00:00Z"
+        },
+        {
+          "evaluatorCode": "AR-000054",
+          "score": 81,
+          "evidence": "تطبیق با شاخص‌های مصوب آیین‌نامه و چک‌لیست ارزیابی.",
+          "submittedAt": "2026-09-18T10:00:00Z"
+        }
+      ],
+      "adjudicationStatus": "توافق ارزیابان",
+      "rawScore": 80,
+      "equatedScore": 81.47,
+      "programStats": {
+        "mean": 74,
+        "sd": 10,
+        "n": 24
+      },
+      "fraudFlag": false,
+      "finalized": true,
+      "approvedBy": "مدیر ارزیابی",
+      "approvedAt": "2026-09-25T09:00:00Z",
+      "revisions": []
+    },
+    {
+      "id": "EV-1003",
+      "talentCode": "SJ-1405-00324",
+      "cohort": "SJ",
+      "cycleId": "CYC-1405-1",
+      "programCode": "PR-1405-0021",
+      "programTitle": "ارزیابی اخلاق حرفه‌ای",
+      "axis": "E",
+      "indicatorId": "E3",
+      "date": "2026-09-18T10:00:00Z",
+      "raters": [
+        {
+          "evaluatorCode": "AR-000053",
+          "score": 82,
+          "evidence": "بررسی مستندات پرونده و عملکرد عملی در جلسه ارزیابی کور.",
+          "submittedAt": "2026-09-18T10:00:00Z"
+        },
+        {
+          "evaluatorCode": "AR-000054",
+          "score": 84,
+          "evidence": "تطبیق با شاخص‌های مصوب آیین‌نامه و چک‌لیست ارزیابی.",
+          "submittedAt": "2026-09-18T10:00:00Z"
+        }
+      ],
+      "adjudicationStatus": "توافق ارزیابان",
+      "rawScore": 83,
+      "equatedScore": 83.27,
+      "programStats": {
+        "mean": 76,
+        "sd": 10,
+        "n": 26
+      },
+      "fraudFlag": false,
+      "finalized": true,
+      "approvedBy": "مدیر ارزیابی",
+      "approvedAt": "2026-09-25T09:00:00Z",
+      "revisions": []
+    },
+    {
+      "id": "EV-1004",
+      "talentCode": "SJ-1405-00324",
+      "cohort": "SJ",
+      "cycleId": "CYC-1405-1",
+      "programCode": "PR-1405-0021",
+      "programTitle": "مقاله و پژوهش حقوقی",
+      "axis": "O",
+      "indicatorId": "O3",
+      "date": "2026-09-18T10:00:00Z",
+      "raters": [
+        {
+          "evaluatorCode": "AR-000053",
+          "score": 85,
+          "evidence": "بررسی مستندات پرونده و عملکرد عملی در جلسه ارزیابی کور.",
+          "submittedAt": "2026-09-18T10:00:00Z"
+        },
+        {
+          "evaluatorCode": "AR-000051",
+          "score": 83,
+          "evidence": "تطبیق با شاخص‌های مصوب آیین‌نامه و چک‌لیست ارزیابی.",
+          "submittedAt": "2026-09-18T10:00:00Z"
+        }
+      ],
+      "adjudicationStatus": "توافق ارزیابان",
+      "rawScore": 84,
+      "equatedScore": 83.59,
+      "programStats": {
+        "mean": 77,
+        "sd": 10,
+        "n": 26
+      },
+      "verificationStatus": "احرازشده",
+      "fraudFlag": false,
+      "finalized": true,
+      "approvedBy": "مدیر ارزیابی",
+      "approvedAt": "2026-09-25T09:00:00Z",
+      "revisions": []
+    },
+    {
+      "id": "EV-1005",
+      "talentCode": "SJ-1405-00324",
+      "cohort": "SJ",
+      "cycleId": "CYC-1405-1",
+      "programCode": "PR-1405-0022",
+      "programTitle": "کارگاه مذاکره و حل اختلاف",
+      "axis": "C",
+      "indicatorId": "C6",
+      "date": "2026-09-18T10:00:00Z",
+      "raters": [
+        {
+          "evaluatorCode": "AR-000052",
+          "score": 82,
+          "evidence": "بررسی مستندات پرونده و عملکرد عملی در جلسه ارزیابی کور.",
+          "submittedAt": "2026-09-18T10:00:00Z"
+        },
+        {
+          "evaluatorCode": "AR-000053",
+          "score": 84,
+          "evidence": "تطبیق با شاخص‌های مصوب آیین‌نامه و چک‌لیست ارزیابی.",
+          "submittedAt": "2026-09-18T10:00:00Z"
+        }
+      ],
+      "adjudicationStatus": "توافق ارزیابان",
+      "rawScore": 83,
+      "equatedScore": 84.07,
+      "programStats": {
+        "mean": 75,
+        "sd": 10,
+        "n": 24
+      },
+      "fraudFlag": false,
+      "finalized": true,
+      "approvedBy": "مدیر ارزیابی",
+      "approvedAt": "2026-09-25T09:00:00Z",
+      "revisions": []
+    },
+    {
+      "id": "EV-1101",
+      "talentCode": "SJ-1405-00325",
+      "cohort": "SJ",
+      "cycleId": "CYC-1405-1",
+      "programCode": "PR-1405-0020",
+      "programTitle": "موت‌کورت تخصصی دانشگاهی",
+      "axis": "A",
+      "indicatorId": "A1",
+      "date": "2026-09-18T10:00:00Z",
+      "raters": [
+        {
+          "evaluatorCode": "AR-000051",
+          "score": 74,
+          "evidence": "بررسی مستندات پرونده و عملکرد عملی در جلسه ارزیابی کور.",
+          "submittedAt": "2026-09-18T10:00:00Z"
+        },
+        {
+          "evaluatorCode": "AR-000052",
+          "score": 72,
+          "evidence": "تطبیق با شاخص‌های مصوب آیین‌نامه و چک‌لیست ارزیابی.",
+          "submittedAt": "2026-09-18T10:00:00Z"
+        }
+      ],
+      "adjudicationStatus": "توافق ارزیابان",
+      "rawScore": 73,
+      "equatedScore": 76.81,
+      "programStats": {
+        "mean": 70,
+        "sd": 12,
+        "n": 32
+      },
+      "fraudFlag": false,
+      "finalized": true,
+      "approvedBy": "مدیر ارزیابی",
+      "approvedAt": "2026-09-25T09:00:00Z",
+      "revisions": []
+    },
+    {
+      "id": "EV-1102",
+      "talentCode": "SJ-1405-00325",
+      "cohort": "SJ",
+      "cycleId": "CYC-1405-1",
+      "programCode": "PR-1405-0020",
+      "programTitle": "موت‌کورت تخصصی دانشگاهی",
+      "axis": "M",
+      "indicatorId": "M2",
+      "date": "2026-09-18T10:00:00Z",
+      "raters": [
+        {
+          "evaluatorCode": "AR-000051",
+          "score": 62,
+          "evidence": "اختلاف ۲۲ نمره‌ای بین ارزیاب اول (۶۲) و ارزیاب دوم (۸۴) — نیازمند ارجاع فوری به داور سوم!",
+          "submittedAt": "2026-09-18T10:00:00Z"
+        },
+        {
+          "evaluatorCode": "AR-000052",
+          "score": 84,
+          "evidence": "تطبیق با شاخص‌های مصوب آیین‌نامه و چک‌لیست ارزیابی.",
+          "submittedAt": "2026-09-18T10:00:00Z"
+        }
+      ],
+      "adjudicationStatus": "اختلاف معنادار — نیازمند ارزیاب سوم",
+      "rawScore": 73,
+      "equatedScore": 76.12,
+      "programStats": {
+        "mean": 71,
+        "sd": 11,
+        "n": 32
+      },
+      "fraudFlag": false,
+      "finalized": false,
+      "revisions": []
+    },
+    {
+      "id": "EV-1103",
+      "talentCode": "SJ-1405-00325",
+      "cohort": "SJ",
+      "cycleId": "CYC-1405-1",
+      "programCode": "PR-1405-0021",
+      "programTitle": "ارزیابی اخلاق حرفه‌ای",
+      "axis": "E",
+      "indicatorId": "E2",
+      "date": "2026-09-18T10:00:00Z",
+      "raters": [
+        {
+          "evaluatorCode": "AR-000053",
+          "score": 75,
+          "evidence": "بررسی مستندات پرونده و عملکرد عملی در جلسه ارزیابی کور.",
+          "submittedAt": "2026-09-18T10:00:00Z"
+        },
+        {
+          "evaluatorCode": "AR-000054",
+          "score": 77,
+          "evidence": "تطبیق با شاخص‌های مصوب آیین‌نامه و چک‌لیست ارزیابی.",
+          "submittedAt": "2026-09-18T10:00:00Z"
+        }
+      ],
+      "adjudicationStatus": "توافق ارزیابان",
+      "rawScore": 76,
+      "equatedScore": 75.32,
+      "programStats": {
+        "mean": 76,
+        "sd": 10,
+        "n": 26
+      },
+      "fraudFlag": false,
+      "finalized": true,
+      "approvedBy": "مدیر ارزیابی",
+      "approvedAt": "2026-09-25T09:00:00Z",
+      "revisions": []
+    },
+    {
+      "id": "EV-1104",
+      "talentCode": "SJ-1405-00325",
+      "cohort": "SJ",
+      "cycleId": "CYC-1405-1",
+      "programCode": "PR-1405-0021",
+      "programTitle": "مقاله و پژوهش حقوقی",
+      "axis": "O",
+      "indicatorId": "O1",
+      "date": "2026-09-18T10:00:00Z",
+      "raters": [
+        {
+          "evaluatorCode": "AR-000053",
+          "score": 80,
+          "evidence": "بررسی مستندات پرونده و عملکرد عملی در جلسه ارزیابی کور.",
+          "submittedAt": "2026-09-18T10:00:00Z"
+        },
+        {
+          "evaluatorCode": "AR-000051",
+          "score": 78,
+          "evidence": "تطبیق با شاخص‌های مصوب آیین‌نامه و چک‌لیست ارزیابی.",
+          "submittedAt": "2026-09-18T10:00:00Z"
+        }
+      ],
+      "adjudicationStatus": "توافق ارزیابان",
+      "rawScore": 79,
+      "equatedScore": 77.91,
+      "programStats": {
+        "mean": 77,
+        "sd": 10,
+        "n": 26
+      },
+      "verificationStatus": "احرازشده",
+      "fraudFlag": false,
+      "finalized": true,
+      "approvedBy": "مدیر ارزیابی",
+      "approvedAt": "2026-09-25T09:00:00Z",
+      "revisions": []
+    },
+    {
+      "id": "EV-1105",
+      "talentCode": "SJ-1405-00325",
+      "cohort": "SJ",
+      "cycleId": "CYC-1405-1",
+      "programCode": "PR-1405-0022",
+      "programTitle": "کارگاه مذاکره و حل اختلاف",
+      "axis": "C",
+      "indicatorId": "C3",
+      "date": "2026-09-18T10:00:00Z",
+      "raters": [
+        {
+          "evaluatorCode": "AR-000052",
+          "score": 74,
+          "evidence": "بررسی مستندات پرونده و عملکرد عملی در جلسه ارزیابی کور.",
+          "submittedAt": "2026-09-18T10:00:00Z"
+        },
+        {
+          "evaluatorCode": "AR-000053",
+          "score": 76,
+          "evidence": "تطبیق با شاخص‌های مصوب آیین‌نامه و چک‌لیست ارزیابی.",
+          "submittedAt": "2026-09-18T10:00:00Z"
+        }
+      ],
+      "adjudicationStatus": "توافق ارزیابان",
+      "rawScore": 75,
+      "equatedScore": 75,
+      "programStats": {
+        "mean": 75,
+        "sd": 10,
+        "n": 24
+      },
+      "fraudFlag": false,
+      "finalized": true,
+      "approvedBy": "مدیر ارزیابی",
+      "approvedAt": "2026-09-25T09:00:00Z",
+      "revisions": []
+    },
+    {
+      "id": "EV-1201",
+      "talentCode": "SJ-1405-00326",
+      "cohort": "SJ",
+      "cycleId": "CYC-1405-1",
+      "programCode": "PR-1405-0021",
+      "programTitle": "آزمون تحلیل پرونده",
+      "axis": "A",
+      "indicatorId": "A3",
+      "date": "2026-09-18T10:00:00Z",
+      "raters": [
+        {
+          "evaluatorCode": "AR-000051",
+          "score": 76,
+          "evidence": "بررسی مستندات پرونده و عملکرد عملی در جلسه ارزیابی کور.",
+          "submittedAt": "2026-09-18T10:00:00Z"
+        },
+        {
+          "evaluatorCode": "AR-000052",
+          "score": 78,
+          "evidence": "تطبیق با شاخص‌های مصوب آیین‌نامه و چک‌لیست ارزیابی.",
+          "submittedAt": "2026-09-18T10:00:00Z"
+        }
+      ],
+      "adjudicationStatus": "توافق ارزیابان",
+      "rawScore": 77,
+      "equatedScore": 82.51,
+      "programStats": {
+        "mean": 68,
+        "sd": 11,
+        "n": 26
+      },
+      "fraudFlag": false,
+      "finalized": true,
+      "approvedBy": "مدیر ارزیابی",
+      "approvedAt": "2026-09-25T09:00:00Z",
+      "revisions": []
+    },
+    {
+      "id": "EV-1202",
+      "talentCode": "SJ-1405-00326",
+      "cohort": "SJ",
+      "cycleId": "CYC-1405-1",
+      "programCode": "PR-1405-0022",
+      "programTitle": "کارگاه مذاکره و حل اختلاف",
+      "axis": "M",
+      "indicatorId": "M1",
+      "date": "2026-09-18T10:00:00Z",
+      "raters": [
+        {
+          "evaluatorCode": "AR-000052",
+          "score": 74,
+          "evidence": "بررسی مستندات پرونده و عملکرد عملی در جلسه ارزیابی کور.",
+          "submittedAt": "2026-09-18T10:00:00Z"
+        },
+        {
+          "evaluatorCode": "AR-000054",
+          "score": 76,
+          "evidence": "تطبیق با شاخص‌های مصوب آیین‌نامه و چک‌لیست ارزیابی.",
+          "submittedAt": "2026-09-18T10:00:00Z"
+        }
+      ],
+      "adjudicationStatus": "توافق ارزیابان",
+      "rawScore": 75,
+      "equatedScore": 75.8,
+      "programStats": {
+        "mean": 74,
+        "sd": 10,
+        "n": 24
+      },
+      "fraudFlag": false,
+      "finalized": true,
+      "approvedBy": "مدیر ارزیابی",
+      "approvedAt": "2026-09-25T09:00:00Z",
+      "revisions": []
+    }
+  ],
+  "appeals": [
+    {
+      "id": "APL-1405-01",
+      "evaluationId": "EV-301",
+      "talentCode": "SD-1405-00823",
+      "indicatorId": "A3",
+      "submittedBy": "نشان‌دار SD-1405-00823",
+      "submittedAt": "2026-12-10T11:00:00Z",
+      "reason": "درخواست بازبینی مستند پیوست سؤال ۳ آزمون درک مفاهیم حقوقی که در صفحه دوم پاسخنامه درج شده بود.",
+      "status": "در حال بررسی"
+    }
+  ],
+  "programs": [
+    {
+      "code": "PR-1405-0018",
+      "title": "رقابت طرح دعوا و موت‌کورت دانش‌آموزی ۱۴۰۵",
+      "category": "رقابتی",
+      "targetCohort": "دانش‌آموزی",
+      "startDate": "2026-06-10T08:00:00Z",
+      "endDate": "2026-06-25T16:00:00Z",
+      "province": "تهران",
+      "objectives": "سنجش قدرت استدلال حقوقی، دفاع شفاهی و فن بیان دانش‌آموزان متوسطه دوم در پرونده‌های شبیه‌سازی‌شده.",
+      "evaluatorCodes": [
+        "AR-000051",
+        "AR-000052"
+      ],
+      "rubric": [
+        {
+          "indicatorId": "A2",
+          "axis": "A",
+          "weight": 35
+        },
+        {
+          "indicatorId": "M1",
+          "axis": "M",
+          "weight": 30
+        },
+        {
+          "indicatorId": "M2",
+          "axis": "M",
+          "weight": 35
+        }
+      ],
+      "participants": [
+        {
+          "talentCode": "SD-1405-00821",
+          "indicatorScores": {
+            "A2": 93,
+            "M1": 91,
+            "M2": 92
+          },
+          "rawTotal": 92.05,
+          "equatedTotal": 91.2,
+          "evaluatorCode": "AR-000051",
+          "notes": "عملکرد ممتاز در طرح دعوای مدنی و پاسخگویی به پرسش‌های هیئت داوران."
+        },
+        {
+          "talentCode": "SD-1405-00822",
+          "indicatorScores": {
+            "A2": 85,
+            "M1": 80,
+            "M2": 82
+          },
+          "rawTotal": 82.45,
+          "equatedTotal": 83.1,
+          "evaluatorCode": "AR-000052"
+        },
+        {
+          "talentCode": "SD-1405-00823",
+          "indicatorScores": {
+            "A2": 75,
+            "M1": 77,
+            "M2": 74
+          },
+          "rawTotal": 75.25,
+          "equatedTotal": 76.5,
+          "evaluatorCode": "AR-000052"
+        }
+      ],
+      "status": "منتقل‌شده به کارنامه",
+      "pushedToReportCardAt": "2026-07-01T10:00:00Z",
+      "resources": [
+        "سناریوی پرونده شبیه‌سازی‌شده شماره ۴",
+        "شیوه‌نامه داوری موت‌کورت دانش‌آموزی"
+      ]
+    },
+    {
+      "code": "PR-1405-0019",
+      "title": "آزمون ملی استدلال حقوقی و مصاحبه استعدادسنجی دانش‌آموزی",
+      "category": "ارزیابی علمی",
+      "targetCohort": "دانش‌آموزی",
+      "startDate": "2026-07-15T08:00:00Z",
+      "endDate": "2026-07-22T15:00:00Z",
+      "province": "اصفهان",
+      "objectives": "سنجش هم‌زمان تحلیل منطقی، درک مفاهیم حقوق شهروندی و مصاحبه چندمحوری اخلاقی.",
+      "evaluatorCodes": [
+        "AR-000051",
+        "AR-000053"
+      ],
+      "rubric": [
+        {
+          "indicatorId": "A1",
+          "axis": "A",
+          "weight": 40
+        },
+        {
+          "indicatorId": "A4",
+          "axis": "A",
+          "weight": 30
+        },
+        {
+          "indicatorId": "E1",
+          "axis": "E",
+          "weight": 30
+        }
+      ],
+      "participants": [
+        {
+          "talentCode": "SD-1405-00821",
+          "indicatorScores": {
+            "A1": 93,
+            "A4": 91,
+            "E1": 92
+          },
+          "rawTotal": 92.1,
+          "equatedTotal": 90.8,
+          "evaluatorCode": "AR-000051"
+        },
+        {
+          "talentCode": "SD-1405-00824",
+          "indicatorScores": {
+            "A1": 84,
+            "A4": 83,
+            "E1": 82
+          },
+          "rawTotal": 83.1,
+          "equatedTotal": 82.9,
+          "evaluatorCode": "AR-000053"
+        }
+      ],
+      "status": "در انتظار تأیید",
+      "resources": [
+        "دفترچه سؤالات آزمون استدلال ۱۴۰۵",
+        "راهنمای مصاحبه ساختارمند"
+      ]
+    },
+    {
+      "code": "PR-1405-0020",
+      "title": "موت‌کورت تخصصی و نگارش دادخواست و لایحه دانشگاهی",
+      "category": "تخصصی",
+      "targetCohort": "دانشجویی",
+      "startDate": "2026-06-05T08:00:00Z",
+      "endDate": "2026-06-28T17:00:00Z",
+      "province": "تهران",
+      "objectives": "ارزیابی جامع فنون دفاع، لایحه‌نویسی مستند و استدلال قضایی دانشجویان حقوق و فقه.",
+      "evaluatorCodes": [
+        "AR-000051",
+        "AR-000052",
+        "AR-000054"
+      ],
+      "rubric": [
+        {
+          "indicatorId": "A1",
+          "axis": "A",
+          "weight": 30
+        },
+        {
+          "indicatorId": "A5",
+          "axis": "A",
+          "weight": 30
+        },
+        {
+          "indicatorId": "M2",
+          "axis": "M",
+          "weight": 40
+        }
+      ],
+      "participants": [
+        {
+          "talentCode": "SJ-1405-00321",
+          "indicatorScores": {
+            "A1": 94,
+            "A5": 93,
+            "M2": 92
+          },
+          "rawTotal": 92.9,
+          "equatedTotal": 93.4,
+          "evaluatorCode": "AR-000051"
+        },
+        {
+          "talentCode": "SJ-1405-00322",
+          "indicatorScores": {
+            "A1": 89,
+            "A5": 88,
+            "M2": 91
+          },
+          "rawTotal": 89.5,
+          "equatedTotal": 90.1,
+          "evaluatorCode": "AR-000052"
+        },
+        {
+          "talentCode": "SJ-1405-00324",
+          "indicatorScores": {
+            "A1": 81,
+            "A5": 82,
+            "M2": 79
+          },
+          "rawTotal": 80.5,
+          "equatedTotal": 81.4,
+          "evaluatorCode": "AR-000052"
+        }
+      ],
+      "status": "منتقل‌شده به کارنامه",
+      "pushedToReportCardAt": "2026-07-04T11:00:00Z",
+      "resources": [
+        "پرونده واقعی بی‌نام‌شده کیفری و مدنی",
+        "استاندارد نگارش لایحه دفاعیه"
+      ]
+    },
+    {
+      "code": "PR-1405-0021",
+      "title": "آزمون تحلیل پرونده و همایش مقاله و پژوهش حقوقی",
+      "category": "پژوهشی",
+      "targetCohort": "دانشجویی",
+      "startDate": "2026-08-01T08:00:00Z",
+      "endDate": "2026-08-20T16:00:00Z",
+      "province": "قم",
+      "objectives": "سنجش قدرت استنباط، تحلیل آراء وحدت رویه و احراز اصالت آثار پژوهشی دانشجویان.",
+      "evaluatorCodes": [
+        "AR-000051",
+        "AR-000053"
+      ],
+      "rubric": [
+        {
+          "indicatorId": "A4",
+          "axis": "A",
+          "weight": 40
+        },
+        {
+          "indicatorId": "A5",
+          "axis": "A",
+          "weight": 30
+        },
+        {
+          "indicatorId": "O2",
+          "axis": "O",
+          "weight": 30
+        }
+      ],
+      "participants": [
+        {
+          "talentCode": "SJ-1405-00321",
+          "indicatorScores": {
+            "A4": 93,
+            "A5": 92,
+            "O2": 95
+          },
+          "rawTotal": 93.3,
+          "equatedTotal": 92.8,
+          "evaluatorCode": "AR-000051"
+        },
+        {
+          "talentCode": "SJ-1405-00323",
+          "indicatorScores": {
+            "A4": 87,
+            "A5": 88,
+            "O2": 90
+          },
+          "rawTotal": 88.2,
+          "equatedTotal": 87.9,
+          "evaluatorCode": "AR-000053"
+        }
+      ],
+      "status": "در انتظار تأیید",
+      "resources": [
+        "مجموعه آراء وحدت رویه منتخب",
+        "دستورالعمل بررسی اصالت و مشابهت‌یابی"
+      ]
+    },
+    {
+      "code": "PR-1405-0022",
+      "title": "کارگاه عملی مذاکره، حل اختلاف و میانجی‌گری حقوقی",
+      "category": "ارزیابی مهارتی",
+      "targetCohort": "مشترک",
+      "startDate": "2026-08-25T09:00:00Z",
+      "endDate": "2026-09-05T15:00:00Z",
+      "province": "خراسان رضوی",
+      "objectives": "تقویت و سنجش مهارت اقناع، مذاکره عادلانه و مدیریت موقعیت‌های تعارض.",
+      "evaluatorCodes": [
+        "AR-000052",
+        "AR-000054"
+      ],
+      "rubric": [
+        {
+          "indicatorId": "M3",
+          "axis": "M",
+          "weight": 50
+        },
+        {
+          "indicatorId": "C1",
+          "axis": "C",
+          "weight": 25
+        },
+        {
+          "indicatorId": "M5",
+          "axis": "M",
+          "weight": 25
+        }
+      ],
+      "participants": [
+        {
+          "talentCode": "SJ-1405-00322",
+          "indicatorScores": {
+            "M3": 90,
+            "C1": 88,
+            "M5": 89
+          },
+          "rawTotal": 89.25,
+          "equatedTotal": 89,
+          "evaluatorCode": "AR-000052"
+        },
+        {
+          "talentCode": "SJ-1405-00324",
+          "indicatorScores": {
+            "M3": 80,
+            "C1": 83,
+            "M5": 78
+          },
+          "rawTotal": 80.25,
+          "equatedTotal": 80.6,
+          "evaluatorCode": "AR-000054"
+        }
+      ],
+      "status": "در حال اجرا",
+      "resources": [
+        "سناریوی مذاکره تجاری",
+        "چک‌لیست مهارت اقناع"
+      ]
+    }
+  ],
+  "courses": [
+    {
+      "id": "CRS-REF-01",
+      "code": "EDU-MA-101",
+      "title": "روش‌های شناسایی استعداد حقوقی و اصول محرمانگی نشانگرها",
+      "track": "referrer",
+      "instructor": "دکتر ناصر کاظمی (MV-000031)",
+      "durationHours": 12,
+      "description": "آموزش معیارهای تشخیص استعداد واقعی، نحوه تکمیل دقیق فرم معرفی، آشنایی با نظام پنج‌محوری و الزامات حفاظت از داده‌های هویتی.",
+      "linkedIndicatorIds": [
+        "O4"
+      ],
+      "contents": [
+        {
+          "id": "cnt-1",
+          "title": "جزوه جامع شاخص‌های کشف استعداد حقوقی در مدارس و دانشگاه‌ها",
+          "kind": "جزوه PDF",
+          "durationOrPages": "۳۸ صفحه",
+          "summary": "مرور ۲۹ سنجه رسمی و تفکیک علاقه‌مندی سطحی از استعداد استدلال حقوقی."
+        },
+        {
+          "id": "cnt-2",
+          "title": "ویدئو آموزشی: اصول محرمانگی، ارزیابی کور و حفاظت از افراد زیر ۱۸ سال",
+          "kind": "ویدئو آموزشی",
+          "durationOrPages": "۴۵ دقیقه",
+          "summary": "تشریح قوانین اخذ رضایت‌نامه ولی و جلوگیری از افشای هویت در فرایند ارزیابی."
+        }
+      ],
+      "quiz": [
+        {
+          "id": "q-ref-1",
+          "type": "mcq",
+          "question": "در نظام امتیازدهی نشانگرها، کدام شاخص بیشترین وزن (۳۰٪) را دارد؟",
+          "options": [
+            "تعداد کل معرفی‌های اولیه",
+            "کیفیت معرفی‌ها و نرخ عبور از غربالگری",
+            "استمرار در ارسال فرم",
+            "تعداد تماس‌های ثبت‌شده"
+          ],
+          "correctOptionIndex": 1,
+          "points": 40
+        },
+        {
+          "id": "q-ref-2",
+          "type": "mcq",
+          "question": "پیش از ورود دانش‌آموز زیر ۱۸ سال از مرحله غربالگری به پذیرش، کدام الزام قطعی است؟",
+          "options": [
+            "انتشار عمومی نام دانش‌آموز",
+            "تکمیل مشخصات ولی قانونی و تأیید رضایت‌نامه کتبی",
+            "ارائه مقاله ISI",
+            "ارسال مستقیم به داور سوم"
+          ],
+          "correctOptionIndex": 1,
+          "points": 40
+        },
+        {
+          "id": "q-ref-3",
+          "type": "essay",
+          "question": "مهم‌ترین خطای رایج در معرفی‌های انبوه بدون غربالگری چیست و چگونه از آن پیشگیری می‌کنید؟",
+          "points": 20
+        }
+      ],
+      "webinars": [
+        {
+          "id": "web-1",
+          "title": "نشست آنلاین توجیهی نشانگرهای استانی پاییز ۱۴۰۵",
+          "instructor": "دکتر ناصر کاظمی",
+          "scheduledAt": "2026-12-22T14:00:00Z",
+          "status": "پیش‌رو"
+        }
+      ],
+      "qaList": [
+        {
+          "id": "qa-1",
+          "authorLabel": "نشانگر MA-000125",
+          "question": "آیا یک دانش‌آموز می‌تواند هم‌زمان توسط دو نشانگر مستقل معرفی شود؟",
+          "answer": "بله؛ کد ملی از ایجاد پرونده تکراری جلوگیری می‌کند و هر دو نشانگر در پرونده واحد ثبت می‌شوند.",
+          "askedAt": "2026-09-10T09:00:00Z"
+        }
+      ],
+      "enrollments": [
+        {
+          "participantCode": "MA-000125",
+          "progressPercent": 100,
+          "quizScore": 95,
+          "assignmentTitle": "گزارش الگوی غربالگری مدرسه علامه حلی",
+          "assignmentSubmittedAt": "2026-07-12T10:00:00Z",
+          "assignmentGrade": 94,
+          "evaluatorApproved": true,
+          "certificateIssuedAt": "2026-07-18T11:00:00Z"
+        },
+        {
+          "participantCode": "MK-000215",
+          "progressPercent": 80,
+          "quizScore": 86,
+          "evaluatorApproved": false
+        }
+      ]
+    },
+    {
+      "id": "CRS-SCH-01",
+      "code": "EDU-SD-201",
+      "title": "مبانی حقوق، تفکر انتقادی، استدلال و فن بیان دانش‌آموزی",
+      "track": "school",
+      "instructor": "دکتر مریم کاشانی (AR-000052)",
+      "durationHours": 24,
+      "description": "دوره بنیادین ویژه نشان‌دارهای دانش‌آموزی برای تقویت قدرت تحلیل حقوقی، سخنوری، مناظره و نگارش استدلالی.",
+      "linkedIndicatorIds": [
+        "A2",
+        "M1"
+      ],
+      "contents": [
+        {
+          "id": "cnt-s1",
+          "title": "آشنایی با ساختار قوه قضاییه و سواد حقوقی شهروندی",
+          "kind": "جزوه PDF",
+          "durationOrPages": "۵۲ صفحه",
+          "summary": "معرفی مراجع قضایی، حقوق بنیادین و مسئولیت مدنی به زبان دانش‌آموزی."
+        },
+        {
+          "id": "cnt-s2",
+          "title": "کارگاه تصویری: ساختار استدلال منطقی و کشف مغالطه‌ها در مناظره",
+          "kind": "ویدئو آموزشی",
+          "durationOrPages": "۶۰ دقیقه",
+          "summary": "تمرین عملی ساخت صغری و کبری و پاسخ مستدل در دادگاه شبیه‌سازی‌شده."
+        }
+      ],
+      "quiz": [
+        {
+          "id": "q-sd-1",
+          "type": "mcq",
+          "question": "مهم‌ترین رکن یک استدلال حقوقی معتبر در دفاع شفاهی کدام است؟",
+          "options": [
+            "تکرار ادعا با صدای بلند",
+            "تطبیق دقیق وقایع پرونده با قاعده یا ماده قانونی مستند",
+            "استفاده از عبارات طولانی بدون سند",
+            "نادیده گرفتن ادله طرف مقابل"
+          ],
+          "correctOptionIndex": 1,
+          "points": 50
+        },
+        {
+          "id": "q-sd-2",
+          "type": "mcq",
+          "question": "در تفکر انتقادی، ارزیابی اعتبار یک منبع یا مدرک به کدام محور سامانه نشان مرتبط است؟",
+          "options": [
+            "محور اصالت",
+            "محور اجتماعی",
+            "صرفاً محور ورزشی",
+            "هیچ‌کدام"
+          ],
+          "correctOptionIndex": 0,
+          "points": 30
+        },
+        {
+          "id": "q-sd-3",
+          "type": "essay",
+          "question": "در ۵ سطر یک دفاع کوتاه برای حفظ حقوق دانش‌آموز در یک اختلاف مدرسه‌ای تنظیم کنید.",
+          "points": 20
+        }
+      ],
+      "webinars": [
+        {
+          "id": "web-s1",
+          "title": "وبینار تمرین زنده فن بیان و دفاع در موت‌کورت دانش‌آموزی",
+          "instructor": "دکتر مریم کاشانی",
+          "scheduledAt": "2026-12-26T15:30:00Z",
+          "status": "پیش‌رو"
+        }
+      ],
+      "qaList": [
+        {
+          "id": "qa-s1",
+          "authorLabel": "نشان‌دار SD-1405-00822",
+          "question": "آیا نمره این دوره پس از تأیید ارزیاب مستقیماً در کارنامه الکترونیکی ثبت می‌شود؟",
+          "answer": "بله؛ پس از تکمیل آزمون و تکلیف و تأیید ارزیاب، امتیاز هم‌ترازشده به سنجه‌های قدرت تحلیل و فن بیان اضافه می‌گردد.",
+          "askedAt": "2026-09-14T11:20:00Z"
+        }
+      ],
+      "enrollments": [
+        {
+          "participantCode": "SD-1405-00821",
+          "progressPercent": 100,
+          "quizScore": 94,
+          "assignmentTitle": "تحلیل پرونده فرضی حقوق شهروندی در فضای مجازی",
+          "assignmentSubmittedAt": "2026-08-12T10:00:00Z",
+          "assignmentGrade": 92,
+          "evaluatorApproved": true,
+          "certificateIssuedAt": "2026-08-20T09:00:00Z",
+          "pushedToReportCard": true
+        },
+        {
+          "participantCode": "SD-1405-00822",
+          "progressPercent": 90,
+          "quizScore": 86,
+          "assignmentTitle": "یادداشت تحلیلی حقوق نوجوانان",
+          "assignmentSubmittedAt": "2026-09-15T12:00:00Z",
+          "assignmentGrade": 88,
+          "evaluatorApproved": false,
+          "pushedToReportCard": false
+        },
+        {
+          "participantCode": "SD-1405-00823",
+          "progressPercent": 65,
+          "quizScore": 76,
+          "evaluatorApproved": false
+        }
+      ]
+    },
+    {
+      "id": "CRS-UNI-01",
+      "code": "EDU-SJ-301",
+      "title": "تحلیل پرونده‌های حقوقی و کیفری، نگارش لایحه و اخلاق حرفه‌ای",
+      "track": "university",
+      "instructor": "دکتر پرویز صدیقی (AR-000051)",
+      "durationHours": 36,
+      "description": "دوره تخصصی پیشرفته ویژه نشان‌دارهای دانشجویی شامل فنون دفاع، تنظیم دادخواست، روش تحقیق حقوقی و اصول قضاوت.",
+      "linkedIndicatorIds": [
+        "A4",
+        "A5",
+        "E1"
+      ],
+      "contents": [
+        {
+          "id": "cnt-u1",
+          "title": "سند آموزشی: استاندارد نگارش دادخواست، لایحه دفاعیه و رأی قضایی",
+          "kind": "سند حقوقی",
+          "durationOrPages": "۷۴ صفحه",
+          "summary": "الگوهای عملی تنظیم لوایح مستند به رویه قضایی و آراء وحدت رویه."
+        },
+        {
+          "id": "cnt-u2",
+          "title": "ویدئو کارگاه تحلیل پرونده‌های واقعی کیفری و تعارض ادله",
+          "kind": "ویدئو آموزشی",
+          "durationOrPages": "۹۰ دقیقه",
+          "summary": "بررسی گام‌به‌گام پرونده‌های پیچیده با تمرکز بر تشخیص موضوع و بی‌طرفی."
+        }
+      ],
+      "quiz": [
+        {
+          "id": "q-sj-1",
+          "type": "mcq",
+          "question": "در نگارش لایحه دفاعیه تخصصی، کدام ترتیب منطقی حرفه‌ای‌تر است؟",
+          "options": [
+            "ذکر احساسات شخصی پیش از وقایع",
+            "تشریح خلاصه وقایع، ایرادات شکلی، دفاع ماهوی مستند و خواسته دقیق",
+            "ارجاع صرف به نظر شفاهی بدون ذکر مواد قانونی",
+            "طرح هم‌زمان مطالب نامرتبط"
+          ],
+          "correctOptionIndex": 1,
+          "points": 50
+        },
+        {
+          "id": "q-sj-2",
+          "type": "mcq",
+          "question": "اگر در ارزیابی یک نشان‌دار، نمره محور اخلاقی زیر ۶۵ باشد چه حکمی اعمال می‌شود؟",
+          "options": [
+            "با نمره علمی بالا جبران می‌شود",
+            "اعمال حدنصاب انصرافی: نیازمند مداخله تربیتی (عدم احراز حدنصاب اخلاقی)",
+            "افزایش ۱۰ درصدی نمره",
+            "حذف خودکار کل سوابق تحصیلی"
+          ],
+          "correctOptionIndex": 1,
+          "points": 30
+        },
+        {
+          "id": "q-sj-3",
+          "type": "essay",
+          "question": "تفاوت کلیدی استنباط قضایی در پرونده‌های حقوقی و کیفری را در یک پاراگراف تحلیل کنید.",
+          "points": 20
+        }
+      ],
+      "webinars": [
+        {
+          "id": "web-u1",
+          "title": "نشست تخصصی نقد آراء دیوان عالی کشور و اخلاق قضاوت",
+          "instructor": "دکتر پرویز صدیقی",
+          "scheduledAt": "2026-12-28T16:00:00Z",
+          "status": "پیش‌رو"
+        }
+      ],
+      "qaList": [
+        {
+          "id": "qa-u1",
+          "authorLabel": "نشان‌دار SJ-1405-00321",
+          "question": "فرمت ارجاع‌دهی مورد تأیید در تکلیف مقاله پژوهشی این دوره چیست؟",
+          "answer": "شیوه‌نامه استاندارد ارجاع حقوقی فارسی (پاورقی کامل با ذکر شماره رأی و تاریخ).",
+          "askedAt": "2026-09-18T14:15:00Z"
+        }
+      ],
+      "enrollments": [
+        {
+          "participantCode": "SJ-1405-00321",
+          "progressPercent": 100,
+          "quizScore": 96,
+          "assignmentTitle": "لایحه تحلیل تعارض امارات قضایی در پرونده کیفری",
+          "assignmentSubmittedAt": "2026-08-25T10:00:00Z",
+          "assignmentGrade": 95,
+          "evaluatorApproved": true,
+          "certificateIssuedAt": "2026-09-02T10:00:00Z",
+          "pushedToReportCard": true
+        },
+        {
+          "participantCode": "SJ-1405-00322",
+          "progressPercent": 88,
+          "quizScore": 91,
+          "assignmentTitle": "تحلیل صلاحیت دیوان داوری بین‌المللی",
+          "assignmentSubmittedAt": "2026-09-20T15:00:00Z",
+          "assignmentGrade": 90,
+          "evaluatorApproved": false,
+          "pushedToReportCard": false
+        }
+      ]
+    }
+  ],
+  "transitions": [
+    {
+      "id": "TRN-1405-01",
+      "personUid": "UID-1405-01007",
+      "fromCode": "SD-1402-00412",
+      "toCode": "SJ-1405-00321",
+      "transitionDate": "2026-03-28T09:00:00Z",
+      "universityName": "دانشگاه تهران",
+      "faculty": "دانشکده حقوق و علوم سیاسی",
+      "major": "حقوق جزا و جرم‌شناسی",
+      "degree": "کارشناسی ارشد",
+      "approvedBy": "مدیر دانشجویی",
+      "notes": "انتقال سوابق دوره دانش‌آموزی با حفظ شناسه دائمی و آغاز رتبه‌بندی مستقل دانشگاهی."
+    }
+  ],
+  "ruleVersions": [
+    {
+      "id": "rule-v1.0",
+      "version": "v1.0",
+      "title": "آیین‌نامه جامع ارزیابی و رتبه‌بندی ۱۴۰۵ (نسخه پایه)",
+      "effectiveDate": "2026-03-21T00:00:00Z",
+      "active": true,
+      "weights": {
+        "A": 0.25,
+        "M": 0.25,
+        "E": 0.2,
+        "O": 0.15,
+        "C": 0.15
+      },
+      "discrepancyThreshold": 15,
+      "cutoffs": {
+        "authenticityMin": 70,
+        "ethicsMin": 65,
+        "completenessMinPercent": 60
+      },
+      "tiers": {
+        "goldenMin": 88,
+        "silverMin": 78,
+        "bronzeMin": 68,
+        "baseMin": 55
+      },
+      "createdBy": "مدیر کل سامانه"
+    }
+  ],
+  "users": [
+    {
+      "id": "U-01",
+      "username": "admin.neshan",
+      "displayName": "دکتر سعید مرتضوی‌فر",
+      "role": "super_admin",
+      "province": "تهران",
+      "status": "فعال",
+      "lastLoginAt": "2026-12-15T07:30:00Z"
+    },
+    {
+      "id": "U-02",
+      "username": "mgr.referrers",
+      "displayName": "مهندس رضا کریمیان",
+      "role": "referrer_manager",
+      "province": "تهران",
+      "status": "فعال",
+      "lastLoginAt": "2026-12-14T14:20:00Z"
+    },
+    {
+      "id": "U-03",
+      "username": "mgr.talents",
+      "displayName": "دکتر ناهید سپهری",
+      "role": "talent_manager",
+      "province": "تهران",
+      "status": "فعال",
+      "lastLoginAt": "2026-12-14T16:10:00Z"
+    },
+    {
+      "id": "U-04",
+      "username": "mgr.school",
+      "displayName": "استاد جواد رحمانی",
+      "role": "school_manager",
+      "province": "اصفهان",
+      "status": "فعال",
+      "lastLoginAt": "2026-12-14T11:05:00Z"
+    },
+    {
+      "id": "U-05",
+      "username": "mgr.uni",
+      "displayName": "دکتر حامد نصیری",
+      "role": "university_manager",
+      "province": "تهران",
+      "status": "فعال",
+      "lastLoginAt": "2026-12-13T18:45:00Z"
+    },
+    {
+      "id": "U-06",
+      "username": "mgr.eval",
+      "displayName": "دکتر فاطمه شفیعی",
+      "role": "eval_manager",
+      "province": "قم",
+      "status": "فعال",
+      "lastLoginAt": "2026-12-15T06:50:00Z"
+    },
+    {
+      "id": "U-07",
+      "username": "eval.ar51",
+      "displayName": "ارزیاب AR-000051",
+      "role": "evaluator",
+      "linkedCode": "AR-000051",
+      "province": "تهران",
+      "status": "فعال",
+      "lastLoginAt": "2026-12-15T07:10:00Z"
+    },
+    {
+      "id": "U-08",
+      "username": "mgr.edu",
+      "displayName": "دکتر الهه تهرانی",
+      "role": "edu_manager",
+      "province": "تهران",
+      "status": "فعال",
+      "lastLoginAt": "2026-12-12T10:30:00Z"
+    },
+    {
+      "id": "U-09",
+      "username": "mgr.programs",
+      "displayName": "امیرمسعود داودی",
+      "role": "program_manager",
+      "province": "خراسان رضوی",
+      "status": "فعال",
+      "lastLoginAt": "2026-12-13T09:15:00Z"
+    },
+    {
+      "id": "U-10",
+      "username": "ref.ma125",
+      "displayName": "دکتر مهدی شریعتی",
+      "role": "referrer",
+      "linkedCode": "MA-000125",
+      "province": "تهران",
+      "status": "فعال",
+      "lastLoginAt": "2026-12-11T13:00:00Z"
+    },
+    {
+      "id": "U-11",
+      "username": "tal.sd821",
+      "displayName": "نشان‌دار SD-1405-00821",
+      "role": "talent",
+      "linkedCode": "SD-1405-00821",
+      "province": "تهران",
+      "status": "فعال",
+      "lastLoginAt": "2026-12-14T19:00:00Z"
+    },
+    {
+      "id": "U-12",
+      "username": "obs.audit",
+      "displayName": "کارشناس ناظر عالی",
+      "role": "observer",
+      "province": "تهران",
+      "status": "فعال",
+      "lastLoginAt": "2026-12-14T08:00:00Z"
+    }
+  ],
+  "rolePermissions": {
+    "super_admin": {
+      "role": "super_admin",
+      "label": "مدیر کل سامانه",
+      "description": "دسترسی کامل راهبری، تنظیمات آیین‌نامه، مخزن هویت و حسابرسی",
+      "allowedMenus": [
+        "dashboard",
+        "referrers",
+        "talents",
+        "evaluation",
+        "programs",
+        "education",
+        "domains",
+        "reports",
+        "identity",
+        "users",
+        "settings"
+      ],
+      "canViewRealPII": true,
+      "canRevealVault": true,
+      "canEditScores": true,
+      "canApproveFinal": true,
+      "requireTwoStepApproval": true
+    },
+    "referrer_manager": {
+      "role": "referrer_manager",
+      "label": "مدیر نشانگرها",
+      "description": "مدیریت شبکه معرفان عام، خاص و ویژه و ارتقای سطح آنان",
+      "allowedMenus": [
+        "dashboard",
+        "referrers",
+        "education",
+        "reports"
+      ],
+      "canViewRealPII": true,
+      "canRevealVault": false,
+      "canEditScores": false,
+      "canApproveFinal": true,
+      "requireTwoStepApproval": false
+    },
+    "talent_manager": {
+      "role": "talent_manager",
+      "label": "مدیر نشان‌دارها",
+      "description": "مدیریت جامع پرونده‌های دانش‌آموزی و دانشجویی و چرخه‌عمر رشد",
+      "allowedMenus": [
+        "dashboard",
+        "talents",
+        "domains",
+        "programs",
+        "education",
+        "reports"
+      ],
+      "canViewRealPII": true,
+      "canRevealVault": false,
+      "canEditScores": false,
+      "canApproveFinal": true,
+      "requireTwoStepApproval": true
+    },
+    "school_manager": {
+      "role": "school_manager",
+      "label": "مدیر دانش‌آموزی",
+      "description": "مدیریت اختصاصی جامعه نشان‌دارهای دانش‌آموزی (SD) و رضایت‌نامه اولیا",
+      "allowedMenus": [
+        "dashboard",
+        "talents",
+        "programs",
+        "education",
+        "domains",
+        "reports"
+      ],
+      "canViewRealPII": true,
+      "canRevealVault": false,
+      "canEditScores": false,
+      "canApproveFinal": true,
+      "requireTwoStepApproval": false
+    },
+    "university_manager": {
+      "role": "university_manager",
+      "label": "مدیر دانشجویی",
+      "description": "مدیریت اختصاصی جامعه نشان‌دارهای دانشجویی (SJ) و انتقال از مدرسه",
+      "allowedMenus": [
+        "dashboard",
+        "talents",
+        "programs",
+        "education",
+        "domains",
+        "reports"
+      ],
+      "canViewRealPII": true,
+      "canRevealVault": false,
+      "canEditScores": false,
+      "canApproveFinal": true,
+      "requireTwoStepApproval": false
+    },
+    "eval_manager": {
+      "role": "eval_manager",
+      "label": "مدیر ارزیابی",
+      "description": "مدیریت نظام ۵ محوری، داوری سوم، هم‌ترازی و رسیدگی به اعتراضات",
+      "allowedMenus": [
+        "dashboard",
+        "evaluation",
+        "programs",
+        "domains",
+        "reports"
+      ],
+      "canViewRealPII": false,
+      "canRevealVault": false,
+      "canEditScores": true,
+      "canApproveFinal": true,
+      "requireTwoStepApproval": true
+    },
+    "evaluator": {
+      "role": "evaluator",
+      "label": "ارزیاب تخصصی",
+      "description": "ثبت ارزیابی کور صرفاً با کد اختصاصی — بدون دسترسی به هویت واقعی",
+      "allowedMenus": [
+        "evaluation",
+        "programs"
+      ],
+      "canViewRealPII": false,
+      "canRevealVault": false,
+      "canEditScores": true,
+      "canApproveFinal": false,
+      "requireTwoStepApproval": false
+    },
+    "edu_manager": {
+      "role": "edu_manager",
+      "label": "مدیر آموزش",
+      "description": "مدیریت دوره‌های سه‌گانه آموزش، آزمون‌ها، گواهی و اتصال به سنجه‌ها",
+      "allowedMenus": [
+        "dashboard",
+        "education",
+        "domains",
+        "reports"
+      ],
+      "canViewRealPII": false,
+      "canRevealVault": false,
+      "canEditScores": true,
+      "canApproveFinal": true,
+      "requireTwoStepApproval": false
+    },
+    "program_manager": {
+      "role": "program_manager",
+      "label": "مدیر برنامه‌ها",
+      "description": "طراحی و اجرای رویدادهای سنجش، فرم‌ساز سنجه و انتقال نمرات به کارنامه",
+      "allowedMenus": [
+        "dashboard",
+        "programs",
+        "evaluation",
+        "reports"
+      ],
+      "canViewRealPII": false,
+      "canRevealVault": false,
+      "canEditScores": true,
+      "canApproveFinal": true,
+      "requireTwoStepApproval": false
+    },
+    "referrer": {
+      "role": "referrer",
+      "label": "نشانگر",
+      "description": "ثبت معرفی‌های جدید، پیگیری وضعیت معرفی‌شدگان و آموزش نشانگرها",
+      "allowedMenus": [
+        "dashboard",
+        "referrers",
+        "education"
+      ],
+      "canViewRealPII": true,
+      "canRevealVault": false,
+      "canEditScores": false,
+      "canApproveFinal": false,
+      "requireTwoStepApproval": false
+    },
+    "talent": {
+      "role": "talent",
+      "label": "نشان‌دار",
+      "description": "مشاهده کارنامه الکترونیکی، مسیر رشد، آموزش‌ها و ثبت اعتراض نمره",
+      "allowedMenus": [
+        "dashboard",
+        "talents",
+        "education",
+        "domains",
+        "evaluation"
+      ],
+      "canViewRealPII": true,
+      "canRevealVault": false,
+      "canEditScores": false,
+      "canApproveFinal": false,
+      "requireTwoStepApproval": false
+    },
+    "observer": {
+      "role": "observer",
+      "label": "ناظر",
+      "description": "مشاهده گزارش‌های تحلیلی و داشبورد کلان بدون امکان ویرایش",
+      "allowedMenus": [
+        "dashboard",
+        "reports",
+        "domains"
+      ],
+      "canViewRealPII": false,
+      "canRevealVault": false,
+      "canEditScores": false,
+      "canApproveFinal": false,
+      "requireTwoStepApproval": false
+    }
+  },
+  "auditLogs": [
+    {
+      "id": "AUD-001",
+      "timestamp": "2026-12-14T08:15:00Z",
+      "actorRole": "super_admin",
+      "actorName": "دکتر سعید مرتضوی‌فر",
+      "action": "تصویب آیین‌نامه ارزیابی v1.0",
+      "category": "تنظیمات",
+      "details": "تثبیت وزن‌های پنج‌محوری (۲۵/۲۵/۲۰/۱۵/۱۵) و آستانه اختلاف ارزیابان (۱۵ نمره)."
+    },
+    {
+      "id": "AUD-002",
+      "timestamp": "2026-12-14T11:30:00Z",
+      "actorRole": "eval_manager",
+      "actorName": "دکتر فاطمه شفیعی",
+      "action": "ثبت نتیجه داوری سوم",
+      "category": "تغییر نمره",
+      "targetCode": "SD-1405-00823",
+      "details": "رفع اختلاف ۲۲ نمره‌ای سنجه M3 با ورود ارزیاب AR-000054 (نمره نهایی: ۷۷).",
+      "reason": "اعمال قاعده میانگین دو نمره نزدیک‌تر"
+    },
+    {
+      "id": "AUD-003",
+      "timestamp": "2026-12-14T15:00:00Z",
+      "actorRole": "program_manager",
+      "actorName": "امیرمسعود داودی",
+      "action": "انتقال خودکار نمرات برنامه به کارنامه",
+      "category": "برنامه",
+      "targetCode": "PR-1405-0020",
+      "details": "نمرات هم‌ترازشده موت‌کورت تخصصی دانشگاهی به کارنامه ۳ نشان‌دار منتقل شد."
+    }
+  ],
+  "notifications": [
+    {
+      "id": "NOT-1",
+      "title": "اختلاف معنادار ارزیابی (> ۱۵ نمره)",
+      "description": "در پرونده SJ-1405-00325 (سنجه قدرت دفاع شفاهی)، اختلاف دو ارزیاب ۲۲ نمره است؛ تعیین ارزیاب سوم الزامی است.",
+      "type": "اختلاف ارزیابی",
+      "severity": "danger",
+      "createdAt": "2026-12-14T12:00:00Z",
+      "read": false,
+      "targetMenu": "evaluation",
+      "targetCode": "SJ-1405-00325"
+    },
+    {
+      "id": "NOT-2",
+      "title": "رضایت‌نامه ولی قانونی در انتظار تأیید",
+      "description": "پرونده دانش‌آموز زیر ۱۸ سال SD-1405-00825 به دلیل عدم ثبت رضایت‌نامه ولی در مرحله ۲ متوقف است.",
+      "type": "رضایت‌نامه ولی",
+      "severity": "warning",
+      "createdAt": "2026-12-13T09:30:00Z",
+      "read": false,
+      "targetMenu": "talents",
+      "targetCode": "SD-1405-00825"
+    },
+    {
+      "id": "NOT-3",
+      "title": "معرفی جدید در نوبت غربالگری",
+      "description": "دبیرستان نمونه شهید بهشتی اصفهان (MK-000215) معرفی جدیدی ثبت کرده است.",
+      "type": "معرفی جدید",
+      "severity": "info",
+      "createdAt": "2026-12-12T16:40:00Z",
+      "read": false,
+      "targetMenu": "referrers",
+      "targetCode": "MK-000215"
+    },
+    {
+      "id": "NOT-4",
+      "title": "پرونده‌های دارای ارزیابی ناقص (< ۶۰٪)",
+      "description": "پرونده SJ-1405-00326 تنها در ۲ محور ارزیابی شده و فاقد رتبه قطعی است.",
+      "type": "پرونده ناقص",
+      "severity": "warning",
+      "createdAt": "2026-12-11T10:15:00Z",
+      "read": false,
+      "targetMenu": "talents",
+      "targetCode": "SJ-1405-00326"
+    },
+    {
+      "id": "NOT-5",
+      "title": "مهلت تأیید نتایج آزمون تحلیل پرونده",
+      "description": "نتایج برنامه PR-1405-0021 آماده بررسی و انتقال خودکار به کارنامه نشان‌دارها است.",
+      "type": "مهلت اقدام",
+      "severity": "info",
+      "createdAt": "2026-12-10T14:00:00Z",
+      "read": true,
+      "targetMenu": "programs",
+      "targetCode": "PR-1405-0021"
+    }
+  ],
+  "codeTemplates": {
+    "referrerGeneral": "MA-XXXXXX",
+    "referrerInstitutional": "MK-XXXXXX",
+    "referrerSpecial": "MV-XXXXXX",
+    "talentSchool": "SD-1405-XXXXX",
+    "talentUniversity": "SJ-1405-XXXXX",
+    "evaluator": "AR-XXXXXX",
+    "program": "PR-1405-XXXX",
+    "academicYear": "1405"
+  },
+  "provinces": {
+    "تهران": [
+      "تهران",
+      "ری",
+      "شمیرانات",
+      "اسلامشهر",
+      "دماوند"
+    ],
+    "اصفهان": [
+      "اصفهان",
+      "کاشان",
+      "نجف‌آباد",
+      "خمینی‌شهر",
+      "شاهین‌شهر"
+    ],
+    "خراسان رضوی": [
+      "مشهد",
+      "نیشابور",
+      "سبزوار",
+      "تربت حیدریه"
+    ],
+    "فارس": [
+      "شیراز",
+      "مرودشت",
+      "جهرم",
+      "فسا",
+      "کازرون"
+    ],
+    "آذربایجان شرقی": [
+      "تبریز",
+      "مراغه",
+      "مرند",
+      "میانه"
+    ],
+    "قم": [
+      "قم",
+      "جعفریه",
+      "کهک"
+    ]
+  },
+  "notificationTemplates": [
+    {
+      "id": "NT-1",
+      "eventName": "تأیید معرفی و صدور کد دائمی",
+      "channel": "پیامک",
+      "templateText": "معرفی شما در سامانه ملی نشان تأیید شد. کد اختصاصی پرونده: {CODE}",
+      "enabled": true
+    },
+    {
+      "id": "NT-2",
+      "eventName": "درخواست رضایت‌نامه ولی قانونی (زیر ۱۸ سال)",
+      "channel": "پیامک",
+      "templateText": "ولی محترم، جهت تکمیل پذیرش نشان‌دار {CODE} لطفاً رضایت‌نامه کتبی را تأیید نمایید.",
+      "enabled": true
+    },
+    {
+      "id": "NT-3",
+      "eventName": "اعلام اختلاف معنادار به مدیر ارزیابی",
+      "channel": "سامانه",
+      "templateText": "هشدار: در ارزیابی {CODE} اختلاف بیش از {THRESHOLD} نمره ثبت شد. ارزیاب سوم تعیین کنید.",
+      "enabled": true
+    },
+    {
+      "id": "NT-4",
+      "eventName": "انتشار کارنامه الکترونیکی جدید",
+      "channel": "ایمیل",
+      "templateText": "کارنامه دوره جاری شما بر اساس آیین‌نامه {RULE_VERSION} در سامانه ملی نشان منتشر شد.",
+      "enabled": true
+    }
+  ],
+  "monthlyReferralStats": [
+    {
+      "month": "فروردین",
+      "school": 14,
+      "university": 11,
+      "accepted": 16
+    },
+    {
+      "month": "اردیبهشت",
+      "school": 19,
+      "university": 15,
+      "accepted": 22
+    },
+    {
+      "month": "خرداد",
+      "school": 24,
+      "university": 21,
+      "accepted": 29
+    },
+    {
+      "month": "تیر",
+      "school": 18,
+      "university": 26,
+      "accepted": 27
+    },
+    {
+      "month": "مرداد",
+      "school": 22,
+      "university": 19,
+      "accepted": 26
+    },
+    {
+      "month": "شهریور",
+      "school": 29,
+      "university": 24,
+      "accepted": 34
+    },
+    {
+      "month": "مهر",
+      "school": 35,
+      "university": 31,
+      "accepted": 42
+    },
+    {
+      "month": "آبان",
+      "school": 31,
+      "university": 28,
+      "accepted": 39
+    },
+    {
+      "month": "آذر",
+      "school": 38,
+      "university": 33,
+      "accepted": 47
+    }
+  ]
+}
